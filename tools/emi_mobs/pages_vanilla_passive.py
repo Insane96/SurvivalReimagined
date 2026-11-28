@@ -1,16 +1,16 @@
 SHARED = {
-    "breeds_alone": "It can't be bred by hand: adults fall in love on their own now and then, much more often for a while after you feed them, and less in crowded areas. Breeding can fail and sometimes gives twins.",
+    "breeds_alone": "Adults fall in love on their own now and then, much more often for a while after you feed them, and less in crowded areas. Breeding can fail and sometimes gives twins.",
     "breeds": "Breeding can fail and sometimes gives twins.",
     # For mobs whose babies don't come from spawnChildFromBreeding (eggs, pregnancy): ISO's fail chance and twins
     # hook BabyEntitySpawnEvent, which they never fire.
-    "breeds_alone.no_twins": "It can't be bred by hand: adults fall in love on their own now and then, much more often for a while after you feed them, and less in crowded areas.",
+    "breeds_alone.no_twins": "Adults fall in love on their own now and then, much more often for a while after you feed them, and less in crowded areas.",
     "lifespan.very_short": "Its life is very short: it grows old and dies of old age. Feeding it a Poisonous Potato stops its aging.",
     "lifespan.short": "Its life is short: it grows old and dies of old age. Feeding it a Poisonous Potato stops its aging.",
     "lifespan.medium": "It grows old and dies of old age. Feeding it a Poisonous Potato stops its aging.",
     "lifespan.long": "Its life is long, but it grows old and dies of old age. Feeding it a Poisonous Potato stops its aging.",
     "lifespan.very_long": "Its life is very long, but it grows old and dies of old age. Feeding it a Poisonous Potato stops its aging.",
     "food": "Search #{food} in EMI to see what it eats.",
-    "equine": "All of its kind have the same stats, so breeding doesn't give better ones. Once tamed, it doesn't wander far from where you dismount it.",
+    "equine": "All of its kind have the same stats. Once tamed, it stays near where you dismount it.",
 }
 
 # EMI tag searches that "<mob>_food" would get wrong (#horse_food also finds #minecraft:zombie_horse_food).
@@ -19,7 +19,7 @@ FOOD_QUERY = {"horse": "minecraft:horse_food"}
 M = "minecraft"
 PAGES = {
     (M, "allay"): (["Found in the cages of Pillager Outposts, in Woodland Mansions and in Adventure Dungeons. Give it an item and it collects copies of it lying around and brings them to you, or to a Note Block it has heard playing. While it dances to a Jukebox, giving it an Amethyst Shard duplicates it."], []),
-    (M, "armadillo"): (["Lives in Badlands. It's shy: it rolls up into its shell when a threat is near, and Spiders are afraid of it. It can't be brushed: collect the Scutes it sheds now and then, which drop as a block you can place and stack. Scutes are used to make Wolf Armor."], ["food", "breeds_alone"]),
+    (M, "armadillo"): (["Lives in Badlands. It's shy: it rolls up into its shell when a threat is near, and Spiders are afraid of it. It sheds Scutes now and then, which drop as a block you can place and stack. Scutes are used to make Wolf Armor."], ["food", "breeds_alone"]),
     (M, "axolotl"): (["Lives in Lush Caves, and a few are kept in Woodland Mansions. It hunts fish and underwater monsters, helps you when you fight underwater and plays dead to recover when hurt. It dries out if it stays out of water too long. Catch it with a Water Bucket."], ["food", "breeds_alone"]),
     (M, "bat"): (["Lives in caves almost everywhere in the Overworld. Also flies out of Urns broken in caves. It's harmless: it flutters around in the dark and hangs upside down from ceilings."], []),
     (M, "bee"): (["Comes from Bee Nests on trees in Plains, Meadows, Flower and Birch Forests and Cherry Groves, and from Beehives. Bees stay near their hive, collect pollen from flowers, help nearby crops grow and fill the hive with honey. Use Shears on a full hive for Honeycomb or a Glass Bottle for Honey; a Campfire below keeps the Bees calm. Hitting a Bee or breaking its hive angers the others, and a Bee that stings you dies soon after."], ["food", "breeds", "lifespan.very_short"]),
@@ -63,7 +63,7 @@ PAGES = {
     (M, "tropical_fish"): (["Lives in warm oceans, Lush Caves and Mangrove Swamps. It comes in random sizes and in many patterns and colors. Catch it with a Water Bucket."], []),
     (M, "turtle"): (["Lives on Beaches. It always goes back to the beach where it hatched to lay its eggs, which hatch at night and break if mobs step on them. Babies drop a Scute as they grow up, as a block you can place and stack."], ["food", "breeds_alone"]),
     (M, "villager"): ([
-        "Villages are abandoned: Villagers only come from curing Zombie Villagers, apart from a few prisoners in Strongholds, Woodland Mansions and Igloos. They can't breed.",
+        "Villages are abandoned: Villagers only come from curing Zombie Villagers, apart from a few prisoners in Strongholds, Woodland Mansions and Igloos.",
         "Each takes a job from a job site block nearby, like a Lectern or a Composter, which decides what it sells. They only sell, each trade for one Emerald. Prices go up with use and don't come back down, stock is restocked once a day and they keep their trades if they lose their job site. They follow you while you hold an Emerald.",
         "They eat to heal, call Iron Golems now and then, more often when in danger, and smiths repair Iron Golems. They only fight back against players they really dislike.",
     ], []),

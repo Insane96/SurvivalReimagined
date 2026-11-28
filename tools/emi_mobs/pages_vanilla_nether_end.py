@@ -20,7 +20,7 @@ PAGES = {
 PAGES |= {
     (M, "ender_dragon"): ([
         "Lives in the End, flying around the central island and perching on the portal in its middle. Killing it opens the portal back home and a gateway to the outer islands. It can be respawned with four End Crystals on the exit portal. Respawning it with four Corrupted End Crystals, made with a Dragon Egg, summons the much stronger Corrupted Ender Dragon.",
-        "It heals over time and from the End Crystals on top of the obsidian towers, more from Corrupted ones, and destroying a crystal while it's healing the Dragon hurts it. Crystals can't be set off by other explosions, many towers are caged and some hide a crystal inside. Once it's below half health, it can bring crystals back, together with Phantoms.",
+        "It heals over time and from the End Crystals on top of the obsidian towers, more from Corrupted ones, and destroying a crystal while it's healing the Dragon hurts it. Crystals are immune to explosions, many towers are caged and some hide a crystal inside. Once it's below half health, it can bring crystals back, together with Phantoms.",
         "Hitting it in flight hurts it more than when it's perched, and explosions barely hurt it. Damage makes it angry, faster and more aggressive. It shoots acid balls that leave a lingering cloud, charges at you, calls Shulker minions and sometimes stops to charge a blast that throws you far away.",
     ], []),
     (M, "wither"): ([

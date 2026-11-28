@@ -17,7 +17,7 @@ PAGES = {
     (M, "creaking"): (["Comes out of a Creaking Heart in the Pale Garden at night, and vanishes at sunrise. It only moves when no one is looking at it and can't be killed by attacking it: every hit makes Resin Clumps grow around its heart. Break the Creaking Heart to destroy it."], []),
     (M, "happy_ghast"): ([
         "Hatches as a Ghastling from a Dried Ghast left in water. Ghastlings stay close to players, and feeding them makes them grow up faster.",
-        "Put a Harness on an adult to ride it with up to three friends: the first player steers, and it holds still while someone stands on top of it. It heals slowly, faster in the rain or in the clouds, and Speed and Slowness change how fast it flies. It can't be bred.",
+        "Put a Harness on an adult to ride it with up to three friends: the first player steers, and it holds still while someone stands on top of it. It heals slowly, faster in the rain or in the clouds, and Speed and Slowness change how fast it flies.",
     ], ["food"]),
     (M, "nautilus"): (["Lives in oceans, more often in temperate and warm ones than in cold ones. It hunts Pufferfish, charges at whoever hurts it and can't be poisoned. Pufferfish can tame it: a tamed Nautilus can be saddled and ridden underwater, wears armor, gives its rider Breath of the Nautilus and dashes forward on command. Wild ones despawn until you interact with them."], ["food", "breeds_alone"]),
     (M, "parched"): (["Lives in Deserts, and some ride a Camel Husk behind a Husk. It doesn't burn in sunlight, and its arrows give Weakness."], ["skeleton"]),
