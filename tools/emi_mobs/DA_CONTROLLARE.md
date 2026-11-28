@@ -80,6 +80,23 @@ Fonti: i jar decompilati (Vanilla Backport 1.2.2, Ecologics 2.3.12, Supplementar
 - [x] Pagine EMI degli oggetti accorciate dove ripetevano il comportamento del mob (Harness, Dried Ghast, Nautilus Armor, Creaking Heart, Copper Chest, Sulfur Cube Bucket, Frogspawn, Sniffer Egg, Ant Hill, Lizard Tail, Quiver, Rotten Flesh, Parrot Eggs, Bee Nest). Tolti anche "fed Slimeballs"/"fed Torchflower Seeds" (con ISO non si fanno riprodurre a mano). Restano intere Copper Golem Statue (tutto sull'oggetto), Nether Star ed End Crystal (Wither e Drago si sbloccano in Field Guide solo uccidendoli). Tolta la conversione Skeleton Horse -> Zombie Horse di Supplementaries (pagina EMI `supplementaries_zombie_horse.json` e testo dello Zombie Horse): usa `Items.ROTTEN_FLESH` fisso nel codice (`SkellyHorseMixin`) e la Rotten Flesh nel pack non esiste. L'oggetto non si cambia da config, quindi `zombie_horse_conversion` è spento.
 - [ ] Sulfur Cube Bucket: solo gli adulti si prendono col secchio e il blocco ingoiato resta (`saveToBucketTag`): controllare.
 
+### Comportamenti vanilla aggiunti (regola del 2026-11-28)
+
+I testi ora spiegano anche il comportamento base, come per chi non ha mai giocato. Le frasi vanilla sono date per buone: controllare quelle che una mod del pack potrebbe cambiare.
+
+- [ ] **Wolf**: si doma con un Bone (ISO non cambia la domatura?).
+- [ ] **Cat**: a volte porta un regalo al risveglio.
+- [ ] **Dolphin**: dandogli un pesce porta a un tesoro vicino.
+- [ ] **Chicken**: un Egg lanciato a volte fa nascere un pulcino (ISO lo rende più raro: scritto "sometimes").
+- [ ] **Zombie**: sott'acqua diventa un Drowned; su Hard sfonda le porte di legno.
+- [ ] **Skeleton**: nella Powder Snow diventa uno Stray.
+- [ ] **Spider / Cave Spider**: attaccano solo al buio, se non li colpisci (Enhanced AI Targeting non lo cambia?).
+- [ ] **Enderman**: una Carved Pumpkin in testa permette di guardarlo; acqua e pioggia lo feriscono; schiva le frecce.
+- [ ] **Piglin**: non attacca chi indossa un pezzo d'armatura d'oro, si arrabbia se apri casse o scavi oro vicino, baratta i Gold Ingot; nell'Overworld diventa Zombified Piglin.
+- [ ] **Hoglin**: Warped Fungus, Nether Portal e Respawn Anchor lo spaventano.
+- [ ] **Elder Guardian**: dà Mining Fatigue ai giocatori vicini (Progressive Bosses `Adventure` false: resta vanilla).
+- [ ] **Wither Skeleton**: a volte droppa la testa (c'è ancora nel loot di ISO, controllato nel jar).
+
 ## Field Guide (le pagine dei mob si spostano lì)
 
 - [x] A capo e testi lunghi (Zombie) si vedono bene, le nostre chiavi battono le descrizioni del mod.
