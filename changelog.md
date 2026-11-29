@@ -20,9 +20,11 @@
     * Fixed a rendering issue with held Torches
   * Ecologics 2.3.11 -> 2.3.12
     * Fixed the inside texture of Spile buckets and flickering inside Spiles
-  * Enhanced AI 4.3.3.1 -> 4.3.4.0
+  * Enhanced AI 4.3.3.1 -> 4.3.5.0
     * Phantoms spot players from farther away horizontally, so they no longer keep circling without attacking
     * Not every Phantom can grab you anymore (3 in 4)
+    * Not every mob lunges at you anymore (3 in 10)
+    * A few Zombies, Husks and Zombie Villagers spawn as Miners outside during full moons
     * Fixed Angry Creepers not dealing more knockback and not breaking more blocks, and Breaching Creepers not breaking more blocks
   * Every Compat 2.11.60 -> 2.11.62
   * Immersive Gateways 0.0.7 -> 0.0.8

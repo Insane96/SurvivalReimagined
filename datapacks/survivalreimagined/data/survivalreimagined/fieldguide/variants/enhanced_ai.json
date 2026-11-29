@@ -58,10 +58,6 @@
           "nbt": "{survivalreimagined_default:1b}"
         },
         {
-          "id": "miner",
-          "nbt": "{HandItems:[{id:\"minecraft:wooden_pickaxe\"}]}"
-        },
-        {
           "id": "fisher",
           "nbt": "{HandItems:[{id:\"minecraft:fishing_rod\"}]}"
         },
@@ -81,6 +77,10 @@
         {
           "id": "default",
           "nbt": "{survivalreimagined_default:1b}"
+        },
+        {
+          "id": "miner",
+          "nbt": "{HandItems:[{id:\"minecraft:wooden_pickaxe\"}]}"
         },
         {
           "id": "fisher",

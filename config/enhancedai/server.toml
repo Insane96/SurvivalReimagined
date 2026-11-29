@@ -1001,9 +1001,9 @@
 	#Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
 	[Mobs."Lunge at target"]
 		#Chance for a mob to be able to lunge. Rolled when the mob spawns.
-		# Default: 1.0
+		# Default: 0.3
 		# Range: 0.0 ~ 1.0
-		Chance = 1.0
+		Chance = 0.3
 		#Minimum distance from the target to lunge
 		# Default: 3.0
 		# Range: 0.0 ~ 32.0
