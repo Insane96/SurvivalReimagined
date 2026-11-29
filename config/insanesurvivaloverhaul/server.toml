@@ -13,7 +13,7 @@
 "Enable World" = true
 
 [Animals]
-	#Animals age, changing size and possibly dying of old age. Configurable via livestock data. Adult and elder sheep drop more wool and, with the Livestock data pack enabled, adults and elders drop more goodies.
+	#Animals age, changing size. Elders are slower and, if enabled, die of old age. Configurable via livestock data. Adult sheep drop double wool and elder sheep 30% more. With the Livestock data pack enabled, the same applies to the loot of adults and elders.
 	"Enable Aging" = true
 	#Slower egg laying and wool regrowth, cooldown on milking (and stewing) and changed chance for chickens from eggs. Configurable via livestock data.
 	"Enable Animal products" = true
@@ -28,15 +28,15 @@
 	#Changes to scutes and scute-related items: turtle and armadillo scutes drop as stackable blocks, the Turtle Helmet gives Oxygen Bonus instead of Water Breathing and Armadillo Scutes brew the Potion of Resistance.
 	"Enable Scutes" = true
 
-	#Animals age, changing size and possibly dying of old age. Configurable via livestock data. Adult and elder sheep drop more wool and, with the Livestock data pack enabled, adults and elders drop more goodies.
+	#Animals age, changing size. Elders are slower and, if enabled, die of old age. Configurable via livestock data. Adult sheep drop double wool and elder sheep 30% more. With the Livestock data pack enabled, the same applies to the loot of adults and elders.
 	[Animals.Aging]
 		#If true, animals die of old age.
-		"Die of old age" = true
+		"Die of old age" = false
 		#If Die of old age is disabled you can still make animals grow up to this age
 		#Allowed Values: YOUNG, ADULT, ELDER
 		"Stop at" = "ELDER"
 		#If fed a poisonous potato, animals will stop aging.
-		"Stop aging with poisonous potato" = true
+		"Stop aging with poisonous potato" = false
 
 	#Slower egg laying and wool regrowth, cooldown on milking (and stewing) and changed chance for chickens from eggs. Configurable via livestock data.
 	[Animals."Animal products"]
@@ -181,6 +181,8 @@
 		"One damage for tool attacking" = true
 		#In vanilla, if you attack as soon as you just attacked you already deal 20% of the full damage. This changes that to 0%.
 		"No damage when spamming" = true
+		#If enabled, armor worn on the body by mobs (e.g. Horse Armor) loses durability when the mob is hurt, like the player's armor. In vanilla only Wolf Armor does. Only affects body armor that has durability, e.g. Horse Armor with the armor rework data pack.
+		"Damage body armor" = true
 
 	#Adds a new attribute that deals bonus damage that bypasses armor
 	[Combat."Piercing damage"]
@@ -602,6 +604,8 @@
 	"Enable Repair kits" = true
 	#Adds the Explosive Barrel, a block that explodes instantly (no fuse) when powered, set on fire, hit by a burning projectile or caught in another explosion. All the blocks destroyed by its explosion are dropped.
 	"Enable Explosive barrel" = true
+	#Prevents enchanted items from being wasted as crafting ingredients, as fuel or by smelting. If Rune Enchanting is installed, items with runes count as enchanted.
+	"Enable Enchanted items restrictions" = true
 
 	#Wooden items have bonuses when used in sunlight.
 	[Items."Ecologic wood"]
@@ -681,6 +685,15 @@
 		# Range: 0.5 ~ 1.7976931348623157E308
 		"Explosion power" = 4.0
 
+	#Prevents enchanted items from being wasted as crafting ingredients, as fuel or by smelting. If Rune Enchanting is installed, items with runes count as enchanted.
+	[Items."Enchanted items restrictions"]
+		#If true, enchanted items can't be used in crafting recipes (e.g. an enchanted bow to craft a dispenser). Special recipes, such as repairing, are not affected.
+		"No crafting" = true
+		#If true, enchanted items can't be used as furnace fuel.
+		"No fuel" = true
+		#If true, enchanted items can't be smelted (e.g. an enchanted golden sword into nuggets).
+		"No smelting" = true
+
 [Mining]
 	#Various changes for different materials and ores.
 	"Enable Materials and ores" = true
@@ -694,7 +707,7 @@
 	"Enable Recycling" = true
 	#Adds the Mining Charge, a directional charge that, after a short fuse, digs a tunnel in the direction it's facing. All the blocks it destroys are dropped and entities in the tunnel are hurt.
 	"Enable Mining charge" = true
-	#Makes the Stonecutter reversible between full blocks of the same family: if the Stonecutter turns A into B and A into C (1 to 1), B and C can be cut back into A and into each other. Recipes added by data packs and other mods count too. Blocks in the `insanesurvivaloverhaul:stonecutter_reverse_blacklist` and `insanelib:recipe_removal` item tags are ignored. Changes apply on the next /reload. `/insanesurvivaloverhaul stonecutter_families dump` writes every family found to `logs/insanesurvivaloverhaul/`.
+	#Makes the Stonecutter reversible between blocks of the same family (only full blocks by default): if the Stonecutter turns A into B and A into C (1 to 1), B and C can be cut back into A and into each other. Recipes added by data packs and other mods count too. Blocks in the `insanesurvivaloverhaul:stonecutter_reverse_blacklist` and `insanelib:recipe_removal` item tags are ignored. Changes apply on the next /reload. `/insanesurvivaloverhaul stonecutter_families dump` writes every family found to `logs/insanesurvivaloverhaul/`.
 	"Enable Reversible stonecutting" = true
 
 	#Various changes for different materials and ores.
@@ -757,7 +770,7 @@
 		# Range: 0.0 ~ 1.7976931348623157E308
 		"Entity damage" = 10.0
 
-	#Makes the Stonecutter reversible between full blocks of the same family: if the Stonecutter turns A into B and A into C (1 to 1), B and C can be cut back into A and into each other. Recipes added by data packs and other mods count too. Blocks in the `insanesurvivaloverhaul:stonecutter_reverse_blacklist` and `insanelib:recipe_removal` item tags are ignored. Changes apply on the next /reload. `/insanesurvivaloverhaul stonecutter_families dump` writes every family found to `logs/insanesurvivaloverhaul/`.
+	#Makes the Stonecutter reversible between blocks of the same family (only full blocks by default): if the Stonecutter turns A into B and A into C (1 to 1), B and C can be cut back into A and into each other. Recipes added by data packs and other mods count too. Blocks in the `insanesurvivaloverhaul:stonecutter_reverse_blacklist` and `insanelib:recipe_removal` item tags are ignored. Changes apply on the next /reload. `/insanesurvivaloverhaul stonecutter_families dump` writes every family found to `logs/insanesurvivaloverhaul/`.
 	[Mining."Reversible stonecutting"]
 		#If true, no recipe is added: every family found is written to the log with its blocks instead. Useful to check the families before actually adding the recipes.
 		"Log only" = false
@@ -767,6 +780,8 @@
 		# Default: 15
 		# Range: > 2
 		"Large family warning" = 15
+		#If true, only full blocks are part of the families. If false, non-full blocks cut 1 to 1 (stairs, walls, ...) are part of them too, and can be cut back into the full blocks. Slabs are still excluded, as the Stonecutter makes 2 of them.
+		"Full blocks only" = true
 
 [Misc]
 	#Changes how fast entities consume and refill air, and how drowning damage scales.
@@ -939,7 +954,7 @@
 		# Range: > -2147483648
 		"Damage to break vehicles" = 2
 		#If true, makes ocelots transform into cats when tamed. Like pre ocelot-cat split.
-		"Ocelot to cat" = true
+		"Ocelot to cat" = false
 		#Max amount of matching, repairable items that can be merged together in a crafting grid to combine their durability (vanilla's repair recipe). Vanilla is 2.
 		# Default: 9
 		# Range: 2 ~ 9
@@ -948,7 +963,7 @@
 		"Teleport dragon egg only on right click" = true
 		#Eyes of Ender will never break when thrown. Vanilla has a 20% chance to break
 		"Unbreakable eyes of ender" = true
-		#Honeycombs from sheared Beehives and Bee Nests drop out of a free face (the clicked one if possible) instead of spawning inside the block
+		#Honeycombs from sheared Beehives and Bee Nests drop out of a free face (the front one if possible) instead of spawning inside the block
 		"Honeycombs drop from face" = true
 
 		[Misc.Tweaks.Parrot]
@@ -1117,6 +1132,8 @@
 	"Enable Minecarts" = true
 	#Armor slows down the player. Enchantment Weights are controlled via json in this feature's folder. Please note that default mods' armor slowdown is done through item definitions within the combat_rework data pack
 	"Enable Weighted armor" = false
+	#When players have a step height higher than vanilla, ledges higher than vanilla's step height are climbed slowly instead of being stepped up instantly.
+	"Enable Ledge climbing" = true
 
 	#Players's slides down climbable blocks faster and stands still when opening an interface
 	[Movement."Better climbable"]
@@ -1209,6 +1226,21 @@
 	[Movement."Weighted armor"]
 		#Formula to calculate the slowdown of a piece of armor. Variables available are: armor, armor_toughness. This is evaluated with EvalEx https://ezylang.github.io/EvalEx/concepts/parsing_evaluation.html. Please note that 1 means 100% slowdown. Regenerating Absorption counts as Toughness
 		"Slowdown formula" = "(armor * 0.01) * (1 + (armor_toughness * 0.05))"
+
+	#When players have a step height higher than vanilla, ledges higher than vanilla's step height are climbed slowly instead of being stepped up instantly.
+	[Movement."Ledge climbing"]
+		#Step height added to players, letting them climb ledges up to 0.6 + this blocks high. Players need to rejoin the world to apply changes.
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		"Player step height bonus" = 0.5
+		#Step ups higher than this are climbed instead of being instant. Vanilla step height is 0.6.
+		# Default: 0.6
+		# Range: 0.0 ~ 10.0
+		"Max instant step height" = 0.6
+		#Upward speed applied while climbing a ledge, before gravity and air drag (0.4 climbs ~0.31 blocks per tick). Vanilla ladders use 0.2 (~0.12 blocks per tick).
+		# Default: 0.4
+		# Range: 0.0 ~ 5.0
+		"Climb speed" = 0.4
 
 [Respawn]
 	#Gives the player the Ghostly effect on respawn, making you really hard to see for mobs.
@@ -1357,6 +1389,8 @@
 		"Allow sleeping even when not tired" = false
 		#If true, sets the playersSleepingPercentage game rule to 1 so tired players can sleep no matter how many players on a server.
 		"Force one player sleep" = true
+		#Phantoms spawned by tiredness will only target tired players, more likely the ones with higher levels of Tired. Requires 'Tired Tied Phantoms'.
+		"Tired phantoms target tired" = true
 
 		[Sleep.Tiredness."Energy boost"]
 			#If the player has energy boost, reduce tiredness by this value (multiplied by the effect level) each tick.

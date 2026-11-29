@@ -14,7 +14,8 @@
 # Sources:
 # - Breeding and Aging: ISO's Breeding, Well fed and Aging features (config/insanesurvivaloverhaul/server.toml) and its
 #   prevent_breeding tag (Cows, Pigs, Sheep... fall in love on their own; Chickens are bred by hand). Aging: young
-#   animals are small, adults bigger, elders back to normal size and slower. Poisonous Potato: grown animals only.
+#   animals are small, adults bigger, elders back to normal size and slower; `Die of old age` is false, so elders stay
+#   elders (the lifespan tags only set how fast they get there). Adults drop double, elders 30% more (livestock_drops_*).
 #   Golden Dandelion: Tiny Takeover Backport. Fail chance and twins hook BabyEntitySpawnEvent, which egg layers and
 #   pregnancies never fire (Frog, Sniffer, Naturalist's EggLayingBreedGoal, Ecologics' Penguin): no fail, no twins.
 #   Turtles have their own ISO mixin for the fail chance, but still lay one clutch: no twins.
@@ -54,9 +55,9 @@ JOURNAL = {
         "unlock": "lifespan.",
         "hint": "Discover an animal that grows old to unlock this page.",
         "texts": [
-            "Many animals keep aging after they grow up: young animals are small, adults are bigger, and elders shrink back a little and get slower. Elders end up dying of old age. Each animal's page says how long its life is.",
-            "Adults and elders drop more when killed, and they give more Wool when sheared.",
-            "Feeding a Poisonous Potato to a grown animal stops its aging for good: it gets poisoned, but survives. A Golden Dandelion used on a baby stops it from growing up.",
+            "Many animals keep aging after they grow up: young animals are small, adults are bigger, and elders shrink back a little, get slower and fail breeding more often. Once elders, they stay elders. Each animal's page says how fast it ages.",
+            "Adults drop more when killed and give more Wool when sheared. Elders still drop more than young animals, but less than adults.",
+            "A Golden Dandelion used on a baby stops it from growing up.",
         ],
     },
     "tiredness": {

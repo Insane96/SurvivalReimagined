@@ -8,6 +8,10 @@
 * Dried Ghasts can no longer be crafted: they are found in Nether Fossils and given by Piglins when bartering
 * Withers and Ender Dragons have 300 health instead of 500, at every level
 * Armored, Summoner and Ultimate Withers have less armor, as ISO's armor formula made it much stronger than intended
+* Copper and Netherite Horse Armor and every Nautilus Armor follow ISO's new Horse Armor: they have durability, can be repaired with their material and no longer stack
+  * Copper 10 armor and 2 regenerating absorption, Netherite 20 armor with knockback resistance and a slight slowdown. Nautilus Armor has the same stats as the Horse Armor of its material
+  * Copper and Netherite Horse Armor now have 4 rune sockets and accept the same runes as the other Horse Armor
+  * Nautilus Armor now has rune sockets too (4, Golden 5) and accepts the Horse Armor runes that make sense on a swimming mount: no Frost Walker, Respiration, Depth Strider, Feather Falling, Hoppy, Step Up, Soul Speed or Fire Guardian
 * Updated Mods
   * Amendments 2.3.0 -> 2.3.1
     * Fixed a rendering issue with held Torches
@@ -22,9 +26,30 @@
   * Immersive Gateways 0.0.7 -> 0.0.8
     * Gateways no longer generate inside other structures or cut trees in half
     * Fixed the generation of Ice and Jungle Gateways and of waterlogged blocks in their structures
+  * InsaneSurvivalOverhaul 5.16.8.0 -> 5.16.9.0
+    * You can step up to 1.1 blocks: ledges higher than half a block are climbed like a ladder instead of stepped up instantly
+    * Enchanted items and items with Runes can no longer be used in crafting recipes (e.g. an enchanted Bow to craft a Dispenser), smelted or used as fuel. Repairing still works
+    * Horse Armor has durability: it wears out when the horse is hurt and can be repaired with its material. It never breaks, but stops protecting at 1 durability until repaired. It no longer stacks
+    * Horse Armor has the stats of a full player armor set of its material: Leather 5 armor and 4 regenerating absorption, Golden 9, Iron 12 and 2 regenerating absorption, Diamond 16 with knockback resistance. Iron and Diamond slightly slow down the horse
+    * Copper Armor increased from 9 to 10 total armor, Iron from 11 to 12, Netherite from 18 to 20. Chainmail and Iron Armor last longer and a full Iron set slows down your sprint less (-15% instead of -25%)
+    * The regenerating absorption of the mount you're riding is shown above its health
+    * Animals no longer die of old age: once they become elders they stay elders. Donkeys, Mules and Camels now age too
+    * Elder animals are less slow, drop 30% more loot and Wool than young ones instead of double, and fail breeding a bit more often
+    * A Poisonous Potato no longer stops an animal's aging, and animals that had stopped start aging again
+    * Taming an Ocelot no longer turns it into a Cat
+    * Phantoms that come for tired players only attack tired players, more often the most tired
+    * The Shortbow has 4 rune sockets instead of 3
+    * Honeycombs from sheared Beehives and Bee Nests drop out of the front face
+    * EMI can fill Fletching Table recipes from the inventory
+    * Fixed elder animals losing their slowness after reloading the world
   * JEI 19.76.1.481 -> 19.76.1.484
   * ModernFix 5.27.27 -> 5.28.0
   * OctoLib 0.6.3.2 -> 0.6.3.3
+  * Progressive Bosses 5.0.0.4-alpha -> 5.0.1.0-alpha
+    * Corrupted End Crystals are crafted with a Dragon Egg surrounded by 4 End Crystals, giving 4 Corrupted End Crystals
+    * Respawning the Ender Dragon with a number of Corrupted End Crystals that doesn't match any Dragon level fails and the crystals drop
+    * Elder Guardians from trial spawners no longer get stronger when another Elder Guardian dies nearby, and don't make others stronger
+    * Added EMI info pages for some of the mod's blocks and items
   * RuneEnchanting 1.5.5.1 -> 1.6.0.0-beta
     * Tools, weapons and armor now have 4 Rune sockets no matter the material (Golden ones 5), so stronger materials no longer get fewer. Bows, Crossbows, Tridents and other mods' equipment have 4 too, Fishing Rods, Shears and Brushes 3
     * Horse and Wolf Armor follow the same rules as player armor

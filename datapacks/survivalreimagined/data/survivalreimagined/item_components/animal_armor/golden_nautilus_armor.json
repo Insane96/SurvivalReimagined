@@ -1,12 +1,15 @@
 {
-    "item": "minecraft:diamond_horse_armor",
+    "item": "minecraft:golden_nautilus_armor",
+    "priority": 1,
     "components": {
+        "minecraft:max_damage": 64,
+        "minecraft:max_stack_size": 1,
         "minecraft:attribute_modifiers": {
             "modifiers": [
                 {
                     "type": "minecraft:generic.armor",
                     "id": "minecraft:armor.body",
-                    "amount": 11.0,
+                    "amount": 9.0,
                     "operation": "add_value",
                     "slot": "body"
                 }

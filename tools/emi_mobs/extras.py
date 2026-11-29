@@ -86,8 +86,7 @@ add(["minecraft:wolf", "minecraft:cat", "minecraft:parrot"], "Amendments `pets_f
 add("minecraft:wolf", "Quark `Pat The Dogs`", "si accarezzano (tasto destro a mano vuota da accovacciato)")
 add("minecraft:wolf", "Let Sleeping Dogs Lie", "seduti a lungo si sdraiano")
 add("minecraft:wolf", "Vanilla Backport `wolf_sound_variants`", "varianti di verso")
-add("minecraft:ocelot", "ISO `Ocelot to cat`", "addomesticato diventa un Gatto")
-add("minecraft:cat", "ISO `Ocelot to cat`", "si ottiene anche addomesticando un Ocelot; villaggi senza gatti; c'è quello della Swamp Hut")
+add("minecraft:cat", "ISO `Ocelot to cat` = false", "non si ottiene dagli Ocelot; c'è quello della Swamp Hut e il CatSpawner vanilla li fa comparire nei villaggi costruiti dai giocatori (almeno 5 letti entro 48 blocchi)")
 add("minecraft:parrot", "ISO Livestock", "addomesticati e fatti innamorare solo con Semi di Melone e Zucca")
 add("minecraft:parrot", "Vibrant Parrots", "colori diversi; innamorati depongono un uovo del loro colore; restano sulla spalla in volo/caduta; si tolgono accovacciandosi; Bird Cage")
 add("minecraft:parrot", "ISO `Shoulder dismount fall distance` 4", "cadono dalla spalla solo dopo una caduta di qualche blocco")
@@ -115,11 +114,11 @@ add(["minecraft:fox", "minecraft:rabbit"], "Naturalist forest foxes/rabbits", "s
 add("minecraft:bee", "Enhanced AI `Bee hive navigation`", "si allontanano meno dall'alveare")
 add(["minecraft:turtle", "minecraft:armadillo"], "ISO `Scutes`", "le scaglie cadono come blocco impilabile")
 add("minecraft:armadillo", "ISO `Disable armadillo brushing`", "non si spazzolano: le scaglie si raccolgono quando le perde")
-add(["minecraft:wolf", "minecraft:horse", "minecraft:parrot"], "ISO Aging", "invecchiano e muoiono di vecchiaia (`Die of old age` = true; una Poisonous Potato li ferma, vale per tutti i mob con un tag lifespan)")
+add(["minecraft:wolf", "minecraft:horse", "minecraft:parrot"], "ISO Aging", "invecchiano ma non muoiono di vecchiaia (`Die of old age` e `Stop aging with poisonous potato` = false, da ISO 5.16.9.0 vale anche per Asini, Muli e Cammelli)")
 add("minecraft:cat", "ISO Aging", "non invecchia: non è in nessun tag `*_lifespan`")
 
 # --- bosses
-add("minecraft:ender_dragon", "Progressive Bosses Dragon", "2 definizioni: base (livello 0) e corrupted (livello 4 = respawn con 4 Corrupted End Crystal, ricetta End Crystal + Dragon Egg). Si rigenera da sola e dai cristalli (di più dai corrotti); distruggere un cristallo che la cura la ferisce; più danno in volo, meno da appollaiata e dalle esplosioni; si arrabbia col danno (più veloce, più attacchi); acid ball con nube, blast attack che respinge lontano, carica, minion Shulker; sotto metà vita può far rinascere cristalli (con Phantom); gabbie sulle torri, alcune con cristalli corrotti; cristalli immuni alle altre esplosioni; gabbie con ossidiana agli angoli. Con 1-3 cristalli corrotti non c'è definizione e parte il Drago vanilla (in TODO.md)")
+add("minecraft:ender_dragon", "Progressive Bosses Dragon", "2 definizioni: base (livello 0) e corrupted (livello 4 = respawn con 4 Corrupted End Crystal, ricetta Dragon Egg + 4 End Crystal -> 4). Si rigenera da sola e dai cristalli (di più dai corrotti); distruggere un cristallo che la cura la ferisce; più danno in volo, meno da appollaiata e dalle esplosioni; si arrabbia col danno (più veloce, più attacchi); acid ball con nube, blast attack che respinge lontano, carica, minion Shulker; sotto metà vita può far rinascere cristalli (con Phantom); gabbie sulle torri, alcune con cristalli corrotti; cristalli immuni alle altre esplosioni; gabbie con ossidiana agli angoli. Con 1-3 cristalli corrotti non c'è definizione e parte il Drago vanilla (in TODO.md)")
 add("minecraft:wither", "Progressive Bosses Wither", "4 varianti: base (evocazione normale) e, con Corrupted Soul Sand al centro (1/2/3 Nether Star), armored, summoner, ultimate (solo nel Nether). Tutte: si rigenera, si cura con le uccisioni dei teschi, raffiche di teschi quando colpito, cariche sotto metà vita e se non ti vede, esplode alla morte, ogni uccisione lascia una Wither Rose. Armored: armatura alta; summoner: Wither Minion (alcuni con arco) e cura alta; ultimate: tutto. Dalla armored in su le esplosioni ignorano i blocchi wither-proof")
 add("minecraft:wither", "Explosion Overhaul", "nessun knockback dalle esplosioni")
 
@@ -140,7 +139,7 @@ DOVE = {
  "minecraft:allay": "nelle gabbie delle Pillager Outpost e nella Woodland Mansion (DnT)",
  "minecraft:bee": "dai Bee Nest sugli alberi (foreste di betulle, pianure, prati, ciliegi) e dagli alveari",
  "minecraft:breeze": "solo dai trial spawner (Trial Chambers, Hellish Trials)",
- "minecraft:cat": "Swamp Hut (DnT) e addomesticando un Ocelot; ?i villaggi abbandonati non ne generano (pool vuoto), da verificare se il CatSpawner vanilla li fa comparire vicino ai letti",
+ "minecraft:cat": "Swamp Hut (DnT); ?i villaggi abbandonati non ne generano (pool vuoto), da verificare se il CatSpawner vanilla li fa comparire vicino ai letti",
  "minecraft:elder_guardian": "nell'Ocean Monument (DnT Trident Trial Monument), piazzati e da trial spawner",
  "minecraft:ender_dragon": "nell'End, si può far rinascere con 4 End Crystal sul portale",
  "minecraft:endermite": "a volte da una Ender Pearl lanciata; spawner in Formations Nether e Philips' Ruins",
