@@ -1,4 +1,4 @@
-# Upcoming
+# 4.11.0
 * Sliding down Supplementaries' Ropes is no longer as fast as free falling: they now work like Ladders
 * Added Field Guide
   * Get a spyglass and start scanning (or just kill 'em)
