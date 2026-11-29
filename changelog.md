@@ -5,6 +5,8 @@
 * Disabled Supplementaries' Skeleton Horse to Zombie Horse conversion, as it needs Rotten Flesh, which isn't in the pack
 * Disabled Bits and Balance's Phantom carrying options (double damage, automatic drop, drop on hit), as Phantoms grab players with Enhanced AI
 * Dried Ghasts can no longer be crafted: they are found in Nether Fossils and given by Piglins when bartering
+* Withers and Ender Dragons have 300 health instead of 500, at every level
+* Armored, Summoner and Ultimate Withers have less armor, as ISO's armor formula made it much stronger than intended
 * Updated Mods
   * Amendments 2.3.0 -> 2.3.1
     * Fixed a rendering issue with held Torches
