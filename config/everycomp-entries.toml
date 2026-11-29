@@ -1,6 +1,3 @@
-		[types.stone_type.naturalist]
-			shellstone = true
-
 		[types.stone_type.quark]
 			soul_sandstone = true
 			limestone = true

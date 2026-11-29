@@ -1,9 +1,0 @@
-{
-    "type": "emi:info",
-    "stacks": [
-        "item:naturalist:morsel"
-    ],
-    "text": [
-        "emi.info.naturalist.morsel"
-    ]
-}

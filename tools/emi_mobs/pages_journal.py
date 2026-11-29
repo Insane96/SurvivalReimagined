@@ -17,7 +17,7 @@
 #   animals are small, adults bigger, elders back to normal size and slower; `Die of old age` is false, so elders stay
 #   elders (the lifespan tags only set how fast they get there). Adults drop double, elders 30% more (livestock_drops_*).
 #   Golden Dandelion: Tiny Takeover Backport. Fail chance and twins hook BabyEntitySpawnEvent, which egg layers and
-#   pregnancies never fire (Frog, Sniffer, Naturalist's EggLayingBreedGoal, Ecologics' Penguin): no fail, no twins.
+#   pregnancies never fire (Frog, Sniffer, Ecologics' Penguin): no fail, no twins.
 #   Turtles have their own ISO mixin for the fail chance, but still lay one clutch: no twins.
 # - Tiredness: ISO's Tiredness (sleeping needs the Tired effect and is then allowed by day too, Tired II+ slows you and
 #   brings Phantoms, fake mob sounds and steps, more time skipped when more tired, Energy Boost from

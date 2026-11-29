@@ -1,9 +1,0 @@
-{
-    "type": "emi:info",
-    "stacks": [
-        "item:naturalist:glow_goop"
-    ],
-    "text": [
-        "emi.info.naturalist.glow_goop"
-    ]
-}

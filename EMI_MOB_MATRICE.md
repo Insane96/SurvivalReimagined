@@ -44,7 +44,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Strutture**: Woodland Mansion (DnT Illager Manor) (piazzato)
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `minecraft:axolotl_food` = tropical_fish_bucket, naturalist:anglerfish_bucket, naturalist:bass_bucket, naturalist:blobfish_bucket, naturalist:catfish_bucket, naturalist:piranha_bucket (ultimo: naturalist)
+- **Cibo (tag)**: `minecraft:axolotl_food` = tropical_fish_bucket (ultimo: minecraft)
 
 ### Bat (`minecraft:bat`)
 - **Dove (biomi)**: quasi tutto l'Overworld (56/57; manca: Deep Dark)
@@ -71,7 +71,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: Overworld: Mangrove Swamp
 - **Strutture**: Adventure Dungeons (trial spawner); Jungle Temple (DnT) (piazzato, spawn naturale); Trial Chambers (trial spawner)
 - EAI Climbing: sale le scale a pioli
-- EAI Leaders: alcuni sono leader e chiamano rinforzi
+- EAI Leaders: alcuni sono leader e chiamano rinforzi; nel pack hanno stendardo nero e armatura (preset MPR `survivalreimagined:leaders`)
 - EAI Lunge at target: si ferma un attimo e poi si lancia contro il bersaglio
 - EAI MPR `overworld_skeletons`: armatura (più spesso con la luna piena e in profondità), meno preciso
 - EAI MPR `scale/skeletons`: più piccoli a caso
@@ -88,6 +88,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 
 ### Camel (`minecraft:camel`)  · A D S T X
 - **Dove (biomi)**: Overworld: Desert
+- ISO Aging: vita molto lunga
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
 - Ecologics `camelChestsEnabled`: gli si può mettere una Chest
@@ -98,17 +99,17 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 ### Cat (`minecraft:cat`)  · D S X
 - **Dove (biomi)**: —
 - **Strutture**: Swamp Hut (DnT) (spawn naturale)
-- **Altre fonti**: Swamp Hut (DnT) e addomesticando un Ocelot; ?i villaggi abbandonati non ne generano (pool vuoto), da verificare se il CatSpawner vanilla li fa comparire vicino ai letti
+- **Altre fonti**: Swamp Hut (DnT); ?i villaggi abbandonati non ne generano (pool vuoto), da verificare se il CatSpawner vanilla li fa comparire vicino ai letti
 - ISO Aging: non invecchia: non è in nessun tag `*_lifespan`
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
 - ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
-- ISO `Ocelot to cat`: si ottiene anche addomesticando un Ocelot; villaggi senza gatti; c'è quello della Swamp Hut
+- ISO `Ocelot to cat` = false: non si ottiene dagli Ocelot; c'è quello della Swamp Hut e il CatSpawner vanilla li fa comparire nei villaggi costruiti dai giocatori (almeno 5 letti entro 48 blocchi)
 - EAI MPR `small_animals`: attacco più debole
 - Amendments `pets_follow_teleports`: gli animali che ti seguono si teletrasportano con te (anche portali)
 - Bits and Balance `friendlyFireFriendlies`: non puoi colpire per sbaglio i tuoi animali
 - Supplementaries Cage: catturabile in gabbia
-- **Cibo (tag)**: `minecraft:cat_food` = cod, salmon, naturalist:anglerfish, naturalist:bass, naturalist:blobfish, naturalist:catfish, naturalist:piranha (ultimo: naturalist)
+- **Cibo (tag)**: `minecraft:cat_food` = cod, salmon (ultimo: minecraft)
 
 ### Cave Spider (`minecraft:cave_spider`)  · D S T X
 - **Dove (biomi)**: Overworld: Sulfur Caves
@@ -122,14 +123,13 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **OFF**: Parkour (feature spenta)
 
 ### Chicken (`minecraft:chicken`)  · A D S T X
-- **Dove (biomi)**: Overworld: Bamboo Jungle, Birch Forest, Dappled Forest, Dark Forest, Flower Forest, Forest, Grove, Jungle, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Plains, Snowy Taiga, Sparse Jungle, Sunflower Plains, Taiga, Windswept Forest, Windswept Gravelly Hills, Windswept Hills
+- **Dove (biomi)**: Overworld: Bamboo Jungle, Birch Forest, Dappled Forest, Dark Forest, Flower Forest, Forest, Grove, Jungle, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Plains, Savanna, Savanna Plateau, Snowy Taiga, Sparse Jungle, Sunflower Plains, Swamp, Taiga, Windswept Forest, Windswept Gravelly Hills, Windswept Hills, Windswept Savanna
 - **Strutture**: Incendium (piazzato); Woodland Mansion (DnT Illager Manor) (piazzato)
 - ISO Aging: vita breve
 - ISO Animal products: uova più lente; da un uovo lanciato esce un pulcino 1 volta su 8
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Crops (`chicken_food_items`): si nutrono solo con Semi di Melone, Zucca e Torchflower; gli altri semi (grano, barbabietola, lino, carota) le attirano soltanto
 - EAI MPR `small_animals`: attacco più debole
-- Naturalist `remove_farm_animals_savanna/swamp`: niente in savane e paludi
 - Quark `Grab Chickens`: si prende in testa e rallenta la caduta (Slowness)
 - Supplementaries Cage: catturabile in gabbia
 - Supplementaries Fodder: mangia il Fodder
@@ -141,13 +141,12 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - EAI MPR `scale/sea_creatures`: dimensioni casuali
 
 ### Cow (`minecraft:cow`)  · A D S T X
-- **Dove (biomi)**: Overworld: Bamboo Jungle, Birch Forest, Dappled Forest, Dark Forest, Flower Forest, Forest, Grove, Jungle, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Plains, Snowy Taiga, Sparse Jungle, Sunflower Plains, Taiga, Windswept Forest, Windswept Gravelly Hills, Windswept Hills
+- **Dove (biomi)**: Overworld: Bamboo Jungle, Birch Forest, Dappled Forest, Dark Forest, Flower Forest, Forest, Grove, Jungle, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Plains, Savanna, Savanna Plateau, Snowy Taiga, Sparse Jungle, Sunflower Plains, Swamp, Taiga, Windswept Forest, Windswept Gravelly Hills, Windswept Hills, Windswept Savanna
 - **Strutture**: Woodland Mansion (DnT Illager Manor) (piazzato)
 - ISO Aging: vita lunga
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
 - ISO `Fluid cooldown`: si mungono una volta ogni tanto (anche lo stufato del Mooshroom)
-- Naturalist `remove_farm_animals_savanna/swamp`: niente in savane e paludi
 - Supplementaries Cage: catturabile in gabbia da cucciolo
 - Supplementaries Fodder: mangia il Fodder
 - Vanilla Backport `farm_animal_variants` = false: spento: nessuna variante
@@ -173,6 +172,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 
 ### Donkey (`minecraft:donkey`)  · A D T X
 - **Dove (biomi)**: Overworld: Meadow, Plains, Savanna, Savanna Plateau, Sunflower Plains, Windswept Savanna
+- ISO Aging: vita molto lunga
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
 - ISO `Equine attributes`: statistiche fisse per specie (niente genetica), da `equine_attributes.json`
@@ -194,7 +194,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - EAI Drowning targets: afferra i bersagli e li porta sott'acqua
 - EAI Fisher mobs: a volte ha una canna da pesca e ti tira a sé
 - EAI Jump: salta sul posto se sei poco più in alto
-- EAI Leaders: alcuni sono leader e chiamano rinforzi
+- EAI Leaders: alcuni sono leader e chiamano rinforzi; nel pack hanno stendardo nero e armatura (preset MPR `survivalreimagined:leaders`)
 - EAI Lunge at target: si ferma un attimo e poi si lancia contro il bersaglio
 - EAI MPR `overworld_zombies_equipment`: armatura (anche rame) e armi/attrezzi, più spesso con la luna piena, alla luce del cielo e in profondità
 - EAI MPR `zombies`, `scale/zombies`: più piccoli a caso; nelle grotte dell'Overworld alcuni sono minatori (più in profondità, più spesso)
@@ -219,7 +219,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 ### Ender Dragon (`minecraft:ender_dragon`)
 - **Dove (biomi)**: —
 - **Altre fonti**: nell'End, si può far rinascere con 4 End Crystal sul portale
-- Progressive Bosses Dragon: 2 definizioni: base (livello 0) e corrupted (livello 4 = respawn con 4 Corrupted End Crystal, ricetta End Crystal + Dragon Egg). Si rigenera da sola e dai cristalli (di più dai corrotti); distruggere un cristallo che la cura la ferisce; più danno in volo, meno da appollaiata e dalle esplosioni; si arrabbia col danno (più veloce, più attacchi); acid ball con nube, blast attack che respinge lontano, carica, minion Shulker; sotto metà vita può far rinascere cristalli (con Phantom); gabbie sulle torri, alcune con cristalli corrotti; cristalli immuni alle altre esplosioni; gabbie con ossidiana agli angoli. Con 1-3 cristalli corrotti non c'è definizione e parte il Drago vanilla (in TODO.md)
+- Progressive Bosses Dragon: 2 definizioni: base (livello 0) e corrupted (livello 4 = respawn con 4 Corrupted End Crystal, ricetta Dragon Egg + 4 End Crystal -> 4). Si rigenera da sola e dai cristalli (di più dai corrotti); distruggere un cristallo che la cura la ferisce; più danno in volo, meno da appollaiata e dalle esplosioni; si arrabbia col danno (più veloce, più attacchi); acid ball con nube, blast attack che respinge lontano, carica, minion Shulker; sotto metà vita può far rinascere cristalli (con Phantom); gabbie sulle torri, alcune con cristalli corrotti; cristalli immuni alle altre esplosioni; gabbie con ossidiana agli angoli. Con 1-3 cristalli corrotti non c'è definizione e parte il Drago vanilla (in TODO.md)
 
 ### Enderman (`minecraft:enderman`)  · D X
 - **Dove (biomi)**: quasi tutto l'Overworld (55/57; manca: Deep Dark, Mushroom Fields); Nether: Inverted Forest, Nether Wastes, Soul Sand Valley, Warped Forest, Weeping Valley; End: End Barrens, End Highlands, End Midlands, Small End Islands, The End
@@ -257,7 +257,6 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
 - EAI MPR `small_animals`: attacco più debole
 - Ecologics `foxesAttackSquirrels`: cacciano gli Squirrel
-- Naturalist forest foxes/rabbits: spawn extra nelle foreste
 - Supplementaries Cage: catturabile in gabbia
 - Supplementaries Flute: richiamabile con il Flauto
 - **Cibo (tag)**: `minecraft:fox_food` = glow_berries, sweet_berries (ultimo: minecraft)
@@ -304,7 +303,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 
 ### Horse (`minecraft:horse`)  · A D T X
 - **Dove (biomi)**: Overworld: Plains, Savanna, Savanna Plateau, Sunflower Plains, Windswept Savanna
-- ISO Aging: vita molto lunga; invecchiano e muoiono di vecchiaia (`Die of old age` = true; una Poisonous Potato li ferma, vale per tutti i mob con un tag lifespan)
+- ISO Aging: vita molto lunga; invecchiano ma non muoiono di vecchiaia (`Die of old age` e `Stop aging with poisonous potato` = false, da ISO 5.16.9.0 vale anche per Asini, Muli e Cammelli)
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
 - ISO `Equine attributes`: statistiche fisse per specie (niente genetica), da `equine_attributes.json`
@@ -323,7 +322,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - EAI Climbing: sale le scale a pioli
 - EAI Fisher mobs: a volte ha una canna da pesca e ti tira a sé
 - EAI Jump: salta sul posto se sei poco più in alto
-- EAI Leaders: alcuni sono leader e chiamano rinforzi
+- EAI Leaders: alcuni sono leader e chiamano rinforzi; nel pack hanno stendardo nero e armatura (preset MPR `survivalreimagined:leaders`)
 - EAI Lunge at target: si ferma un attimo e poi si lancia contro il bersaglio
 - EAI MPR `overworld_zombies_equipment`: armatura (anche rame) e armi/attrezzi, più spesso con la luna piena, alla luce del cielo e in profondità
 - EAI MPR `zombies`, `scale/zombies`: più piccoli a caso; nelle grotte dell'Overworld alcuni sono minatori (più in profondità, più spesso)
@@ -380,6 +379,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 ### Mule (`minecraft:mule`)  · A D T X
 - **Dove (biomi)**: —
 - **Altre fonti**: da Cavallo + Asino; con ISO `prevent_breeding` ?solo se si innamorano da soli
+- ISO Aging: vita molto lunga
 - ISO `Equine attributes`: statistiche fisse per specie (niente genetica), da `equine_attributes.json`
 - EAI Stay near dismount: non si allontana da dove scendi
 - Quark `Horses Swim`: nuotano con il giocatore in groppa
@@ -391,9 +391,8 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: Overworld: Bamboo Jungle, Jungle
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
-- ISO `Ocelot to cat`: addomesticato diventa un Gatto
 - Supplementaries Cage: catturabile in gabbia
-- **Cibo (tag)**: `minecraft:ocelot_food` = cod, salmon, naturalist:anglerfish, naturalist:bass, naturalist:blobfish, naturalist:catfish, naturalist:piranha (ultimo: naturalist)
+- **Cibo (tag)**: `minecraft:ocelot_food` = cod, salmon (ultimo: minecraft)
 
 ### Panda (`minecraft:panda`)  · D S T X
 - **Dove (biomi)**: Overworld: Bamboo Jungle, Jungle
@@ -403,7 +402,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 
 ### Parrot (`minecraft:parrot`)  · D S T X
 - **Dove (biomi)**: Overworld: Bamboo Jungle, Jungle
-- ISO Aging: vita molto lunga; invecchiano e muoiono di vecchiaia (`Die of old age` = true; una Poisonous Potato li ferma, vale per tutti i mob con un tag lifespan)
+- ISO Aging: vita molto lunga; invecchiano ma non muoiono di vecchiaia (`Die of old age` e `Stop aging with poisonous potato` = false, da ISO 5.16.9.0 vale anche per Asini, Muli e Cammelli)
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
 - ISO Livestock: addomesticati e fatti innamorare solo con Semi di Melone e Zucca
@@ -411,7 +410,6 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - ISO `Shoulder dismount fall distance` 4: cadono dalla spalla solo dopo una caduta di qualche blocco
 - Amendments `pets_follow_teleports`: gli animali che ti seguono si teletrasportano con te (anche portali)
 - Bits and Balance `friendlyFireFriendlies`: non puoi colpire per sbaglio i tuoi animali
-- Naturalist `parrot_flight`: con un Parrot per spalla e un Bird di Naturalist (`naturalist:bird`) in testa, tenendo premuto salto in aria si sale lentamente (`ParrotFlight`)
 - Supplementaries Cage: catturabile in gabbia
 - Vibrant Parrots: colori diversi; innamorati depongono un uovo del loro colore; restano sulla spalla in volo/caduta; si tolgono accovacciandosi; Bird Cage
 - **Cibo (tag)**: `minecraft:parrot_food` = melon_seeds, pumpkin_seeds, supplementaries:flax_seeds (ultimo: supplementaries)
@@ -424,13 +422,11 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - Enhanced AI (MPR `scale/phantoms`): dimensioni casuali, fino a molto più grandi
 
 ### Pig (`minecraft:pig`)  · A D S T X
-- **Dove (biomi)**: Overworld: Bamboo Jungle, Cherry Grove, Jungle, Old Growth Pine Taiga, Old Growth Spruce Taiga, Plains, Snowy Taiga, Sparse Jungle, Sunflower Plains, Taiga, Windswept Forest, Windswept Gravelly Hills, Windswept Hills
+- **Dove (biomi)**: Overworld: Bamboo Jungle, Birch Forest, Cherry Grove, Dappled Forest, Dark Forest, Flower Forest, Forest, Grove, Jungle, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Plains, Savanna, Savanna Plateau, Snowy Taiga, Sparse Jungle, Sunflower Plains, Swamp, Taiga, Windswept Forest, Windswept Gravelly Hills, Windswept Hills, Windswept Savanna
 - **Strutture**: Woodland Mansion (DnT Illager Manor) (piazzato)
 - ISO Aging: vita media
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- Naturalist `remove_farm_animals_savanna/swamp`: niente in savane e paludi
-- Naturalist `remove_forest_pigs`: niente maiali nelle foreste
 - Supplementaries Cage: catturabile in gabbia da cucciolo
 - Supplementaries Fodder: mangia il Fodder
 - Vanilla Backport `farm_animal_variants` = false: spento: nessuna variante
@@ -443,7 +439,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - EAI Lunge at target: si ferma un attimo e poi si lancia contro il bersaglio
 - EAI Sprint: a volte corre vicino al bersaglio
 - **OFF**: Shielding (`Chance to equip` 0); Parkour (feature spenta)
-- **Cibo (tag)**: `minecraft:piglin_food` = cooked_porkchop, porkchop, naturalist:bushmeat, naturalist:cooked_bushmeat (ultimo: naturalist)
+- **Cibo (tag)**: `minecraft:piglin_food` = cooked_porkchop, porkchop (ultimo: minecraft)
 
 ### Piglin Brute (`minecraft:piglin_brute`)  · D S T X
 - **Dove (biomi)**: —
@@ -481,7 +477,6 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
 - EAI MPR `small_animals`: attacco più debole
-- Naturalist forest foxes/rabbits: spawn extra nelle foreste
 - Quark `Safer Creatures`: meno danno da caduta
 - Supplementaries Cage: catturabile in gabbia
 - Supplementaries Jar: catturabile in un barattolo da cucciolo
@@ -498,13 +493,12 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - EAI MPR `scale/sea_creatures`: dimensioni casuali
 
 ### Sheep (`minecraft:sheep`)  · A D S T X
-- **Dove (biomi)**: Overworld: Bamboo Jungle, Birch Forest, Cherry Grove, Dappled Forest, Dark Forest, Flower Forest, Forest, Grove, Jungle, Meadow, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Plains, Snowy Taiga, Sparse Jungle, Sunflower Plains, Taiga, Windswept Forest, Windswept Gravelly Hills, Windswept Hills
+- **Dove (biomi)**: Overworld: Bamboo Jungle, Birch Forest, Cherry Grove, Dappled Forest, Dark Forest, Flower Forest, Forest, Grove, Jungle, Meadow, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Plains, Savanna, Savanna Plateau, Snowy Taiga, Sparse Jungle, Sunflower Plains, Swamp, Taiga, Windswept Forest, Windswept Gravelly Hills, Windswept Hills, Windswept Savanna
 - **Strutture**: Woodland Mansion (DnT Illager Manor) (piazzato)
 - ISO Aging: vita lunga; adulti e anziani danno più lana
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
 - Name Tag Upgrade: il nome si toglie con le cesoie (prima la lana)
-- Naturalist `remove_farm_animals_savanna/swamp`: niente in savane e paludi
 - Supplementaries Cage: catturabile in gabbia da cucciolo
 - Supplementaries Fodder: mangia il Fodder
 - **Cibo (tag)**: `minecraft:sheep_food` = wheat, supplementaries:flax (ultimo: supplementaries)
@@ -530,7 +524,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Altre fonti**: spawner nei Dungeon
 - ISO `Remove skeletons from fortresses`: non spawna più nelle Fortezze del Nether (anche se lo `spawn_overrides` di DnT lo elenca)
 - EAI Climbing: sale le scale a pioli
-- EAI Leaders: alcuni sono leader e chiamano rinforzi
+- EAI Leaders: alcuni sono leader e chiamano rinforzi; nel pack hanno stendardo nero e armatura (preset MPR `survivalreimagined:leaders`)
 - EAI Lunge at target: si ferma un attimo e poi si lancia contro il bersaglio
 - EAI MPR `overworld_skeletons`: armatura (più spesso con la luna piena e in profondità), meno preciso
 - EAI MPR `scale/skeletons`: più piccoli a caso
@@ -597,7 +591,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: Overworld: Ice Spikes, Snowy Plains
 - **Strutture**: Adventure Dungeons (trial spawner); Philips' Ruins (spawner); Trial Chambers (trial spawner)
 - EAI Climbing: sale le scale a pioli
-- EAI Leaders: alcuni sono leader e chiamano rinforzi
+- EAI Leaders: alcuni sono leader e chiamano rinforzi; nel pack hanno stendardo nero e armatura (preset MPR `survivalreimagined:leaders`)
 - EAI Lunge at target: si ferma un attimo e poi si lancia contro il bersaglio
 - EAI MPR `overworld_skeletons`: armatura (più spesso con la luna piena e in profondità), meno preciso
 - EAI MPR `scale/skeletons`: più piccoli a caso
@@ -724,7 +718,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 
 ### Wolf (`minecraft:wolf`)  · D T X
 - **Dove (biomi)**: Overworld: Forest, Grove, Old Growth Pine Taiga, Old Growth Spruce Taiga, Snowy Taiga, Taiga
-- ISO Aging: vita molto lunga; invecchiano e muoiono di vecchiaia (`Die of old age` = true; una Poisonous Potato li ferma, vale per tutti i mob con un tag lifespan)
+- ISO Aging: vita molto lunga; invecchiano ma non muoiono di vecchiaia (`Die of old age` e `Stop aging with poisonous potato` = false, da ISO 5.16.9.0 vale anche per Asini, Muli e Cammelli)
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
 - ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
@@ -753,7 +747,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - EAI Climbing: sale le scale a pioli
 - EAI Fisher mobs: a volte ha una canna da pesca e ti tira a sé
 - EAI Jump: salta sul posto se sei poco più in alto
-- EAI Leaders: alcuni sono leader e chiamano rinforzi
+- EAI Leaders: alcuni sono leader e chiamano rinforzi; nel pack hanno stendardo nero e armatura (preset MPR `survivalreimagined:leaders`)
 - EAI Lunge at target: si ferma un attimo e poi si lancia contro il bersaglio
 - EAI MPR `overworld_zombies_equipment`: armatura (anche rame) e armi/attrezzi, più spesso con la luna piena, alla luce del cielo e in profondità
 - EAI MPR `zombies`, `scale/zombies`: più piccoli a caso; nelle grotte dell'Overworld alcuni sono minatori (più in profondità, più spesso)
@@ -786,7 +780,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - EAI Climbing: sale le scale a pioli
 - EAI Fisher mobs: a volte ha una canna da pesca e ti tira a sé
 - EAI Jump: salta sul posto se sei poco più in alto
-- EAI Leaders: alcuni sono leader e chiamano rinforzi
+- EAI Leaders: alcuni sono leader e chiamano rinforzi; nel pack hanno stendardo nero e armatura (preset MPR `survivalreimagined:leaders`)
 - EAI Lunge at target: si ferma un attimo e poi si lancia contro il bersaglio
 - EAI MPR `overworld_zombies_equipment`: armatura (anche rame) e armi/attrezzi, più spesso con la luna piena, alla luce del cielo e in profondità
 - EAI MPR `zombies`, `scale/zombies`: più piccoli a caso; nelle grotte dell'Overworld alcuni sono minatori (più in profondità, più spesso)
@@ -842,13 +836,13 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
 - Vanilla Backport `has_nautilus`: cavalcabile sott'acqua, armatura da Nautilus nei loot
-- **Cibo (tag)**: `minecraft:nautilus_food` = cod, cod_bucket, cooked_cod, cooked_salmon, pufferfish, pufferfish_bucket, salmon, salmon_bucket, tropical_fish, tropical_fish_bucket ... (ultimo: VanillaBackport)
+- **Cibo (tag)**: `minecraft:nautilus_food` = cod, cod_bucket, cooked_cod, cooked_salmon, pufferfish, pufferfish_bucket, salmon, salmon_bucket, tropical_fish, tropical_fish_bucket (ultimo: VanillaBackport)
 
 ### Parched (`minecraft:parched`)  · D S T X
 - **Dove (biomi)**: —
 - **Altre fonti**: Vanilla Backport: biomi con la Desert Pyramid (codice)
 - EAI Climbing: sale le scale a pioli
-- EAI Leaders: alcuni sono leader e chiamano rinforzi
+- EAI Leaders: alcuni sono leader e chiamano rinforzi; nel pack hanno stendardo nero e armatura (preset MPR `survivalreimagined:leaders`)
 - EAI MPR `overworld_skeletons`: armatura (più spesso con la luna piena e in profondità), meno preciso
 - EAI MPR `scale/skeletons`: più piccoli a caso
 - EAI Riding: a volte cavalca altri mob
@@ -869,276 +863,6 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Altre fonti**: con i Drowned negli oceani (metà dei Drowned ne cavalca uno); variante corallo negli Warm Ocean
 - Vanilla Backport `has_nautilus`: cavalcabile sott'acqua, armatura da Nautilus nei loot
 
-## Naturalist
-
-Il comportamento proprio di Naturalist (cosa mangiano, chi cacciano, abitudini) lo ricavo dal codice della mod in fase di scrittura. Modifiche del pack: esclusi da `enhancedai:speed_bonus` (quindi niente sigla S), carne ridotta (drop esclusi dalle pagine), cibi crudi in `raw_foods`.
-
-### Alligator (`naturalist:alligator`)  · D
-- **Dove (biomi)**: Overworld: Mangrove Swamp, River, Swamp
-- ISO Aging: vita lunga
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:alligator_food_items` = beef, chicken, porkchop, rabbit (ultimo: naturalist)
-
-### Anglerfish (`naturalist:anglerfish`)  · D
-- **Dove (biomi)**: Overworld: Cold Ocean, Deep Cold Ocean, Deep Lukewarm Ocean, Deep Ocean, Lukewarm Ocean, Ocean, Warm Ocean
-- EAI MPR `scale/sea_creatures`: dimensioni casuali
-
-### Ant (`naturalist:ant`)  · D
-- **Dove (biomi)**: —
-- **Altre fonti**: dagli Ant Hill (`add_ant_hills`)
-
-### Bass (`naturalist:bass`)  · D
-- **Dove (biomi)**: Overworld: Frozen River, Mangrove Swamp, River, Swamp
-- EAI MPR `scale/sea_creatures`: dimensioni casuali
-
-### Bear (`naturalist:bear`)  · D
-- **Dove (biomi)**: Overworld: Birch Forest, Dappled Forest, Dark Forest, Flower Forest, Forest, Grove, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Pale Garden, Snowy Taiga, Taiga
-- ISO Aging: vita lunga
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:bear_tempt_items` = alexsmobs:cooked_moose_ribs, alexsmobs:raw_moose_ribs, cooked_salmon, honeycomb, salmon, sweet_berries, naturalist:venison (ultimo: naturalist) · `survivalreimagined:bear_food` = alexsmobs:cooked_moose_ribs, alexsmobs:raw_moose_ribs, cooked_salmon, honeycomb, salmon, sweet_berries, naturalist:venison (ultimo: datapack)
-
-### Bird (`naturalist:bird`)  · D
-- **Dove (biomi)**: Overworld: Badlands, Beach, Birch Forest, Cherry Grove, Dappled Forest, Dark Forest, Desert, Eroded Badlands, Flower Forest, Forest, Frozen Peaks, Grove, Ice Spikes, Jagged Peaks, Mangrove Swamp, Meadow, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Pale Garden, Plains, Savanna, Savanna Plateau, Snowy Beach, Snowy Plains, Snowy Slopes, Snowy Taiga, Stony Peaks, Sunflower Plains, Swamp, Taiga, Windswept Forest, Windswept Gravelly Hills, Windswept Hills, Windswept Savanna, Wooded Badlands
-- **Cibo (tag)**: `naturalist:bird_food_items` = beetroot_seeds, melon_seeds, pumpkin_seeds, wheat_seeds (ultimo: naturalist)
-
-### Black Bear (`naturalist:black_bear`)  · D
-- **Dove (biomi)**: Overworld: Birch Forest, Dappled Forest, Dark Forest, Flower Forest, Forest, Grove, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Pale Garden, Snowy Taiga, Taiga
-- ISO Aging: vita lunga
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `survivalreimagined:black_bear_food` = alexsmobs:cooked_moose_ribs, alexsmobs:raw_moose_ribs, cooked_salmon, honeycomb, salmon, sweet_berries, naturalist:venison (ultimo: datapack)
-
-### Blobfish (`naturalist:blobfish`)  · D
-- **Dove (biomi)**: Overworld: Cold Ocean, Deep Cold Ocean, Deep Lukewarm Ocean, Deep Ocean, Lukewarm Ocean, Ocean, Warm Ocean
-- EAI MPR `scale/sea_creatures`: dimensioni casuali
-
-### Boar (`naturalist:boar`)  · D
-- **Dove (biomi)**: Overworld: Birch Forest, Dappled Forest, Dark Forest, Flower Forest, Forest, Grove, Old Growth Birch Forest, Pale Garden, Savanna, Savanna Plateau, Windswept Savanna
-- ISO Aging: vita media
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:boar_food_items` = beetroot, carrot, potato (ultimo: naturalist)
-
-### Butterfly (`naturalist:butterfly`)  · D
-- **Dove (biomi)**: Overworld: Birch Forest, Dappled Forest, Dark Forest, Flower Forest, Forest, Mangrove Swamp, Old Growth Birch Forest, Pale Garden, Plains, Sunflower Plains, Swamp
-- ISO Aging: vita molto breve
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- Supplementaries Cage: catturabile in gabbia
-- Supplementaries Jar: catturabile in un barattolo
-- **Cibo (tag)**: `survivalreimagined:butterfly_food` = ecologics:azalea_flower, insanesurvivaloverhaul:cyan_flower, allium, azure_bluet, blue_orchid, cactus_flower, cherry_leaves, chorus_flower, closed_eyeblossom, cornflower ... (ultimo: datapack)
-
-### Capybara (`naturalist:capybara`)  · A D
-- **Dove (biomi)**: Overworld: Bamboo Jungle, Jungle, Mangrove Swamp, Sparse Jungle, Swamp
-- ISO Aging: vita media
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:capybara_food_items` = melon_slice (ultimo: naturalist)
-
-### Caterpillar (`naturalist:caterpillar`)  · D
-- **Dove (biomi)**: —
-- **Altre fonti**: dalle Butterfly innamorate, poi diventa Chrysalis su un tronco
-- Supplementaries Cage: catturabile in gabbia
-- Supplementaries Jar: catturabile in un barattolo
-
-### Catfish (`naturalist:catfish`)  · D
-- **Dove (biomi)**: Overworld: Mangrove Swamp, Swamp
-- EAI MPR `scale/sea_creatures`: dimensioni casuali
-
-### Clam (`naturalist:clam`)  · D
-- **Dove (biomi)**: Overworld: Cold Ocean, Deep Cold Ocean, Deep Lukewarm Ocean, Deep Ocean, Lukewarm Ocean, Ocean, Warm Ocean
-
-### Crab (`naturalist:crab`)  · D
-- **Dove (biomi)**: Overworld: Beach, Stony Shore
-- ISO Aging: vita breve
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:crab_food` = tropical_fish (ultimo: naturalist) · `quark:crab_tempt_items` = chicken, cod, cooked_cod, cooked_salmon, pufferfish, salmon, tropical_fish, wheat, naturalist:anglerfish, naturalist:bass ... (ultimo: Quark)
-
-### Deer (`naturalist:deer`)  · A D
-- **Dove (biomi)**: Overworld: Birch Forest, Cherry Grove, Dappled Forest, Dark Forest, Flower Forest, Forest, Grove, Old Growth Birch Forest, Pale Garden
-- ISO Aging: vita media
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `survivalreimagined:deer_food` = apple (ultimo: datapack)
-
-### Desert Scorpion (`naturalist:desert_scorpion`)  · D
-- **Dove (biomi)**: Overworld: Badlands, Desert, Eroded Badlands, Wooded Badlands
-
-### Dragonfly (`naturalist:dragonfly`)  · D
-- **Dove (biomi)**: Overworld: Mangrove Swamp, Swamp
-
-### Duck (`naturalist:duck`)  · A D
-- **Dove (biomi)**: Overworld: Frozen River, Mangrove Swamp, River, Swamp
-- ISO Aging: vita breve
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- EAI MPR `small_animals`: attacco più debole
-- **Cibo (tag)**: `naturalist:duck_food_items` = cod, pufferfish, salmon, tropical_fish, naturalist:anglerfish, naturalist:bass, naturalist:blobfish, naturalist:catfish, naturalist:piranha (ultimo: naturalist)
-
-### Elephant (`naturalist:elephant`)  · D
-- **Dove (biomi)**: Overworld: Savanna, Savanna Plateau, Windswept Savanna
-- ISO Aging: vita molto lunga
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `survivalreimagined:elephant_food` = melon_slice (ultimo: datapack)
-
-### Firefly (`naturalist:firefly`)  · D
-- **Dove (biomi)**: Overworld: Birch Forest, Dappled Forest, Dark Forest, Flower Forest, Forest, Glimmering Weald, Mangrove Swamp, Mushroom Fields, Old Growth Birch Forest, Pale Garden, Plains, Sunflower Plains, Swamp
-- Supplementaries Cage: catturabile in gabbia
-- Supplementaries Jar: catturabile in un barattolo
-
-### Giant Isopod (`naturalist:giant_isopod`)  · A D
-- **Dove (biomi)**: Overworld: Cold Ocean, Deep Cold Ocean, Deep Lukewarm Ocean, Deep Ocean, Lukewarm Ocean, Ocean, Warm Ocean
-- ISO Aging: vita breve
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:giant_isopod_food` = cod, cooked_cod, cooked_salmon, salmon, tropical_fish, naturalist:bass, naturalist:catfish, naturalist:cooked_bass, naturalist:cooked_catfish (ultimo: naturalist)
-
-### Giraffe (`naturalist:giraffe`)  · A D
-- **Dove (biomi)**: Overworld: Savanna, Savanna Plateau, Windswept Savanna
-- ISO Aging: vita lunga
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:giraffe_food_items` = apple, golden_apple, hay_block (ultimo: naturalist)
-
-### Great White Shark (`naturalist:great_white_shark`)  · D
-- **Dove (biomi)**: Overworld: Deep Lukewarm Ocean, Lukewarm Ocean, Warm Ocean
-- **Cibo (tag)**: `naturalist:great_white_shark_food_items` = cod, cooked_cod, cooked_salmon, salmon, tropical_fish, naturalist:bass, naturalist:catfish, naturalist:cooked_bass, naturalist:cooked_catfish (ultimo: naturalist)
-
-### Hedgehog (`naturalist:hedgehog`)  · D
-- **Dove (biomi)**: Overworld: Flower Forest, Forest, Meadow, Plains, Sunflower Plains, Taiga
-- ISO Aging: vita breve
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:hedgehog_food_items` = glow_berries, sweet_berries (ultimo: naturalist)
-
-### Hippo (`naturalist:hippo`)  · D
-- **Dove (biomi)**: Overworld: Bamboo Jungle, Jungle, Savanna, Savanna Plateau, Sparse Jungle, Windswept Savanna
-- ISO Aging: vita lunga
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `survivalreimagined:hippo_food` = melon (ultimo: datapack)
-
-### Jellyfish (`naturalist:jellyfish`)  · D
-- **Dove (biomi)**: Overworld: Cold Ocean, Deep Cold Ocean, Deep Lukewarm Ocean, Deep Ocean, Lukewarm Ocean, Ocean, Warm Ocean
-- EAI MPR `scale/sea_creatures`: dimensioni casuali
-
-### Jungle Scorpion (`naturalist:jungle_scorpion`)  · D
-- **Dove (biomi)**: Overworld: Bamboo Jungle, Jungle, Sparse Jungle
-
-### Komodo Dragon (`naturalist:komodo_dragon`)  · D
-- **Dove (biomi)**: Overworld: Badlands, Desert, Eroded Badlands, Jungle, Savanna, Savanna Plateau, Sparse Jungle, Windswept Savanna, Wooded Badlands
-- ISO Aging: vita lunga
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:komodo_dragon_food_items` = ecologics:crab_meat, beef, chicken, cooked_beef, cooked_chicken, cooked_mutton, cooked_porkchop, cooked_rabbit, mutton, porkchop ... (ultimo: naturalist)
-
-### Lion (`naturalist:lion`)  · D
-- **Dove (biomi)**: Overworld: Savanna, Savanna Plateau, Windswept Savanna
-- ISO Aging: vita lunga
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:lion_food_items` = ecologics:crab_meat, beef, chicken, cooked_beef, cooked_chicken, cooked_mutton, cooked_porkchop, cooked_rabbit, mutton, porkchop ... (ultimo: naturalist)
-
-### Lizard (`naturalist:lizard`)  · D
-- **Dove (biomi)**: Overworld: Bamboo Jungle, Birch Forest, Dappled Forest, Dark Forest, Desert, Flower Forest, Forest, Jungle, Mangrove Swamp, Old Growth Birch Forest, Pale Garden, Savanna, Savanna Plateau, Sparse Jungle, Swamp, Windswept Savanna
-- **Cibo (tag)**: `naturalist:lizard_tempt_items` = spider_eye (ultimo: naturalist) · `survivalreimagined:lizard_food` = spider_eye (ultimo: datapack)
-
-### Mammoth (`naturalist:mammoth`)  · D
-- **Dove (biomi)**: Overworld: Frozen Peaks, Ice Spikes, Snowy Plains, Snowy Slopes
-- ISO Aging: vita molto lunga
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `survivalreimagined:mammoth_food` = melon_slice (ultimo: datapack)
-
-### Mole (`naturalist:mole`)  · D
-- **Dove (biomi)**: Overworld: Birch Forest, Dappled Forest, Dark Forest, Flower Forest, Forest, Meadow, Old Growth Birch Forest, Pale Garden, Plains, Sunflower Plains
-
-### Ostrich (`naturalist:ostrich`)  · D
-- **Dove (biomi)**: Overworld: Savanna, Savanna Plateau, Windswept Savanna
-- ISO Aging: vita media
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:ostrich_food_items` = beetroot_seeds, melon_seeds, pitcher_pod, pumpkin_seeds, torchflower_seeds, wheat_seeds (ultimo: naturalist)
-
-### Piranha (`naturalist:piranha`)  · D
-- **Dove (biomi)**: Overworld: Bamboo Jungle, Jungle, Lush Caves, Sparse Jungle
-- EAI MPR `scale/sea_creatures`: dimensioni casuali
-
-### Rat (`naturalist:rat`)  · A D
-- **Dove (biomi)**: Overworld: Birch Forest, Dappled Forest, Dark Forest, Flower Forest, Forest, Grove, Old Growth Birch Forest, Pale Garden, Plains, Sunflower Plains
-- ISO Aging: vita breve
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:rat_food` = bread (ultimo: naturalist)
-
-### Ray (`naturalist:ray`)  · D
-- **Dove (biomi)**: Overworld: Cold Ocean, Deep Cold Ocean, Deep Lukewarm Ocean, Deep Ocean, Lukewarm Ocean, Ocean, Warm Ocean
-- EAI MPR `scale/sea_creatures`: dimensioni casuali
-
-### Rhino (`naturalist:rhino`)  · D
-- **Dove (biomi)**: Overworld: Savanna, Savanna Plateau, Windswept Savanna
-
-### Snail (`naturalist:snail`)  · D
-- **Dove (biomi)**: Overworld: Birch Forest, Cherry Grove, Dappled Forest, Dark Forest, Deep Dark, Dripstone Caves, Flower Forest, Forest, Frozen River, Glimmering Weald, Lush Caves, Mangrove Swamp, Meadow, Mushroom Fields, Old Growth Birch Forest, Pale Garden, Plains, River, Savanna, Savanna Plateau, Stony Peaks, Sulfur Caves, Sunflower Plains, Swamp, Windswept Forest, Windswept Gravelly Hills, Windswept Hills, Windswept Savanna
-- ISO Aging: vita breve
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- Supplementaries Cage: catturabile in gabbia
-- Supplementaries Jar: catturabile in un barattolo
-- **Cibo (tag)**: `survivalreimagined:snail_food` = beetroot (ultimo: datapack)
-
-### Snake (`naturalist:snake`)  · D
-- **Dove (biomi)**: Overworld: Badlands, Bamboo Jungle, Beach, Birch Forest, Dappled Forest, Dark Forest, Desert, Eroded Badlands, Flower Forest, Forest, Frozen River, Jungle, Mangrove Swamp, Old Growth Birch Forest, Pale Garden, Plains, River, Savanna, Savanna Plateau, Sparse Jungle, Stony Shore, Sunflower Plains, Swamp, Windswept Savanna, Wooded Badlands
-- **Cibo (tag)**: `naturalist:snake_tempt_items` = chicken, egg, rabbit, rabbit_foot (ultimo: naturalist) · `survivalreimagined:snake_food` = chicken, cooked_rabbit, egg, rabbit, rabbit_foot, spider_eye (ultimo: datapack)
-
-### Starfish (`naturalist:starfish`)  · D
-- **Dove (biomi)**: Overworld: Cold Ocean, Deep Cold Ocean, Deep Lukewarm Ocean, Deep Ocean, Lukewarm Ocean, Ocean, Warm Ocean
-
-### Tiger (`naturalist:tiger`)  · D
-- **Dove (biomi)**: Overworld: Badlands, Bamboo Jungle, Cherry Grove, Dark Forest, Desert, Eroded Badlands, Frozen Peaks, Grove, Jagged Peaks, Jungle, Mangrove Swamp, Meadow, Snowy Plains, Snowy Slopes, Sparse Jungle, Stony Peaks, Swamp, Wooded Badlands
-- ISO Aging: vita lunga
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:tiger_food_items` = ecologics:crab_meat, beef, chicken, cooked_beef, cooked_chicken, cooked_mutton, cooked_porkchop, cooked_rabbit, mutton, porkchop ... (ultimo: naturalist)
-
-### Tortoise (`naturalist:tortoise`)  · D
-- **Dove (biomi)**: Overworld: Bamboo Jungle, Desert, Jungle, Mangrove Swamp, Sparse Jungle, Swamp
-- ISO Aging: vita lunga
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `naturalist:tortoise_tempt_items` = bamboo, brown_mushroom, cactus, dandelion (ultimo: naturalist) · `survivalreimagined:tortoise_food` = bamboo, brown_mushroom, cactus, dandelion (ultimo: datapack)
-
-### Turkey (`naturalist:turkey`)  · A D
-- **Dove (biomi)**: Overworld: Flower Forest, Forest, Grove, Old Growth Pine Taiga, Old Growth Spruce Taiga, Taiga
-- ISO Aging: vita breve
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- EAI MPR `small_animals`: attacco più debole
-- **Cibo (tag)**: `naturalist:turkey_food_items` = beetroot_seeds, melon_seeds, pitcher_pod, pumpkin_seeds, torchflower_seeds, wheat_seeds (ultimo: naturalist)
-
-### Vulture (`naturalist:vulture`)  · D
-- **Dove (biomi)**: Overworld: Badlands, Desert, Eroded Badlands, Savanna, Savanna Plateau, Windswept Savanna, Wooded Badlands
-- Supplementaries Cage: catturabile in gabbia
-
-### Whale (`naturalist:whale`)  · D
-- **Dove (biomi)**: Overworld: Cold Ocean, Deep Cold Ocean, Deep Lukewarm Ocean, Deep Ocean, Lukewarm Ocean, Ocean, Warm Ocean
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- **Cibo (tag)**: `survivalreimagined:whale_food` = cod, cooked_cod, cooked_salmon, salmon, naturalist:cooked_crab_meat, naturalist:crab_meat (ultimo: datapack)
-
-### Zebra (`naturalist:zebra`)  · A D
-- **Dove (biomi)**: Overworld: Savanna, Savanna Plateau, Windswept Savanna
-- ISO Aging: vita molto lunga
-- ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- Supplementaries Flute: richiamabile con il Flauto
-- Supplementaries Fodder: mangia il Fodder
-- **Cibo (tag)**: `survivalreimagined:zebra_food` = apple, enchanted_golden_apple, golden_apple, hay_block, sugar, wheat, supplementaries:flax, supplementaries:flax_block, supplementaries:sugar_cube (ultimo: datapack)
-
 ## Ecologics
 
 ### Coconut Crab (`ecologics:coconut_crab`)  · D S
@@ -1149,7 +873,7 @@ Il comportamento proprio di Naturalist (cosa mangiano, chi cacciano, abitudini) 
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
 - Ecologics: esce dal Cocco che cade dalle palme; con il Cocco addosso prende metà danno e reagisce, senza scappa
 - Supplementaries Cage: catturabile in gabbia
-- **Cibo (tag)**: `ecologics:coconut_crab_tempt_items` = ecologics:coconut_slice, ecologics:cooked_prickly_pear, ecologics:prickly_pear, ecologics:walnut, apple, chorus_fruit, enchanted_golden_apple, golden_apple, melon_slice, naturalist:cooked_crab_meat (ultimo: datapack(replace)) · `survivalreimagined:coconut_crab_food` = ecologics:coconut_slice, ecologics:cooked_prickly_pear, ecologics:prickly_pear, ecologics:walnut, apple, chorus_fruit, enchanted_golden_apple, golden_apple, melon_slice, naturalist:cooked_crab_meat (ultimo: datapack)
+- **Cibo (tag)**: `ecologics:coconut_crab_tempt_items` = ecologics:coconut_slice, ecologics:cooked_prickly_pear, ecologics:crab_meat, ecologics:prickly_pear, ecologics:walnut, apple, chorus_fruit, enchanted_golden_apple, golden_apple, melon_slice (ultimo: Ecologics) · `survivalreimagined:coconut_crab_food` = ecologics:coconut_slice, ecologics:cooked_prickly_pear, ecologics:crab_meat, ecologics:prickly_pear, ecologics:walnut, apple, chorus_fruit, enchanted_golden_apple, golden_apple, melon_slice (ultimo: datapack)
 
 ### Penguin (`ecologics:penguin`)  · A D S
 - **Dove (biomi)**: Overworld: Frozen Ocean, Frozen River, Snowy Plains

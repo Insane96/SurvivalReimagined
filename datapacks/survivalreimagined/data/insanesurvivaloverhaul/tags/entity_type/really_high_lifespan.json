@@ -1,9 +1,6 @@
 {
     "replace": false,
     "values": [
-        "vibrantparrots:parrot",
-        "naturalist:elephant",
-        "naturalist:mammoth",
-        "naturalist:zebra"
+        "vibrantparrots:parrot"
     ]
 }

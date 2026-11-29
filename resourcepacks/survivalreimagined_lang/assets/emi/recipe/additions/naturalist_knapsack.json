@@ -1,9 +1,0 @@
-{
-    "type": "emi:info",
-    "stacks": [
-        "item:naturalist:knapsack"
-    ],
-    "text": [
-        "emi.info.naturalist.knapsack"
-    ]
-}

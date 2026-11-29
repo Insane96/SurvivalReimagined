@@ -1,8 +1,6 @@
 {
     "replace": false,
     "values": [
-        "ecologics:penguin",
-        "naturalist:duck",
-        "naturalist:turkey"
+        "ecologics:penguin"
     ]
 }

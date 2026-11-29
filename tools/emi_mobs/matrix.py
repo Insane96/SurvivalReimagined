@@ -24,9 +24,8 @@ bname = lambda b: names.get("biome." + b.replace(":", "."), b.split(":")[1].repl
 
 VANILLA = "allay armadillo axolotl bat bee blaze bogged breeze camel cat cave_spider chicken cod cow creeper dolphin donkey drowned elder_guardian ender_dragon enderman endermite evoker fox frog ghast glow_squid goat guardian hoglin horse husk iron_golem llama magma_cube mooshroom mule ocelot panda parrot phantom pig piglin piglin_brute pillager polar_bear pufferfish rabbit ravager salmon sheep shulker silverfish skeleton skeleton_horse slime sniffer snow_golem spider squid stray strider tadpole trader_llama tropical_fish turtle vex villager vindicator wandering_trader warden witch wither wither_skeleton wolf zoglin zombie zombie_horse zombie_villager zombified_piglin".split()
 VB = "camel_husk copper_golem creaking happy_ghast nautilus parched sulfur_cube zombie_nautilus".split()
-NAT = "alligator anglerfish ant bass bear bird black_bear blobfish boar butterfly capybara caterpillar catfish clam crab deer desert_scorpion dragonfly duck elephant firefly giant_isopod giraffe great_white_shark hedgehog hippo jellyfish jungle_scorpion komodo_dragon lion lizard mammoth mole ostrich piranha rat ray rhino snail snake starfish tiger tortoise turkey vulture whale zebra".split()
 GROUPS = [("Vanilla", [("minecraft:" + m) for m in VANILLA]), ("Vanilla Backport", [("minecraft:" + m) for m in VB]),
-          ("Naturalist", ["naturalist:" + m for m in NAT]), ("Ecologics", ["ecologics:coconut_crab", "ecologics:penguin", "ecologics:squirrel"]),
+          ("Ecologics", ["ecologics:coconut_crab", "ecologics:penguin", "ecologics:squirrel"]),
           ("Supplementaries", ["supplementaries:red_merchant", "supplementaries:plunderer"])]
 
 T = {  # tag -> (source, italian text); "OFF" source = present but neutralized
@@ -192,16 +191,11 @@ out = ["# Matrice mob × mod — SurvivalReimagined4", "",
 unknown = set()
 for title, mobs in GROUPS:
     out += [f"## {title}", ""]
-    if title == "Naturalist":
-        out += ["Il comportamento proprio di Naturalist (cosa mangiano, chi cacciano, abitudini) lo ricavo dal codice della mod in fase di scrittura. "
-                "Modifiche del pack: esclusi da `enhancedai:speed_bonus` (quindi niente sigla S), carne ridotta (drop esclusi dalle pagine), cibi crudi in `raw_foods`.", ""]
     for e in mobs:
         tg = etags.get(e, [])
         gen = sorted({GEN_LABEL[t] for t in tg if t in GEN_LABEL})
         out.append(f"### {nm(e)} (`{e}`){'  · ' + ' '.join(gen) if gen else ''}")
         b = dict(spawns.get(e, {}))
-        if e in ("minecraft:fox", "minecraft:rabbit"): b.update(spawns.get(e + "(naturalist)", {}))
-        if e == "naturalist:snake": b.update(spawns.get("naturalist:coral_snake", {})); b.update(spawns.get("naturalist:rattlesnake", {}))
         sm = summarize(b.keys())
         st = structures(e)
         out.append(f"- **Dove (biomi)**: {sm or '—'}")

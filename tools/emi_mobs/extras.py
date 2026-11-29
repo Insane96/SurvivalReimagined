@@ -90,7 +90,6 @@ add("minecraft:cat", "ISO `Ocelot to cat` = false", "non si ottiene dagli Ocelot
 add("minecraft:parrot", "ISO Livestock", "addomesticati e fatti innamorare solo con Semi di Melone e Zucca")
 add("minecraft:parrot", "Vibrant Parrots", "colori diversi; innamorati depongono un uovo del loro colore; restano sulla spalla in volo/caduta; si tolgono accovacciandosi; Bird Cage")
 add("minecraft:parrot", "ISO `Shoulder dismount fall distance` 4", "cadono dalla spalla solo dopo una caduta di qualche blocco")
-add("minecraft:parrot", "Naturalist `parrot_flight`", "con un Parrot per spalla e un Bird di Naturalist (`naturalist:bird`) in testa, tenendo premuto salto in aria si sale lentamente (`ParrotFlight`)")
 add(["minecraft:horse", "minecraft:donkey", "minecraft:mule", "minecraft:llama", "minecraft:trader_llama", "minecraft:skeleton_horse", "minecraft:zombie_horse"], "ISO `Equine attributes`", "statistiche fisse per specie (niente genetica), da `equine_attributes.json`")
 add(["minecraft:horse", "minecraft:donkey", "minecraft:mule", "minecraft:skeleton_horse", "minecraft:zombie_horse"], "Quark `Horses Swim`", "nuotano con il giocatore in groppa")
 add("minecraft:horse", "Bits and Balance `dualRiders`", "due giocatori sullo stesso cavallo")
@@ -106,11 +105,8 @@ add("minecraft:mooshroom", "Mooshroom Tweaks `becomeBrownChance` 0.5", "?metà d
 add("minecraft:sheep", "ISO Aging", "adulti e anziani danno più lana")
 add("minecraft:sheep", "Name Tag Upgrade", "il nome si toglie con le cesoie (prima la lana)")
 add(["minecraft:rabbit"], "Quark `Safer Creatures`", "meno danno da caduta")
-add(["minecraft:pig"], "Naturalist `remove_forest_pigs`", "niente maiali nelle foreste")
-add(["minecraft:chicken", "minecraft:cow", "minecraft:pig", "minecraft:sheep"], "Naturalist `remove_farm_animals_savanna/swamp`", "niente in savane e paludi")
 add(["minecraft:cow", "minecraft:pig", "minecraft:chicken"], "Vanilla Backport `farm_animal_variants` = false", "spento: nessuna variante")
 add("minecraft:fox", "Ecologics `foxesAttackSquirrels`", "cacciano gli Squirrel")
-add(["minecraft:fox", "minecraft:rabbit"], "Naturalist forest foxes/rabbits", "spawn extra nelle foreste")
 add("minecraft:bee", "Enhanced AI `Bee hive navigation`", "si allontanano meno dall'alveare")
 add(["minecraft:turtle", "minecraft:armadillo"], "ISO `Scutes`", "le scaglie cadono come blocco impilabile")
 add("minecraft:armadillo", "ISO `Disable armadillo brushing`", "non si spazzolano: le scaglie si raccolgono quando le perde")
@@ -129,8 +125,7 @@ add(["minecraft:nautilus", "minecraft:zombie_nautilus"], "Vanilla Backport `has_
 add("minecraft:sulfur_cube", "Vanilla Backport `has_sulfur_cubes`", "spawna nelle Sulfur Caves; archetipi esplosivi e dannosi attivi; si mette nel secchio")
 add("minecraft:camel_husk", "Vanilla Backport `has_camel_husks`", "arriva con il 10% degli Husk dei deserti, con Husk e Parched in sella; si sella e si cavalca, non si riproduce")
 
-# --- Naturalist / Ecologics
-NATURALIST_SPEED = True
+# --- Ecologics
 add("ecologics:coconut_crab", "Ecologics", "esce dal Cocco che cade dalle palme; con il Cocco addosso prende metà danno e reagisce, senza scappa")
 add("ecologics:squirrel", "Ecologics", "spawna nelle Plains (biome modifier `ecologics:spawn_squirrel`)")
 
@@ -172,8 +167,6 @@ DOVE = {
  "minecraft:parched": "Vanilla Backport: biomi con la Desert Pyramid (codice)",
  "minecraft:sulfur_cube": "Sulfur Caves (Vanilla Backport)",
  "minecraft:zombie_nautilus": "con i Drowned negli oceani (metà dei Drowned ne cavalca uno); variante corallo negli Warm Ocean",
- "naturalist:ant": "dagli Ant Hill (`add_ant_hills`)",
- "naturalist:caterpillar": "dalle Butterfly innamorate, poi diventa Chrysalis su un tronco",
  "ecologics:coconut_crab": "esce dal 20% dei Cocchi che si rompono cadendo dalle palme (spiagge)",
  "supplementaries:red_merchant": "quando non arriva il Wandering Trader (`RedMerchantSpawnerMixin`); gli Evoker trasformano i Wandering Trader",
  "supplementaries:plunderer": "nei raid vicino all'acqua, al timone delle barche dei Pillager (Galleon spenti)",

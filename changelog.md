@@ -2,7 +2,10 @@
 * Sliding down Supplementaries' Ropes is no longer as fast as free falling: they now work like Ladders
 * Added Field Guide
   * Get a spyglass and start scanning (or just kill 'em)
-* Naturalist's Whales follow the pack's breeding rules: they can't be bred by hand and fall in love on their own, more often when fed
+* Removed Naturalist
+  * Ecologics' Crab Meat is back: Coconut Crab Claws cook into it on a Campfire or in a Smoker, and it makes Tropical Stew
+  * Pigs spawn in forests again, and Cows, Pigs, Sheep and Chickens in savannas and swamps
+  * Removed GeckoLib, as no other mod needs it
 * Disabled Supplementaries' Skeleton Horse to Zombie Horse conversion, as it needs Rotten Flesh, which isn't in the pack
 * Disabled Bits and Balance's Phantom carrying options (double damage, automatic drop, drop on hit), as Phantoms grab players with Enhanced AI
 * Dried Ghasts can no longer be crafted: they are found in Nether Fossils and given by Piglins when bartering
@@ -22,7 +25,6 @@
     * Not every Phantom can grab you anymore (3 in 4)
     * Fixed Angry Creepers not dealing more knockback and not breaking more blocks, and Breaching Creepers not breaking more blocks
   * Every Compat 2.11.60 -> 2.11.62
-  * GeckoLib 4.9.4 -> 4.9.5
   * Immersive Gateways 0.0.7 -> 0.0.8
     * Gateways no longer generate inside other structures or cut trees in half
     * Fixed the generation of Ice and Jungle Gateways and of waterlogged blocks in their structures

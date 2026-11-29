@@ -1,9 +1,0 @@
-{
-    "type": "emi:info",
-    "stacks": [
-        "item:naturalist:tooth"
-    ],
-    "text": [
-        "emi.info.naturalist.tooth"
-    ]
-}
