@@ -48,26 +48,26 @@ HINTS = {
 # Datapack variants (data/survivalreimagined/fieldguide/variants/): Progressive Bosses keeps the level in the server's
 # NeoForgeData, so the boss variants unlock by killing the boss, which Field Guide checks on the server.
 # The Archer, Angry and Charged variants are recognized on the client (held Bow, custom name, powered).
-# Every mob with variants also has a "normal" one (text None: the mob's own description). For the bosses it matches
-# level 0; for the others its NBT is {} and it comes last in the datapack, so it catches the mobs no other variant
-# matches (Field Guide takes the first match, and shows variants in the datapack's order).
+# Every mob with variants also has a "default" one (text None: the mob's own description), first in the datapack with
+# an NBT no mob has: Field Guide gives the id "default" to mobs that match no variant, so it catches the others (for the
+# bosses also every scanned one, as the level isn't on the client). Variant texts only say what sets them apart.
 VARIANTS = {
     (PB, "wither"): {
-        "normal": (None, "Summon it with plain Soul Sand or Soul Soil."),
-        "armored": ("The Armored Wither, summoned with Corrupted Soul Sand made with one Nether Star.", "Summon it with Corrupted Soul Sand made with one Nether Star."),
-        "summoner": ("The Summoner Wither, summoned with Corrupted Soul Sand made with two Nether Stars.", "Summon it with Corrupted Soul Sand made with two Nether Stars."),
-        "ultimate": ("The Ultimate Wither, summoned in the Nether with Corrupted Soul Sand made with three Nether Stars.", "Summon it in the Nether with Corrupted Soul Sand made with three Nether Stars."),
+        "default": (None, "Summon it with plain Soul Sand or Soul Soil."),
+        "armored": ("The Armored Wither, summoned with Corrupted Soul Sand made with one Nether Star. It's covered in armor, and its explosions break even blocks that resist the normal Wither.", "Summon it with Corrupted Soul Sand made with one Nether Star."),
+        "summoner": ("The Summoner Wither, summoned with Corrupted Soul Sand made with two Nether Stars. It calls Wither Minions, some with Bows, heals much faster, and its explosions break even blocks that resist the normal Wither.", "Summon it with Corrupted Soul Sand made with two Nether Stars."),
+        "ultimate": ("The Ultimate Wither, summoned in the Nether with Corrupted Soul Sand made with three Nether Stars. It's covered in armor, calls Wither Minions, heals much faster and hits harder, and its explosions break even blocks that resist the normal Wither.", "Summon it in the Nether with Corrupted Soul Sand made with three Nether Stars."),
     },
     (M, "ender_dragon"): {
-        "normal": (None, "The one in the End, or one respawned with End Crystals."),
-        "corrupted": ("The Corrupted Ender Dragon, respawned with four Corrupted End Crystals.", "Respawn the Ender Dragon with four Corrupted End Crystals."),
+        "default": (None, "The one in the End, or one respawned with End Crystals."),
+        "corrupted": ("The Corrupted Ender Dragon, respawned with four Corrupted End Crystals. It's much stronger, and the Corrupted End Crystals heal it more.", "Respawn the Ender Dragon with four Corrupted End Crystals."),
     },
     (M, "wither_skeleton"): {
-        "normal": (None, "An ordinary one."),
+        "default": (None, "An ordinary one."),
         "archer": ("An Archer carries a Bow instead of a sword and shoots arrows that wither you.", "A Wither Skeleton with a Bow."),
     },
     (M, "creeper"): {
-        "normal": (None, "An ordinary one."),
+        "default": (None, "An ordinary one."),
         "angry": ("An Angry Creeper is named and gives off particles, and its explosion is much bigger.", "A rare Creeper named Angry Creeper."),
         "charged": ("A Charged Creeper has been struck by lightning: it glows and its explosion is bigger.", "A Creeper struck by lightning."),
     },

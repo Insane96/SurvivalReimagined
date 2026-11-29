@@ -1,6 +1,7 @@
 {
     "replace": false,
     "values": [
+        "vibrantparrots:parrot",
         "minecraft:nautilus",
         "ecologics:squirrel",
         "ecologics:penguin",

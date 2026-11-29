@@ -1,0 +1,169 @@
+{
+  "sort_index": 2,
+  "icon": "fieldguide:textures/gui/icons/info.png",
+  "contents": [
+    {
+      "type": "virtual_entry",
+      "id": "survivalreimagined:field_guide",
+      "virtual_type": "tutorial",
+      "icon": "minecraft:textures/item/spyglass.png",
+      "unlock": {
+        "unlocked_by_default": true
+      }
+    },
+    {
+      "type": "virtual_entry",
+      "id": "survivalreimagined:breeding",
+      "virtual_type": "tutorial",
+      "icon": "minecraft:textures/item/wheat.png",
+      "unlock": {
+        "triggers": [
+          "scan",
+          "kill"
+        ],
+        "trigger_on": [
+          "entity:ecologics/coconut_crab",
+          "entity:ecologics/penguin",
+          "entity:ecologics/squirrel",
+          "entity:minecraft/armadillo",
+          "entity:minecraft/axolotl",
+          "entity:minecraft/bee",
+          "entity:minecraft/camel",
+          "entity:minecraft/cat",
+          "entity:minecraft/chicken",
+          "entity:minecraft/cow",
+          "entity:minecraft/donkey",
+          "entity:minecraft/fox",
+          "entity:minecraft/frog",
+          "entity:minecraft/goat",
+          "entity:minecraft/hoglin",
+          "entity:minecraft/horse",
+          "entity:minecraft/llama",
+          "entity:minecraft/mooshroom",
+          "entity:minecraft/nautilus",
+          "entity:minecraft/ocelot",
+          "entity:minecraft/panda",
+          "entity:minecraft/parrot",
+          "entity:minecraft/pig",
+          "entity:minecraft/rabbit",
+          "entity:minecraft/sheep",
+          "entity:minecraft/sniffer",
+          "entity:minecraft/strider",
+          "entity:minecraft/turtle",
+          "entity:minecraft/wolf",
+          "entity:naturalist/alligator",
+          "entity:naturalist/bear",
+          "entity:naturalist/black_bear",
+          "entity:naturalist/boar",
+          "entity:naturalist/butterfly",
+          "entity:naturalist/capybara",
+          "entity:naturalist/crab",
+          "entity:naturalist/deer",
+          "entity:naturalist/duck",
+          "entity:naturalist/elephant",
+          "entity:naturalist/giant_isopod",
+          "entity:naturalist/giraffe",
+          "entity:naturalist/hedgehog",
+          "entity:naturalist/hippo",
+          "entity:naturalist/komodo_dragon",
+          "entity:naturalist/lion",
+          "entity:naturalist/mammoth",
+          "entity:naturalist/ostrich",
+          "entity:naturalist/rat",
+          "entity:naturalist/snail",
+          "entity:naturalist/tiger",
+          "entity:naturalist/tortoise",
+          "entity:naturalist/turkey",
+          "entity:naturalist/whale",
+          "entity:naturalist/zebra",
+          "entity:vibrantparrots/parrot"
+        ]
+      }
+    },
+    {
+      "type": "virtual_entry",
+      "id": "survivalreimagined:aging",
+      "virtual_type": "tutorial",
+      "icon": "minecraft:textures/item/clock_00.png",
+      "unlock": {
+        "triggers": [
+          "scan",
+          "kill"
+        ],
+        "trigger_on": [
+          "entity:ecologics/coconut_crab",
+          "entity:ecologics/penguin",
+          "entity:ecologics/squirrel",
+          "entity:minecraft/bee",
+          "entity:minecraft/chicken",
+          "entity:minecraft/cow",
+          "entity:minecraft/horse",
+          "entity:minecraft/llama",
+          "entity:minecraft/mooshroom",
+          "entity:minecraft/parrot",
+          "entity:minecraft/pig",
+          "entity:minecraft/rabbit",
+          "entity:minecraft/sheep",
+          "entity:minecraft/trader_llama",
+          "entity:minecraft/wolf",
+          "entity:naturalist/alligator",
+          "entity:naturalist/bear",
+          "entity:naturalist/black_bear",
+          "entity:naturalist/boar",
+          "entity:naturalist/butterfly",
+          "entity:naturalist/capybara",
+          "entity:naturalist/crab",
+          "entity:naturalist/deer",
+          "entity:naturalist/duck",
+          "entity:naturalist/elephant",
+          "entity:naturalist/giant_isopod",
+          "entity:naturalist/giraffe",
+          "entity:naturalist/hedgehog",
+          "entity:naturalist/hippo",
+          "entity:naturalist/komodo_dragon",
+          "entity:naturalist/lion",
+          "entity:naturalist/mammoth",
+          "entity:naturalist/ostrich",
+          "entity:naturalist/rat",
+          "entity:naturalist/snail",
+          "entity:naturalist/tiger",
+          "entity:naturalist/tortoise",
+          "entity:naturalist/turkey",
+          "entity:naturalist/zebra",
+          "entity:vibrantparrots/parrot"
+        ]
+      }
+    },
+    {
+      "type": "virtual_entry",
+      "id": "survivalreimagined:tiredness",
+      "virtual_type": "tutorial",
+      "icon": "minecraft:textures/item/phantom_membrane.png"
+    },
+    {
+      "type": "virtual_entry",
+      "id": "survivalreimagined:monsters",
+      "virtual_type": "tutorial",
+      "icon": "fieldguide:textures/gui/icons/zombie.png",
+      "unlock": {
+        "triggers": [
+          "scan",
+          "kill"
+        ],
+        "trigger_on": [
+          "entity:minecraft/bogged",
+          "entity:minecraft/cave_spider",
+          "entity:minecraft/creeper",
+          "entity:minecraft/drowned",
+          "entity:minecraft/husk",
+          "entity:minecraft/parched",
+          "entity:minecraft/skeleton",
+          "entity:minecraft/spider",
+          "entity:minecraft/stray",
+          "entity:minecraft/zombie",
+          "entity:minecraft/zombie_villager"
+        ]
+      }
+    }
+  ]
+}

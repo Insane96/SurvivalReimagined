@@ -3,7 +3,7 @@
 # Foods: isFood is the tempt tag for the Coconut Crab and the Penguin, Honeycomb for the Squirrel (Walnuts only tempt it
 # and win its trust), so all three get a survivalreimagined:<mob>_food reference tag.
 # Penguins override spawnChildFromBreeding (they get pregnant), so BabyEntitySpawnEvent never fires and ISO's
-# breeding fail chance and twins don't apply: its text says it gets pregnant, which the Breeding Intro page covers.
+# breeding fail chance and twins don't apply: its text says it gets pregnant, which the Breeding page (Basics) covers.
 
 E = "ecologics"
 PAGES = {

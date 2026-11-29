@@ -5,10 +5,10 @@
       "id": "minecraft:dragon_head"
     },
     "title": {
-      "translate": "advancements.survivalreimagined.boss_expert.title"
+      "translate": "advancements.survivalreimagined.fieldguide.all_mobs.title"
     },
     "description": {
-      "translate": "advancements.survivalreimagined.boss_expert.description"
+      "translate": "advancements.survivalreimagined.fieldguide.all_mobs.description"
     },
     "frame": "challenge",
     "show_toast": true,
@@ -19,11 +19,11 @@
     "complete": {
       "trigger": "fieldguide:category_completed",
       "conditions": {
-        "category": "fieldguide:bosses"
+        "category": "survivalreimagined:mobs"
       }
     }
   },
   "rewards": {
-    "experience": 100
+    "experience": 500
   }
 }

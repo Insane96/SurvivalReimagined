@@ -1,6 +1,7 @@
 # Upcoming
 * Sliding down Supplementaries' Ropes is no longer as fast as free falling: they now work like Ladders
 * Added Field Guide
+  * Get a spyglass and start scanning (or just kill 'em)
 * Naturalist's Whales follow the pack's breeding rules: they can't be bred by hand and fall in love on their own, more often when fed
 * Disabled Supplementaries' Skeleton Horse to Zombie Horse conversion, as it needs Rotten Flesh, which isn't in the pack
 * Disabled Bits and Balance's Phantom carrying options (double damage, automatic drop, drop on hit), as Phantoms grab players with Enhanced AI

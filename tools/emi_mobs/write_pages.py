@@ -7,18 +7,19 @@ Each mob gets:
   description (where it lives), followed by how to unlock it (a Spyglass scan or a kill: the Animals, Monsters and
   Bosses categories are overridden with both triggers).
 - fieldguide.<ns>.<mob>.<variant>.description / .hint for VARIANTS[(ns, mob)][variant] = (text, hint): the variant
-  text followed by the mob's description (a variant's description replaces the mob's), and its locked hint. A text of
-  None (the "normal" variant) writes no description, so Field Guide shows the mob's. Variants of KILL_TO_UNLOCK mobs
-  are only recognized on the server (Progressive Bosses' levels), so their hint says to defeat one.
+  text alone (what sets it apart: the "default" variant, first in the list, shows the mob's description), and its locked
+  hint. A text of None (the "default" variant) writes no description, so Field Guide shows the mob's. Variants of
+  KILL_TO_UNLOCK mobs, except "default", are only recognized on the server (Progressive Bosses' levels), so their hint
+  says to defeat one.
   The variants themselves (how Field Guide recognizes them) are in
   datapacks/survivalreimagined/data/survivalreimagined/fieldguide/variants/.
 COMPOSITES[(ns, id)] = {"name"?, "hint"?, "variants": {variant: ((mob_ns, mob), hint)}} groups mobs in one entry
 (datapacks/survivalreimagined/data/survivalreimagined/fieldguide/composites/): fieldguide.name.<ns>.<id> (if "name"),
 .description (the first variant's mob, unless the id is a mob with its own page), .hint ("hint", or the first variant's
 mob's hint) and each variant's .hint. Variant descriptions fall back to each mob's own page in Field Guide.
-JOURNAL[id] = {name, icon, texts, unlock, hint} gives the Intro pages: fieldguide.name.survivalreimagined.<id>,
-.description, .hint (locked pages) and datapacks/survivalreimagined/data/fieldguide/fieldguide/categories/intro.json
-(see pages_journal.py for the unlock rules).
+JOURNAL[id] = {name, icon, texts, unlock, hint} gives the Basics pages: fieldguide.name.survivalreimagined.<id>,
+.description, .hint (locked pages) and datapacks/survivalreimagined/data/survivalreimagined/fieldguide/categories/
+basics.json (see pages_journal.py for the unlock rules).
 Usage: python -I write_pages.py <assets_dir> <batch_module.py> [<batch_module.py> ...]"""
 import json, os, re, sys, runpy
 
@@ -62,8 +63,8 @@ for B in batches:
         new[key + ".hint"] = where + " " + MOB_HINT
         for variant, (text, hint) in VARIANTS.get((ns, mob), {}).items():
             if text is not None:
-                new[f"{key}.{variant}.description"] = text + "\n\n" + desc
-            new[f"{key}.{variant}.hint"] = hint + " " + (KILL_VARIANT_HINT if kill else SCAN_VARIANT_HINT)
+                new[f"{key}.{variant}.description"] = text
+            new[f"{key}.{variant}.hint"] = hint + " " + (KILL_VARIANT_HINT if kill and variant != "default" else SCAN_VARIANT_HINT)
         mobs += 1
 missing = set(VARIANTS) - {k for B in batches for k in B["PAGES"]}
 assert not missing, missing
@@ -77,7 +78,7 @@ for (ns, cid), comp in COMPOSITES.items():
     for variant, (mob, hint) in comp["variants"].items():
         assert f"fieldguide.{'.'.join(mob)}.description" in new, mob
         new[f"{key}.{variant}.hint"] = hint + " " + SCAN_VARIANT_HINT
-intro = []
+basics = []
 for jid, page in JOURNAL.items():
     new[f"fieldguide.name.survivalreimagined.{jid}"] = page["name"]
     new[f"fieldguide.survivalreimagined.{jid}.description"] = "\n\n".join(page["texts"])
@@ -92,13 +93,57 @@ for jid, page in JOURNAL.items():
                             if any(s.startswith(unlock) for s in shared))
         if unlock != "grant":
             assert unlock, jid
+            # Field Guide matches trigger_on against its prefixed entry ids (entity:<ns>/<mob>), and a scanned composite
+            # mob sends the composite's id, so composites with a listed mob are added too.
+            mobs_on = set(unlock)
+            unlock = sorted({"entity:" + m.replace(":", "/") for m in mobs_on}
+                            | {f"entity:{cns}/{cid}" for (cns, cid), comp in COMPOSITES.items()
+                               if any(":".join(mob) in mobs_on for mob, _ in comp["variants"].values())})
             entry["unlock"] = {"triggers": ["scan", "kill"], "trigger_on": unlock}
-    intro.append(entry)
+    basics.append(entry)
 if JOURNAL:
-    # The Intro pages: replaces the mod's empty intro category.
-    intro_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "datapacks", "survivalreimagined",
-                              "data", "fieldguide", "fieldguide", "categories", "intro.json")
-    open(intro_path, "w", encoding="utf-8", newline="\n").write(json.dumps({"replace": True, "contents": intro}, indent=2) + "\n")
+    # The Basics category, after the Journal (sort_index 1).
+    new["category.survivalreimagined.fieldguide.basics"] = "Basics"
+    basics_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "datapacks", "survivalreimagined",
+                               "data", "survivalreimagined", "fieldguide", "categories", "basics.json")
+    os.makedirs(os.path.dirname(basics_path), exist_ok=True)
+    open(basics_path, "w", encoding="utf-8", newline="\n").write(json.dumps(
+        {"sort_index": 2, "icon": "fieldguide:textures/gui/icons/info.png", "contents": basics}, indent=2) + "\n")
+
+# The Mobs category (survivalreimagined:mobs): every animal, monster and boss in one tab, which replaces Field Guide's
+# Animals, Monsters and Bosses (hidden in data/fieldguide/fieldguide/categories/). Field Guide lists them by entity id,
+# animals first, so group_by gets one exact id query per entry ("=ns:id", any language), sorted by English name (from
+# the vanilla jar, the mods' jars and the pack's lang). Composites take the place of their mobs.
+VANILLA_JAR = r"d:/Giochi/Minecraft/Apps/CurseForge/Install/versions/1.21.1/1.21.1.jar"
+pack_root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+import glob, zipfile
+names, lang_file = {}, re.compile(r"^assets/[^/]+/lang/en_us\.json$")
+for jar in [VANILLA_JAR] + sorted(glob.glob(os.path.join(pack_root, "mods", "*.jar"))):
+    with zipfile.ZipFile(jar) as z:
+        for n in z.namelist():
+            if lang_file.match(n):
+                try:
+                    names.update(json.loads(z.read(n).decode("utf-8-sig")))
+                except ValueError:
+                    pass  # a few mods ship lang files with comments
+names.update(json.loads(raw))
+names.update(new)
+parts = {mob for comp in COMPOSITES.values() for mob, _ in comp["variants"].values()}
+order = [(ns, mob) for B in batches for (ns, mob) in B["PAGES"] if (ns, mob) not in parts or (ns, mob) in COMPOSITES]
+order += [k for k in COMPOSITES if k not in order]
+def mob_name(ns, mob):
+    name = names.get(f"fieldguide.name.{ns}.{mob}") or names.get(f"entity.{ns}.{mob}")
+    assert name, (ns, mob)
+    return name
+order.sort(key=lambda k: (mob_name(*k).lower(), k))
+unlock = {"triggers": ["scan", "kill"]}
+mobs_cat = {"sort_index": 3, "icon": "fieldguide:textures/gui/icons/creeper.png",
+            "group_by": [f"={ns}:{mob}" for ns, mob in order],
+            "contents": [{"type": "auto_populate", "strategy": s, "unlock": unlock}
+                         for s in ("animals", "monsters", "tag:fieldguide:bosses")]}
+new["category.survivalreimagined.fieldguide.mobs"] = "Mobs"
+open(os.path.join(pack_root, "datapacks", "survivalreimagined", "data", "survivalreimagined", "fieldguide", "categories",
+                  "mobs.json"), "w", encoding="utf-8", newline="\n").write(json.dumps(mobs_cat, indent=2) + "\n")
 
 def entry(k, v):
     return "\t" + json.dumps(k, ensure_ascii=False) + ": " + json.dumps(v, ensure_ascii=False)

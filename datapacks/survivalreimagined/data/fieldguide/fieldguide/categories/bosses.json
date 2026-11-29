@@ -1,15 +1,3 @@
 {
-  "replace": true,
-  "contents": [
-    {
-      "type": "auto_populate",
-      "strategy": "tag:fieldguide:bosses",
-      "unlock": {
-        "triggers": [
-          "scan",
-          "kill"
-        ]
-      }
-    }
-  ]
+  "hidden": true
 }

@@ -4,8 +4,8 @@
       "id": "progressivebosses:wither",
       "variants": [
         {
-          "id": "normal",
-          "nbt": "{NeoForgeData:{progressivebosses:{lvl:0}}}"
+          "id": "default",
+          "nbt": "{survivalreimagined_default:1b}"
         },
         {
           "id": "armored",
@@ -25,8 +25,8 @@
       "id": "minecraft:ender_dragon",
       "variants": [
         {
-          "id": "normal",
-          "nbt": "{NeoForgeData:{progressivebosses:{dragon:{level:0b}}}}"
+          "id": "default",
+          "nbt": "{survivalreimagined_default:1b}"
         },
         {
           "id": "corrupted",

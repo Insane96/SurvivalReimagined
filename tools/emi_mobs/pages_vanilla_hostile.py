@@ -52,17 +52,17 @@ HINTS = {
 # pack's MPR miner_mobs preset), Fishers a Fishing Rod and Pearlers Ender Pearls, also in the off-hand. Husks get no
 # Miner: they only spawn under the open sky. Leaders wear the black Mojang banner on their head (the pack's MPR
 # leaders preset, which also gives them armor), for every mob in #enhancedai:mobs/leaders.
-NORMAL = (None, "An ordinary one.")  # the "normal" variant: the mob's own description
+NORMAL = (None, "An ordinary one.")  # the "default" variant: the mob's own description
 MINER = ("A Miner holds a pickaxe in its other hand and digs through blocks to reach you. Miners live in caves, more often the deeper you go.", "One with a pickaxe in its other hand, found in caves.")
-FISHER = ("A Fisher holds a Fishing Rod in its other hand and pulls you in with it.", "One with a Fishing Rod in its other hand.")
+FISHER = ("A Fisher holds a Fishing Rod in its other hand and pulls you in or your equipment with it.", "One with a Fishing Rod in its other hand.")
 LEADER = ("A Leader wears a black banner on its head and a full set of armor, and calls other monsters to help when hurt.", "One with a black banner on its head.")
 PEARLER = ("A Pearler holds Ender Pearls in its other hand and throws them to reach you.", "One with Ender Pearls in its other hand.")
 VARIANTS = {
-    (M, "zombie"): {"normal": NORMAL, "miner": MINER, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
-    (M, "zombie_villager"): {"normal": NORMAL, "miner": MINER, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
-    (M, "drowned"): {"normal": NORMAL, "miner": MINER, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
-    (M, "husk"): {"normal": NORMAL, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
-    (M, "skeleton"): {"normal": NORMAL, "leader": LEADER},
-    (M, "stray"): {"normal": NORMAL, "leader": LEADER},
-    (M, "bogged"): {"normal": NORMAL, "leader": LEADER},
+    (M, "zombie"): {"default": NORMAL, "miner": MINER, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
+    (M, "zombie_villager"): {"default": NORMAL, "miner": MINER, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
+    (M, "drowned"): {"default": NORMAL, "miner": MINER, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
+    (M, "husk"): {"default": NORMAL, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
+    (M, "skeleton"): {"default": NORMAL, "leader": LEADER},
+    (M, "stray"): {"default": NORMAL, "leader": LEADER},
+    (M, "bogged"): {"default": NORMAL, "leader": LEADER},
 }

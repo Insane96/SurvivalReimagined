@@ -3,7 +3,7 @@
 # instead of burning, Hippos attack boats, Dragonflies breathe a harming cloud when fed Chorus Fruit).
 # Shared texts (breeds_alone, lifespan.*) come from pages_vanilla_passive.py. Alligator, Ostrich, Snail and Tortoise
 # lay eggs (EggLayingBreedGoal, no BabyEntitySpawnEvent), so ISO's fail chance and twins don't apply: their texts say
-# they lay eggs, and the Breeding Intro page says egg layers and pregnancies never have twins (and only Turtles can fail).
+# they lay eggs, and the Breeding page (Basics) says egg layers and pregnancies never have twins (and only Turtles can fail).
 # EMI tag searches that "<mob>_food" would get wrong (#crab_food also finds #survivalreimagined:coconut_crab_food).
 FOOD_QUERY = {"crab": "naturalist:crab_food"}
 
@@ -18,7 +18,7 @@ PAGES = {
         "Lives in forests, taigas and Groves. It sleeps at midday and after midnight, and attacks players at night, in the dark and near its cubs. It raids Beehives, Sweet Berry Bushes and Campfires and picks up food from the ground: dropping some can calm a chasing Bear.",
         "A cub fed its food can be tamed. Shear an adult for Fur, best while it sleeps.",
     ], ["food", "breeds_alone", "lifespan.long"]),
-    (N, "bird"): (["Lives in almost every land biome, and its species depends on where it lives. It flees from you unless you crouch. Throw its food on the ground to tame it: a tamed Bird sits on your head and slows your falls, and with a Parrot on each shoulder too you can fly slowly. Crouch to let it down."], ["food"]),
+    (N, "bird"): (["Lives in almost every land biome, and its species depends on where it lives. It flees from you unless you crouch. Throw its food on the ground to tame it: a tamed Bird sits on your head and slows your falls. Crouch to let it down."], ["food"]),
     (N, "black_bear"): ([
         "Lives in forests, taigas and Groves. It sleeps at midday and after midnight, and attacks players at night, in the dark and near its cubs. It raids Beehives, Sweet Berry Bushes and Campfires and picks up food from the ground: dropping some can calm a chasing Bear.",
         "A cub fed its food can be tamed. Shear an adult for Fur, best while it sleeps.",

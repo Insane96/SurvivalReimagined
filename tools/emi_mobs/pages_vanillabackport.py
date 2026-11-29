@@ -31,5 +31,5 @@ PAGES = {
 # Datapack variant (data/survivalreimagined/fieldguide/variants/enhanced_ai.json): the pack adds the Parched to
 # #enhancedai:overworld_skeletons, so it can be a Leader too (black banner on its head, from the MPR leaders preset).
 VARIANTS = {
-    (M, "parched"): {"normal": (None, "An ordinary one."), "leader": ("A Leader wears a black banner on its head and a full set of armor, and calls other monsters to help when hurt.", "One with a black banner on its head.")},
+    (M, "parched"): {"default": (None, "An ordinary one."), "leader": ("A Leader wears a black banner on its head and a full set of armor, and calls other monsters to help when hurt.", "One with a black banner on its head.")},
 }

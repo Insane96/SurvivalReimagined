@@ -4,6 +4,10 @@
       "id": "minecraft:zombie",
       "variants": [
         {
+          "id": "default",
+          "nbt": "{survivalreimagined_default:1b}"
+        },
+        {
           "id": "miner",
           "nbt": "{HandItems:[{id:\"minecraft:wooden_pickaxe\"}]}"
         },
@@ -18,10 +22,6 @@
         {
           "id": "leader",
           "nbt": "{ArmorItems:[{id:\"minecraft:black_banner\"}]}"
-        },
-        {
-          "id": "normal",
-          "nbt": "{}"
         }
       ]
     },
@@ -29,6 +29,10 @@
       "id": "minecraft:zombie_villager",
       "variants": [
         {
+          "id": "default",
+          "nbt": "{survivalreimagined_default:1b}"
+        },
+        {
           "id": "miner",
           "nbt": "{HandItems:[{id:\"minecraft:wooden_pickaxe\"}]}"
         },
@@ -43,10 +47,6 @@
         {
           "id": "leader",
           "nbt": "{ArmorItems:[{id:\"minecraft:black_banner\"}]}"
-        },
-        {
-          "id": "normal",
-          "nbt": "{}"
         }
       ]
     },
@@ -54,6 +54,10 @@
       "id": "minecraft:drowned",
       "variants": [
         {
+          "id": "default",
+          "nbt": "{survivalreimagined_default:1b}"
+        },
+        {
           "id": "miner",
           "nbt": "{HandItems:[{id:\"minecraft:wooden_pickaxe\"}]}"
         },
@@ -68,16 +72,16 @@
         {
           "id": "leader",
           "nbt": "{ArmorItems:[{id:\"minecraft:black_banner\"}]}"
-        },
-        {
-          "id": "normal",
-          "nbt": "{}"
         }
       ]
     },
     {
       "id": "minecraft:husk",
       "variants": [
+        {
+          "id": "default",
+          "nbt": "{survivalreimagined_default:1b}"
+        },
         {
           "id": "fisher",
           "nbt": "{HandItems:[{id:\"minecraft:fishing_rod\"}]}"
@@ -89,10 +93,6 @@
         {
           "id": "leader",
           "nbt": "{ArmorItems:[{id:\"minecraft:black_banner\"}]}"
-        },
-        {
-          "id": "normal",
-          "nbt": "{}"
         }
       ]
     },
@@ -100,12 +100,12 @@
       "id": "minecraft:wither_skeleton",
       "variants": [
         {
-          "id": "archer",
-          "nbt": "{HandItems:[{id:\"minecraft:bow\"}]}"
+          "id": "default",
+          "nbt": "{survivalreimagined_default:1b}"
         },
         {
-          "id": "normal",
-          "nbt": "{}"
+          "id": "archer",
+          "nbt": "{HandItems:[{id:\"minecraft:bow\"}]}"
         }
       ]
     },
@@ -113,16 +113,16 @@
       "id": "minecraft:creeper",
       "variants": [
         {
+          "id": "default",
+          "nbt": "{survivalreimagined_default:1b}"
+        },
+        {
           "id": "angry",
           "nbt": "{CustomName:'\"Angry Creeper\"'}"
         },
         {
           "id": "charged",
           "nbt": "{powered:1b}"
-        },
-        {
-          "id": "normal",
-          "nbt": "{}"
         }
       ]
     },
@@ -130,12 +130,12 @@
       "id": "minecraft:skeleton",
       "variants": [
         {
-          "id": "leader",
-          "nbt": "{ArmorItems:[{id:\"minecraft:black_banner\"}]}"
+          "id": "default",
+          "nbt": "{survivalreimagined_default:1b}"
         },
         {
-          "id": "normal",
-          "nbt": "{}"
+          "id": "leader",
+          "nbt": "{ArmorItems:[{id:\"minecraft:black_banner\"}]}"
         }
       ]
     },
@@ -143,12 +143,12 @@
       "id": "minecraft:stray",
       "variants": [
         {
-          "id": "leader",
-          "nbt": "{ArmorItems:[{id:\"minecraft:black_banner\"}]}"
+          "id": "default",
+          "nbt": "{survivalreimagined_default:1b}"
         },
         {
-          "id": "normal",
-          "nbt": "{}"
+          "id": "leader",
+          "nbt": "{ArmorItems:[{id:\"minecraft:black_banner\"}]}"
         }
       ]
     },
@@ -156,12 +156,12 @@
       "id": "minecraft:bogged",
       "variants": [
         {
-          "id": "leader",
-          "nbt": "{ArmorItems:[{id:\"minecraft:black_banner\"}]}"
+          "id": "default",
+          "nbt": "{survivalreimagined_default:1b}"
         },
         {
-          "id": "normal",
-          "nbt": "{}"
+          "id": "leader",
+          "nbt": "{ArmorItems:[{id:\"minecraft:black_banner\"}]}"
         }
       ]
     },
@@ -169,12 +169,12 @@
       "id": "minecraft:parched",
       "variants": [
         {
-          "id": "leader",
-          "nbt": "{ArmorItems:[{id:\"minecraft:black_banner\"}]}"
+          "id": "default",
+          "nbt": "{survivalreimagined_default:1b}"
         },
         {
-          "id": "normal",
-          "nbt": "{}"
+          "id": "leader",
+          "nbt": "{ArmorItems:[{id:\"minecraft:black_banner\"}]}"
         }
       ]
     }

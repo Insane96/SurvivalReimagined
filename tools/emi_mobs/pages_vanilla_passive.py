@@ -1,5 +1,5 @@
 SHARED = {
-    # The rules behind these are explained in the Intro pages (pages_journal.py).
+    # The rules behind these are explained in the Basics pages (pages_journal.py).
     "breeds_alone": "It falls in love on its own (see Breeding).",
     "breeds": "Feed it to breed it (see Breeding).",
     "lifespan.very_short": "Its life is very short (see Aging).",
@@ -45,7 +45,7 @@ PAGES = {
     (M, "mule"): (["Born when a tamed Horse and a tamed Donkey fall in love near each other. Tame it by riding it until it stops throwing you off, then put a Saddle on it to steer it. Like the Donkey it can carry a Chest, and it swims with you on its back."], ["food", "equine"]),
     (M, "ocelot"): (["Lives in Jungles. It's shy and runs from players, hunts Chickens and scares away Creepers. Taming one turns it into a Cat. It slowly heals over time."], ["food", "breeds"]),
     (M, "panda"): (["Lives in Jungles and Bamboo Jungles. Pandas munch Bamboo, roll around and sneeze, and each one has its own personality: some are lazy, playful, worried or aggressive."], ["food", "breeds_alone"]),
-    (M, "parrot"): (["Lives in Jungles and comes in many colors. It copies the sounds of nearby monsters and dances to music. Tamed with its food; when two fall in love, one lays a Parrot Egg. It stays on your shoulder while you fly and through short falls: crouch to let it down. With a Parrot on each shoulder and a tamed Bird on your head, you can fly slowly. It slowly heals over time."], ["food", "breeds_alone", "lifespan.very_long"]),
+    (M, "parrot"): (["Lives in Jungles and comes in many colors. It copies the sounds of nearby monsters and dances to music. Tamed with its food; when two fall in love, one lays a Parrot Egg. It stays on your shoulder while you fly and through short falls: crouch to let it down. It slowly heals over time."], ["food", "breeds_alone", "lifespan.very_long"]),
     (M, "pig"): (["Lives in plains, taigas, jungles and Cherry Groves. Put a Saddle on it to ride it, and steer it with a Carrot on a Stick."], ["food", "breeds_alone", "lifespan.medium"]),
     (M, "polar_bear"): (["Lives in Snowy Plains, Ice Spikes and frozen oceans. It leaves you alone unless you hit it or get close to its cubs."], []),
     (M, "pufferfish"): (["Lives in warm and lukewarm oceans. Comes in random sizes. It puffs up when something comes close and poisons whoever touches it. Catch it with a Water Bucket."], []),
@@ -69,6 +69,11 @@ PAGES = {
     (M, "wolf"): (["Lives in forests, taigas and groves. Tame a wild Wolf with a Bone: tamed Wolves follow you, sit when you right-click them and fight whatever you attack or attacks you, and Wolf Armor protects them. Wolves slowly heal over time, and tamed ones run to catch up with you. Pet one by crouching and right-clicking with an empty hand. Wolves left sitting for a while lie down. Wild Wolves hunt Sheep, Rabbits, Deer and Moles, and dig Moles out of the ground."], ["food", "breeds_alone", "lifespan.very_long"]),
     (M, "zombie_horse"): (["Roams Plains, Snowy Plains and Savannas at night and in their caves, but it's rare. It comes with a Zombie riding it and burns in sunlight unless it wears Horse Armor, which wears out instead. Without its rider it can be tamed by riding it and steered with a Saddle, but it can't breed. One under Weakness fed a Golden Carrot slowly turns into a Horse. Tougher but slower than a Horse; it swims with you on its back."], ["food", "equine"]),
 }
+
+# Vibrant Parrots turns most freshly spawned Parrots (natural spawns, spawners, eggs) into its own vibrantparrots:parrot
+# with its other colors, which Field Guide lists as a separate mob (its colors are its variants). In game it's also
+# called Parrot, so it gets the same page. The pack adds it to ISO's parrot, breeding and lifespan tags.
+PAGES[("vibrantparrots", "parrot")] = PAGES[(M, "parrot")]
 
 HINTS = {
     (M, "bee"): "Comes from Bee Nests on trees and from Beehives.",

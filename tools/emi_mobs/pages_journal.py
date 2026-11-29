@@ -1,5 +1,6 @@
-# Field Guide Intro category: tutorial pages (virtual entries). write_pages.py writes their texts and
-# datapacks/survivalreimagined/data/fieldguide/fieldguide/categories/intro.json (icons and unlocks).
+# Field Guide Basics category (survivalreimagined:basics): tutorial pages (virtual entries). write_pages.py writes their
+# texts and datapacks/survivalreimagined/data/survivalreimagined/fieldguide/categories/basics.json (icons and unlocks).
+# Not in Field Guide's intro category: a category whose path is "intro" always opens the Journal, which lists no entries.
 # They explain the rules shared by many mobs, so mob pages only say which rule applies to them
 # ("It falls in love on its own", "Its life is long").
 # Unlocks ("unlock"):
@@ -31,9 +32,9 @@ JOURNAL = {
         "unlock": None,
         "texts": [
             "This guide describes the mobs you meet. Open it with B or with its button in your inventory.",
-            "To discover a mob, look at it through a Spyglass until the scan is done, or defeat it: its page tells you where it lives, how it behaves and what it's useful for. A locked page gives a hint on where to look, and the pages of this Intro unlock as you discover what they talk about.",
-            "Some mobs have variants, like Zombies that dig or carry a Fishing Rod, or Withers summoned with more Nether Stars: each one, the normal one included, is discovered on its own, and its mob's page lets you switch between them. Search a tag like #cow_food in EMI to see what a mob eats.",
-            "You can rename entries, rewrite their descriptions and keep notes in the Journal. With Paper in your inventory you can copy a page to give it to others. Completing the Animals, Monsters or Bosses category rewards you with Emeralds.",
+            "To discover a mob, look at it through a Spyglass until the scan is done, or defeat it: its page tells you where it lives, how it behaves and what it's useful for. A locked page gives a hint on where to look, and the pages in this tab unlock as you discover what they talk about.",
+            "Some mobs have variants, like Zombies that dig or carry a Fishing Rod, or Withers summoned with more Nether Stars: each one, Default included, is discovered on its own, and its mob's page lets you switch between them. Search a tag like #cow_food in EMI to see what a mob eats.",
+            "You can rename entries, rewrite their descriptions and keep notes in the Journal. With Paper in your inventory you can copy a page to give it to others. Discovering every mob rewards you with Emeralds.",
         ],
     },
     "breeding": {
