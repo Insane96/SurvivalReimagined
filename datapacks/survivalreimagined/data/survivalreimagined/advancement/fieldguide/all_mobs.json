@@ -16,10 +16,22 @@
     "hidden": false
   },
   "criteria": {
-    "complete": {
+    "animals": {
       "trigger": "fieldguide:category_completed",
       "conditions": {
-        "category": "survivalreimagined:mobs"
+        "category": "fieldguide:animals"
+      }
+    },
+    "monsters": {
+      "trigger": "fieldguide:category_completed",
+      "conditions": {
+        "category": "fieldguide:monsters"
+      }
+    },
+    "bosses": {
+      "trigger": "fieldguide:category_completed",
+      "conditions": {
+        "category": "fieldguide:bosses"
       }
     }
   },

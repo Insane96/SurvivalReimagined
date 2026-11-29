@@ -110,10 +110,11 @@ if JOURNAL:
     open(basics_path, "w", encoding="utf-8", newline="\n").write(json.dumps(
         {"sort_index": 2, "icon": "fieldguide:textures/gui/icons/info.png", "contents": basics}, indent=2) + "\n")
 
-# The Mobs category (survivalreimagined:mobs): every animal, monster and boss in one tab, which replaces Field Guide's
-# Animals, Monsters and Bosses (hidden in data/fieldguide/fieldguide/categories/). Field Guide lists them by entity id,
-# animals first, so group_by gets one exact id query per entry ("=ns:id", any language), sorted by English name (from
-# the vanilla jar, the mods' jars and the pack's lang). Composites take the place of their mobs.
+# Field Guide's Animals, Monsters and Bosses categories (data/fieldguide/fieldguide/categories/), overridden with both
+# unlock triggers. Field Guide lists entries by entity id, so group_by gets one exact id query per entry ("=ns:id", any
+# language), sorted by English name (from the vanilla jar, the mods' jars and the pack's lang). Which category a mob is
+# in only shows in game (its MobCategory), so every category gets the whole list: queries matching nothing are ignored.
+# Composites take the place of their mobs. replace only clears the entries: icon and sort_index stay the mod's.
 VANILLA_JAR = r"d:/Giochi/Minecraft/Apps/CurseForge/Install/versions/1.21.1/1.21.1.jar"
 pack_root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 import glob, zipfile
@@ -136,14 +137,11 @@ def mob_name(ns, mob):
     assert name, (ns, mob)
     return name
 order.sort(key=lambda k: (mob_name(*k).lower(), k))
-unlock = {"triggers": ["scan", "kill"]}
-mobs_cat = {"sort_index": 3, "icon": "fieldguide:textures/gui/icons/creeper.png",
-            "group_by": [f"={ns}:{mob}" for ns, mob in order],
-            "contents": [{"type": "auto_populate", "strategy": s, "unlock": unlock}
-                         for s in ("animals", "monsters", "tag:fieldguide:bosses")]}
-new["category.survivalreimagined.fieldguide.mobs"] = "Mobs"
-open(os.path.join(pack_root, "datapacks", "survivalreimagined", "data", "survivalreimagined", "fieldguide", "categories",
-                  "mobs.json"), "w", encoding="utf-8", newline="\n").write(json.dumps(mobs_cat, indent=2) + "\n")
+for cat, strategy in (("animals", "animals"), ("monsters", "monsters"), ("bosses", "tag:fieldguide:bosses")):
+    cat_json = {"replace": True, "group_by": [f"={ns}:{mob}" for ns, mob in order],
+                "contents": [{"type": "auto_populate", "strategy": strategy, "unlock": {"triggers": ["scan", "kill"]}}]}
+    open(os.path.join(pack_root, "datapacks", "survivalreimagined", "data", "fieldguide", "fieldguide", "categories",
+                      cat + ".json"), "w", encoding="utf-8", newline="\n").write(json.dumps(cat_json, indent=2) + "\n")
 
 def entry(k, v):
     return "\t" + json.dumps(k, ensure_ascii=False) + ": " + json.dumps(v, ensure_ascii=False)
