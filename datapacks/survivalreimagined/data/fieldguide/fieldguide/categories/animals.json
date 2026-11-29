@@ -1,0 +1,15 @@
+{
+  "replace": true,
+  "contents": [
+    {
+      "type": "auto_populate",
+      "strategy": "animals",
+      "unlock": {
+        "triggers": [
+          "scan",
+          "kill"
+        ]
+      }
+    }
+  ]
+}

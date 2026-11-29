@@ -1,0 +1,35 @@
+{
+  "values": [
+    {
+      "id": "naturalist:bear",
+      "visual_variants": [
+        {
+          "variant_id": "brown",
+          "display_name": "Brown",
+          "entity": "naturalist:bear"
+        },
+        {
+          "variant_id": "black",
+          "display_name": "Black",
+          "entity": "naturalist:black_bear"
+        }
+      ]
+    },
+    {
+      "id": "survivalreimagined:scorpion",
+      "display": "naturalist:desert_scorpion",
+      "visual_variants": [
+        {
+          "variant_id": "desert",
+          "display_name": "Desert",
+          "entity": "naturalist:desert_scorpion"
+        },
+        {
+          "variant_id": "jungle",
+          "display_name": "Jungle",
+          "entity": "naturalist:jungle_scorpion"
+        }
+      ]
+    }
+  ]
+}

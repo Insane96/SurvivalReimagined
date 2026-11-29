@@ -27,3 +27,9 @@ PAGES = {
     ], ["food"]),
     (M, "zombie_nautilus"): (["In oceans, half of the Drowned ride one; in warm oceans it's covered in coral. It burns in sunlight unless it wears armor, which wears out instead. Without a rider it can be tamed with Pufferfish, then saddled and ridden underwater like a Nautilus, but it can't be bred."], ["food"]),
 }
+
+# Datapack variant (data/survivalreimagined/fieldguide/variants/enhanced_ai.json): the pack adds the Parched to
+# #enhancedai:overworld_skeletons, so it can be a Leader too (black banner on its head, from the MPR leaders preset).
+VARIANTS = {
+    (M, "parched"): {"normal": (None, "An ordinary one."), "leader": ("A Leader wears a black banner on its head and a full set of armor, and calls other monsters to help when hurt.", "One with a black banner on its head.")},
+}

@@ -50,7 +50,7 @@ T = {  # tag -> (source, italian text); "OFF" source = present but neutralized
  "enhancedai:mobs/healed_by_snowballs": ("EAI Healed by snowballs", "curato dalle palle di neve"),
  "enhancedai:mobs/can_disrupt_item": ("OFF", "Item disruption (feature spenta)"),
  "enhancedai:mobs/can_jump_in_place": ("EAI Jump", "salta sul posto se sei poco più in alto"),
- "enhancedai:mobs/leaders": ("EAI Leaders", "alcuni sono leader e chiamano rinforzi"),
+ "enhancedai:mobs/leaders": ("EAI Leaders", "alcuni sono leader e chiamano rinforzi; nel pack hanno stendardo nero e armatura (preset MPR `survivalreimagined:leaders`)"),
  "enhancedai:mobs/can_open_doors": ("EAI Open doors", "apre le porte"),
  "enhancedai:mobs/panic_on_fire": ("EAI Panic on fire", None), "enhancedai:mobs/can_equip_shield": ("OFF", "Shielding (`Chance to equip` 0)"),
  "enhancedai:mobs/swim_speed_multiplier": ("EAI Swimmers", "nuoto più veloce"),

@@ -1,7 +1,7 @@
 SHARED = {
-    "zombie.1": "Zombies come in different sizes. They climb ladders, lunge at you, sprint when close and bite back if you hit them without a weapon. Some carry a Fishing Rod to pull you in or Ender Pearls to reach you, some pick up other mobs and throw them at you, and some ride other mobs. Leaders call others to help.",
+    "zombie.1": "Zombies come in different sizes. They climb ladders, lunge at you, sprint when close and bite back if you hit them without a weapon. Some carry a Fishing Rod to pull you in or Ender Pearls to reach you, some pick up other mobs and throw them at you, and some ride other mobs. Leaders wear a black banner and armor, and call others to help.",
     "zombie.2": "They're better equipped under a full moon, under the open sky and deep underground. In caves some are miners that dig their way to you, more often the deeper you go.",
-    "skeleton": "Skeletons shoot arrows from a long range and back away if you get close, but aren't very accurate. They wear armor more often under a full moon and deep underground, and they come in different sizes. They climb ladders, some ride other mobs and leaders call others to help.",
+    "skeleton": "Skeletons shoot arrows from a long range and back away if you get close, but aren't very accurate. They wear armor more often under a full moon and deep underground, and they come in different sizes. They climb ladders, some ride other mobs and leaders, with a black banner and armor, call others to help.",
 }
 
 M = "minecraft"
@@ -37,4 +37,32 @@ PAGES = {
         "Lives almost everywhere in the Overworld and fills the abandoned villages; a few are also in Igloos and Strongholds. It burns in sunlight, but those in structures don't. A Villager killed by a Zombie always turns into one.",
         "Curing them is the only way to get Villagers: give a Golden Carrot to one under Weakness. Once cured, it needs a day to recover before it trades or works. Cured Nitwits become normal Villagers that can take a job.",
     ], Z),
+}
+
+HINTS = {
+    (M, "guardian"): "Comes out of the trial spawners of Ocean Monuments, and also lives deep down in deep oceans.",
+    (M, "pillager"): "Lives in Pillager Outposts and Woodland Mansions, and comes in patrols and raids.",
+    (M, "silverfish"): "Hides in infested blocks in Strongholds and mountains.",
+    (M, "vex"): "Summoned by Evokers.",
+    (M, "zombie_villager"): "Lives almost everywhere in the Overworld and fills the abandoned villages.",
+}
+
+# Datapack variants (data/survivalreimagined/fieldguide/variants/), recognized by what the mob holds, which the client
+# sees: Field Guide checks the scanned mob's data on the client. Miners hold a Wooden Pickaxe in the off-hand (the
+# pack's MPR miner_mobs preset), Fishers a Fishing Rod and Pearlers Ender Pearls, also in the off-hand. Husks get no
+# Miner: they only spawn under the open sky. Leaders wear the black Mojang banner on their head (the pack's MPR
+# leaders preset, which also gives them armor), for every mob in #enhancedai:mobs/leaders.
+NORMAL = (None, "An ordinary one.")  # the "normal" variant: the mob's own description
+MINER = ("A Miner holds a pickaxe in its other hand and digs through blocks to reach you. Miners live in caves, more often the deeper you go.", "One with a pickaxe in its other hand, found in caves.")
+FISHER = ("A Fisher holds a Fishing Rod in its other hand and pulls you in with it.", "One with a Fishing Rod in its other hand.")
+LEADER = ("A Leader wears a black banner on its head and a full set of armor, and calls other monsters to help when hurt.", "One with a black banner on its head.")
+PEARLER = ("A Pearler holds Ender Pearls in its other hand and throws them to reach you.", "One with Ender Pearls in its other hand.")
+VARIANTS = {
+    (M, "zombie"): {"normal": NORMAL, "miner": MINER, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
+    (M, "zombie_villager"): {"normal": NORMAL, "miner": MINER, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
+    (M, "drowned"): {"normal": NORMAL, "miner": MINER, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
+    (M, "husk"): {"normal": NORMAL, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
+    (M, "skeleton"): {"normal": NORMAL, "leader": LEADER},
+    (M, "stray"): {"normal": NORMAL, "leader": LEADER},
+    (M, "bogged"): {"normal": NORMAL, "leader": LEADER},
 }

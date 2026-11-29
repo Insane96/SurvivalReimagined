@@ -1,0 +1,38 @@
+{
+  "entries": [
+    {
+      "id": "progressivebosses:wither",
+      "variants": [
+        {
+          "id": "normal",
+          "nbt": "{NeoForgeData:{progressivebosses:{lvl:0}}}"
+        },
+        {
+          "id": "armored",
+          "nbt": "{NeoForgeData:{progressivebosses:{lvl:1}}}"
+        },
+        {
+          "id": "summoner",
+          "nbt": "{NeoForgeData:{progressivebosses:{lvl:2}}}"
+        },
+        {
+          "id": "ultimate",
+          "nbt": "{NeoForgeData:{progressivebosses:{lvl:3}}}"
+        }
+      ]
+    },
+    {
+      "id": "minecraft:ender_dragon",
+      "variants": [
+        {
+          "id": "normal",
+          "nbt": "{NeoForgeData:{progressivebosses:{dragon:{level:0b}}}}"
+        },
+        {
+          "id": "corrupted",
+          "nbt": "{NeoForgeData:{progressivebosses:{dragon:{level:4b}}}}"
+        }
+      ]
+    }
+  ]
+}

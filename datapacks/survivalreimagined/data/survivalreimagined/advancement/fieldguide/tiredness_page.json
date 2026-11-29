@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "tired": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "insanesurvivaloverhaul:tired": {}
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "survivalreimagined:fieldguide/unlock_tiredness"
+  }
+}

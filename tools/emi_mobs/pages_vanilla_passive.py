@@ -1,14 +1,12 @@
 SHARED = {
-    "breeds_alone": "Adults fall in love on their own now and then, much more often for a while after you feed them, and less in crowded areas. Breeding can fail and sometimes gives twins.",
-    "breeds": "Breeding can fail and sometimes gives twins.",
-    # For mobs whose babies don't come from spawnChildFromBreeding (eggs, pregnancy): ISO's fail chance and twins
-    # hook BabyEntitySpawnEvent, which they never fire.
-    "breeds_alone.no_twins": "Adults fall in love on their own now and then, much more often for a while after you feed them, and less in crowded areas.",
-    "lifespan.very_short": "Its life is very short: it grows old and dies of old age. Feeding it a Poisonous Potato stops its aging.",
-    "lifespan.short": "Its life is short: it grows old and dies of old age. Feeding it a Poisonous Potato stops its aging.",
-    "lifespan.medium": "It grows old and dies of old age. Feeding it a Poisonous Potato stops its aging.",
-    "lifespan.long": "Its life is long, but it grows old and dies of old age. Feeding it a Poisonous Potato stops its aging.",
-    "lifespan.very_long": "Its life is very long, but it grows old and dies of old age. Feeding it a Poisonous Potato stops its aging.",
+    # The rules behind these are explained in the Intro pages (pages_journal.py).
+    "breeds_alone": "It falls in love on its own (see Breeding).",
+    "breeds": "Feed it to breed it (see Breeding).",
+    "lifespan.very_short": "Its life is very short (see Aging).",
+    "lifespan.short": "Its life is short (see Aging).",
+    "lifespan.medium": "Its life is of medium length (see Aging).",
+    "lifespan.long": "Its life is long (see Aging).",
+    "lifespan.very_long": "Its life is very long (see Aging).",
     "food": "Search #{food} in EMI to see what it eats.",
     "equine": "All of its kind have the same stats. Once tamed, it stays near where you dismount it.",
 }
@@ -70,4 +68,15 @@ PAGES = {
     (M, "wandering_trader"): (["Shows up near players now and then, with Trader Llamas, and leaves after a while. Sells plants, seeds and explorer maps, abandoned villages included, for one Emerald each, and buys a few items, like Music Discs, Hay Bales and Milk Buckets, for one Emerald."], []),
     (M, "wolf"): (["Lives in forests, taigas and groves. Tame a wild Wolf with a Bone: tamed Wolves follow you, sit when you right-click them and fight whatever you attack or attacks you, and Wolf Armor protects them. Wolves slowly heal over time, and tamed ones run to catch up with you. Pet one by crouching and right-clicking with an empty hand. Wolves left sitting for a while lie down. Wild Wolves hunt Sheep, Rabbits, Deer and Moles, and dig Moles out of the ground."], ["food", "breeds_alone", "lifespan.very_long"]),
     (M, "zombie_horse"): (["Roams Plains, Snowy Plains and Savannas at night and in their caves, but it's rare. It comes with a Zombie riding it and burns in sunlight unless it wears Horse Armor, which wears out instead. Without its rider it can be tamed by riding it and steered with a Saddle, but it can't breed. One under Weakness fed a Golden Carrot slowly turns into a Horse. Tougher but slower than a Horse; it swims with you on its back."], ["food", "equine"]),
+}
+
+HINTS = {
+    (M, "bee"): "Comes from Bee Nests on trees and from Beehives.",
+    (M, "cat"): "Tame an Ocelot to get one. A black Cat also lives in Swamp Huts.",
+    (M, "iron_golem"): "Build one with four Iron Blocks and a Carved Pumpkin, or find one in Pillager Outposts, Woodland Mansions and Strongholds.",
+    (M, "skeleton_horse"): "Lightning during a thunderstorm can be a trap that spawns four Skeleton Horsemen.",
+    (M, "tadpole"): "Hatches from the Frogspawn that Frogs lay in water.",
+    (M, "trader_llama"): "Comes with the Wandering Trader.",
+    (M, "villager"): "Only comes from curing Zombie Villagers, apart from a few prisoners in Strongholds, Woodland Mansions and Igloos.",
+    (M, "zombie_horse"): "Roams Plains, Snowy Plains and Savannas at night, but it's rare.",
 }

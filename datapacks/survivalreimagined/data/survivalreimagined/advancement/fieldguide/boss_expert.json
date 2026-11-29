@@ -1,0 +1,29 @@
+{
+  "parent": "fieldguide:first_discovery",
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": {
+      "translate": "advancements.survivalreimagined.boss_expert.title"
+    },
+    "description": {
+      "translate": "advancements.survivalreimagined.boss_expert.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "complete": {
+      "trigger": "fieldguide:category_completed",
+      "conditions": {
+        "category": "fieldguide:bosses"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 100
+  }
+}

@@ -1,0 +1,85 @@
+# Field Guide Intro category: tutorial pages (virtual entries). write_pages.py writes their texts and
+# datapacks/survivalreimagined/data/fieldguide/fieldguide/categories/intro.json (icons and unlocks).
+# They explain the rules shared by many mobs, so mob pages only say which rule applies to them
+# ("It falls in love on its own", "Its life is long").
+# Unlocks ("unlock"):
+# - None: unlocked from the start.
+# - "breeds" / "lifespan.": by scanning or killing a mob whose page has a shared text starting with it (trigger_on, built
+#   from PAGES, so new mobs are added automatically).
+# - a list of entity IDs: by scanning or killing one of them.
+# - "grant": by a command, here from the hidden advancement survivalreimagined:fieldguide/tiredness_page (first Tired
+#   effect), whose reward function runs `fieldguide grant @s only survivalreimagined:tiredness`.
+# Field Guide never rescans mobs already discovered, so in existing worlds those pages unlock on a kill or a new mob.
+# Sources:
+# - Breeding and Aging: ISO's Breeding, Well fed and Aging features (config/insanesurvivaloverhaul/server.toml) and its
+#   prevent_breeding tag (Cows, Pigs, Sheep... fall in love on their own; Chickens are bred by hand). Aging: young
+#   animals are small, adults bigger, elders back to normal size and slower. Poisonous Potato: grown animals only.
+#   Golden Dandelion: Tiny Takeover Backport. Fail chance and twins hook BabyEntitySpawnEvent, which egg layers and
+#   pregnancies never fire (Frog, Sniffer, Naturalist's EggLayingBreedGoal, Ecologics' Penguin): no fail, no twins.
+#   Turtles have their own ISO mixin for the fail chance, but still lay one clutch: no twins.
+# - Tiredness: ISO's Tiredness (sleeping needs the Tired effect and is then allowed by day too, Tired II+ slows you and
+#   brings Phantoms, fake mob sounds and steps, more time skipped when more tired, Energy Boost from
+#   #insanesurvivaloverhaul:energy_boost such as Cookies).
+# - Monsters: Enhanced AI's MPR presets speed_bonus, outside_nerf (outdoors without a full moon) and deepness_buff
+#   (health and xray follow range in Overworld caves), its xray range override (half of the mobs), and the zombie and
+#   skeleton equipment presets.
+M = "minecraft"
+JOURNAL = {
+    "field_guide": {
+        "name": "The Field Guide",
+        "icon": "minecraft:textures/item/spyglass.png",
+        "unlock": None,
+        "texts": [
+            "This guide describes the mobs you meet. Open it with B or with its button in your inventory.",
+            "To discover a mob, look at it through a Spyglass until the scan is done, or defeat it: its page tells you where it lives, how it behaves and what it's useful for. A locked page gives a hint on where to look, and the pages of this Intro unlock as you discover what they talk about.",
+            "Some mobs have variants, like Zombies that dig or carry a Fishing Rod, or Withers summoned with more Nether Stars: each one, the normal one included, is discovered on its own, and its mob's page lets you switch between them. Search a tag like #cow_food in EMI to see what a mob eats.",
+            "You can rename entries, rewrite their descriptions and keep notes in the Journal. With Paper in your inventory you can copy a page to give it to others. Completing the Animals, Monsters or Bosses category rewards you with Emeralds.",
+        ],
+    },
+    "breeding": {
+        "name": "Breeding",
+        "icon": "minecraft:textures/item/wheat.png",
+        "unlock": "breeds",
+        "hint": "Discover an animal that breeds to unlock this page.",
+        "texts": [
+            "Feed two adults of the same kind their food and they fall in love and have a baby. Breeding can fail and sometimes gives twins, and adults need a while before they can breed again.",
+            "Many animals, like Cows, Pigs and Sheep, fall in love on their own instead. Feeding them keeps them well fed for a while, and well-fed animals fall in love much more often. In crowded areas they fall in love less, and when it gets too crowded they stop. Each animal's page says whether it falls in love on its own.",
+            "Animals that lay eggs when they breed, like Frogs, Turtles and Sniffers, or get pregnant, like Penguins, never have twins, and only Turtles can fail.",
+        ],
+    },
+    "aging": {
+        "name": "Aging",
+        "icon": "minecraft:textures/item/clock_00.png",
+        "unlock": "lifespan.",
+        "hint": "Discover an animal that grows old to unlock this page.",
+        "texts": [
+            "Many animals keep aging after they grow up: young animals are small, adults are bigger, and elders shrink back a little and get slower. Elders end up dying of old age. Each animal's page says how long its life is.",
+            "Adults and elders drop more when killed, and they give more Wool when sheared.",
+            "Feeding a Poisonous Potato to a grown animal stops its aging for good: it gets poisoned, but survives. A Golden Dandelion used on a baby stops it from growing up.",
+        ],
+    },
+    "tiredness": {
+        "name": "Tiredness",
+        "icon": "minecraft:textures/item/phantom_membrane.png",
+        "unlock": "grant",
+        "hint": "Get tired to unlock this page.",
+        "texts": [
+            "You get tired by doing tiring things, like running, jumping, swimming, fighting and mining. You can only sleep once you're tired, and then you can sleep during the day too. The more tired you are, the longer you sleep.",
+            "Tired, you start hearing monsters and footsteps that aren't there. Very tired, you move and attack more slowly, and Phantoms come hunting you.",
+            "Cookies and a few other sweet foods give Energy Boost, which slowly makes you less tired.",
+        ],
+    },
+    "monsters": {
+        "name": "Stronger Monsters",
+        "icon": "fieldguide:textures/gui/icons/zombie.png",
+        "unlock": [f"{M}:{m}" for m in ["zombie", "husk", "drowned", "zombie_villager", "skeleton", "stray", "bogged",
+                                         "creeper", "spider", "cave_spider", "parched"]],
+        "hint": "Discover a Zombie, a Skeleton, a Creeper or a Spider to unlock this page.",
+        "texts": [
+            "Monsters are fast and swim quickly, and many can sense you through walls when you're close. Those that appear under the open sky are a little slower and lose track of you sooner, except under a full moon.",
+            "In Overworld caves monsters get tougher the deeper you go: they have more health and sense you through walls from farther away. Zombies and Skeletons are better equipped deep underground and under a full moon, and Zombies under the open sky too. In caves some Zombies are Miners that dig through blocks to reach you, more often the deeper you go.",
+        ],
+    },
+}
+
+PAGES = {}
