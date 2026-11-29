@@ -15,7 +15,11 @@
     * Fixed Angry Creepers not dealing more knockback and not breaking more blocks, and Breaching Creepers not breaking more blocks
   * Every Compat 2.11.60 -> 2.11.62
   * GeckoLib 4.9.4 -> 4.9.5
-  * JEI 19.76.1.481 -> 19.76.1.482
+  * Immersive Gateways 0.0.7 -> 0.0.8
+    * Gateways no longer generate inside other structures or cut trees in half
+    * Fixed the generation of Ice and Jungle Gateways and of waterlogged blocks in their structures
+  * JEI 19.76.1.481 -> 19.76.1.484
+  * ModernFix 5.27.27 -> 5.28.0
   * OctoLib 0.6.3.2 -> 0.6.3.3
   * RuneEnchanting 1.5.5.1 -> 1.6.0.0-beta
     * Tools, weapons and armor now have 4 Rune sockets no matter the material (Golden ones 5), so stronger materials no longer get fewer. Bows, Crossbows, Tridents and other mods' equipment have 4 too, Fishing Rods, Shears and Brushes 3
@@ -28,8 +32,9 @@
     * Added EMI info pages for the mod's items
     * Fixed the bow drawing animation not following Quick Charge and Curse of Slow Charge
     * Fixed bows and crossbows with Multishot not using the arrows in a Quiver
-  * Vibrant Parrots v21.1.1 -> v21.1.2
+  * Vibrant Parrots v21.1.1 -> v21.1.4
     * Fixed tamed Parrots sometimes changing color when getting off a player's shoulder
+    * Only newly spawned Parrots can get one of the new colors, no longer Parrots already in the world when they are loaded
 
 # 4.10.4
 * Fixed a crash when hovering over items in the inventory
