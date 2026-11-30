@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "server": {
+    "enabled": false,
+    "delay": 2,
+    "jitter": 2,
+    "stagger": 9,
+    "maxRipple": 60,
+    "maxPerTick": 40,
+    "respectRandomTickSpeed": true
+  },
+  "client": {
+    "enabled": true,
+    "intensity": 100,
+    "calm": false,
+    "sound": true,
+    "shed": true,
+    "chips": 4,
+    "hold": 1.0,
+    "shrink": 3.0,
+    "squash": 0.12,
+    "chipSize": 0.55,
+    "chipSpeed": 1.0
+  }
+}

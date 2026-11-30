@@ -24,7 +24,10 @@
     "Prism-",
     "catalogue",
     "e4mc",
-    "AmbientSounds"
+    "AmbientSounds",
+    "footprintparticle",
+    "pixel_fishing_lines",
+    "snappy_blocks"
   ],
   "curseForge": {
     "projectId": 895737,
