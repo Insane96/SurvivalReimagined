@@ -1,5 +1,6 @@
 # Upcoming
 * Prickly Pears drop less: 1, plus a 33% chance of 1 more per level of Fortune when fully grown (was 2-4)
+* Fixed the Mining Charge exploding like TNT instead of digging a tunnel
 
 # 4.11.0
 * Sliding down Supplementaries' Ropes is no longer as fast as free falling: they now work like Ladders
