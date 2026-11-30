@@ -4,9 +4,6 @@
 * Added Footprint Particle
 * Added Popping Leaves
 * Added Snappy Blocks
-* Updated Mods
-  * Amendments 2.3.1 -> 2.3.2
-    * Mobs that pick up an item no longer stay forever: after 10 minutes they can despawn again, dropping what they picked up
 
 # 4.11.0
 * Sliding down Supplementaries' Ropes is no longer as fast as free falling: they now work like Ladders
