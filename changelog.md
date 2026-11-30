@@ -2,9 +2,11 @@
 * Prickly Pears drop less: 1, plus a 33% chance of 1 more per level of Fortune when fully grown (was 2-4)
 * Fixed the Mining Charge exploding like TNT instead of digging a tunnel
 * Added Footprint Particle
-* Added Pixel Fishing Lines
 * Added Popping Leaves
 * Added Snappy Blocks
+* Updated Mods
+  * Amendments 2.3.1 -> 2.3.2
+    * Mobs that pick up an item no longer stay forever: after 10 minutes they can despawn again, dropping what they picked up
 
 # 4.11.0
 * Sliding down Supplementaries' Ropes is no longer as fast as free falling: they now work like Ladders
