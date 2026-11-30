@@ -2,6 +2,7 @@
 * Prickly Pears drop less: 1, plus a 33% chance of 1 more per level of Fortune when fully grown (was 2-4)
 * Fixed the Mining Charge exploding like TNT instead of digging a tunnel
 * Added Footprint Particle
+* Added Having a Blast
 * Added Popping Leaves
 * Added Snappy Blocks
 
