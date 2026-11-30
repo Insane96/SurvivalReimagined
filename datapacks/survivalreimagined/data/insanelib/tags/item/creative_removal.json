@@ -85,7 +85,6 @@
         "storagedrawers:upgrade_template",
         "storagedrawers:shroud_key",
         "storagedrawers:detached_drawer",
-        "storagedrawers:drawer_key",
         "storagedrawers:drawer_puller",
         "storagedrawers:keybutton_concealment",
         "storagedrawers:keybutton_drawer",
