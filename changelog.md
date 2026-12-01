@@ -1,6 +1,7 @@
 # Upcoming
 * Monsters spot you from at least 32 blocks away instead of 24 (up to 48), Enhanced AI's default
 * Armor no longer lowers your max stamina and stamina regeneration
+* Piglins and Zombified Piglins no longer spawn with Golden Spears, as Spears are disabled
 
 # 4.11.1
 * Prickly Pears drop less: 1, plus a 33% chance of 1 more per level of Fortune when fully grown (was 2-4)

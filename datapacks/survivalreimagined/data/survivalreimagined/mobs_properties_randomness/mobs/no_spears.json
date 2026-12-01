@@ -1,0 +1,21 @@
+{
+    "target": "#survivalreimagined:spawn_with_spears",
+    "properties": [
+        {
+            "property": "equipment",
+            "slot": "mainhand",
+            "items": [
+                {
+                    "item": "minecraft:golden_sword"
+                }
+            ],
+            "conditions": [
+                {
+                    "condition": "equipment",
+                    "slot": "mainhand",
+                    "items": "#minecraft:spears"
+                }
+            ]
+        }
+    ]
+}
