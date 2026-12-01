@@ -1,11 +1,22 @@
 # Upcoming
 * Prickly Pears drop less: 1, plus a 33% chance of 1 more per level of Fortune when fully grown (was 2-4)
-* Fixed the Mining Charge exploding like TNT instead of digging a tunnel
 * Re-enabled Storage Drawers' Drawer Key, which locks a Drawer to the items it holds. It is crafted with a Gold Nugget and 2 Gold Ingots, without the Upgrade Template
 * Added Footprint Particle
 * Added Having a Blast
 * Added Popping Leaves
 * Added Snappy Blocks
+* Updated Mods
+  * Amendments 2.3.1 -> 2.3.2
+    * Mobs that pick up an item no longer stay forever: after 10 minutes they can despawn again, dropping what they picked up
+  * Enhanced AI 4.3.5.0 -> 4.3.5.1
+  * Explosion Overhaul 1.0.0.1 -> Explosion Tweaks 1.0.1.0
+    * Renamed from Explosion Overhaul
+    * Big explosions show a cloud of poof and smoke particles again, instead of the big explosion particle
+    * Fixed the Mining Charge exploding like TNT instead of digging a tunnel
+  * InsaneSurvivalOverhaul 5.16.9.0 -> 5.16.9.1
+    * Fixed climbing a ledge going past its top instead of landing smoothly on it
+    * Fixed the "Getting an Upgrade" and "Small traces in stone" advancements unlocking on any inventory change instead of when getting a Hoe or an Iron Nugget
+  * Moonlight 3.8.5 -> 3.9.0
 
 # 4.11.0
 * Sliding down Supplementaries' Ropes is no longer as fast as free falling: they now work like Ladders

@@ -249,8 +249,8 @@
 		#Makes creepers blow up on death like when they were added back in 0.30
 		#Allowed Values: NO, CHARGED_ONLY, YES
 		"Blow up on death" = "NO"
-		#If Explosion Overhaul is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
-		"Explosion overhaul integration" = true
+		#If Explosion Tweaks is installed, Angry creeper will deal more knockback and break more blocks, breaching creepers will break more blocks
+		"Explosion tweaks integration" = true
 
 		[Creepers."Creeper swell"."Walking fuse"]
 			#Percentage chance for a Creeper to keep walking while exploding. This is overwritten if the creeper has the beta property.

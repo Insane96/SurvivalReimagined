@@ -162,8 +162,8 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - EAI Riding: a volte cavalca altri mob
 - EAI Sprint: a volte corre vicino al bersaglio
 - EAI Tnt like creepers: a volte si innesca se colpito da un'esplosione
-- Enhanced AI Creeper swell `Insane survival overhaul integration`: probabilmente senza effetto: scrive le chiavi `iguanatweaksreborn:explosion_*`, che Explosion Overhaul non legge (legge `knockback_multiplier`/`damage_multiplier`)
-- Explosion Overhaul: esplosione dal centro del corpo, danno ridotto (x0.85), i blocchi distrutti droppano
+- Enhanced AI Creeper swell `Insane survival overhaul integration`: probabilmente senza effetto: scrive le chiavi `iguanatweaksreborn:explosion_*`, che Explosion Tweaks non legge (legge `knockback_multiplier`/`damage_multiplier`)
+- Explosion Tweaks: esplosione dal centro del corpo, danno ridotto (x0.85), i blocchi distrutti droppano
 - MPR `Better creeper lingering`: la nuvola degli effetti di pozione lasciata esplodendo (vanilla) è grande quanto l'esplosione
 - **OFF**: Parkour (feature spenta)
 
@@ -698,7 +698,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 ### Wither (`minecraft:wither`)
 - **Dove (biomi)**: —
 - **Altre fonti**: si costruisce (4 Soul Sand + 3 teschi di Wither Skeleton)
-- Explosion Overhaul: nessun knockback dalle esplosioni
+- Explosion Tweaks: nessun knockback dalle esplosioni
 - Progressive Bosses Wither: 4 varianti: base (evocazione normale) e, con Corrupted Soul Sand al centro (1/2/3 Nether Star), armored, summoner, ultimate (solo nel Nether). Tutte: si rigenera, si cura con le uccisioni dei teschi, raffiche di teschi quando colpito, cariche sotto metà vita e se non ti vede, esplode alla morte, ogni uccisione lascia una Wither Rose. Armored: armatura alta; summoner: Wither Minion (alcuni con arco) e cura alta; ultimate: tutto. Dalla armored in su le esplosioni ignorano i blocchi wither-proof
 
 ### Wither Skeleton (`minecraft:wither_skeleton`)  · D S T X

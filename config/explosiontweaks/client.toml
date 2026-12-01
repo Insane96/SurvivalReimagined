@@ -1,0 +1,5 @@
+[Particles]
+	#Somewhere around 1.15 Mojang (for performance issues) removed the poof particles from Explosions. If enabled, explosions with power >= 2 also show a cloud of poof and smoke particles. Disable them if you have a low end PC.
+	"Poof particles" = true
+	#Hides the explosion emitter particle of explosions with power >= 2.
+	"Disable explosion particles" = true

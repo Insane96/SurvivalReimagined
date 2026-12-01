@@ -28,9 +28,9 @@ add("minecraft:wither_skeleton", "Progressive Bosses `no_wither_rose`", "se ucci
 add("minecraft:parched", "Vanilla Backport `has_parched_skeletons`", "spawna nei biomi con la Desert Pyramid (codice, non nei JSON dei biomi); non brucia al sole; frecce con Weakness")
 
 # --- Creeper
-add("minecraft:creeper", "Explosion Overhaul", "esplosione dal centro del corpo, danno ridotto (x0.85), i blocchi distrutti droppano")
+add("minecraft:creeper", "Explosion Tweaks", "esplosione dal centro del corpo, danno ridotto (x0.85), i blocchi distrutti droppano")
 add("minecraft:creeper", "MPR `Better creeper lingering`", "la nuvola degli effetti di pozione lasciata esplodendo (vanilla) è grande quanto l'esplosione")
-add("minecraft:creeper", "Enhanced AI Creeper swell `Insane survival overhaul integration`", "probabilmente senza effetto: scrive le chiavi `iguanatweaksreborn:explosion_*`, che Explosion Overhaul non legge (legge `knockback_multiplier`/`damage_multiplier`)")
+add("minecraft:creeper", "Enhanced AI Creeper swell `Insane survival overhaul integration`", "probabilmente senza effetto: scrive le chiavi `iguanatweaksreborn:explosion_*`, che Explosion Tweaks non legge (legge `knockback_multiplier`/`damage_multiplier`)")
 
 # --- Spiders
 add("minecraft:spider", "Enhanced AI (MPR `scale/spider`)", "più piccolo dei Ragni vanilla")
@@ -116,7 +116,7 @@ add("minecraft:cat", "ISO Aging", "non invecchia: non è in nessun tag `*_lifesp
 # --- bosses
 add("minecraft:ender_dragon", "Progressive Bosses Dragon", "2 definizioni: base (livello 0) e corrupted (livello 4 = respawn con 4 Corrupted End Crystal, ricetta Dragon Egg + 4 End Crystal -> 4). Si rigenera da sola e dai cristalli (di più dai corrotti); distruggere un cristallo che la cura la ferisce; più danno in volo, meno da appollaiata e dalle esplosioni; si arrabbia col danno (più veloce, più attacchi); acid ball con nube, blast attack che respinge lontano, carica, minion Shulker; sotto metà vita può far rinascere cristalli (con Phantom); gabbie sulle torri, alcune con cristalli corrotti; cristalli immuni alle altre esplosioni; gabbie con ossidiana agli angoli. Con 1-3 cristalli corrotti non c'è definizione e parte il Drago vanilla (in TODO.md)")
 add("minecraft:wither", "Progressive Bosses Wither", "4 varianti: base (evocazione normale) e, con Corrupted Soul Sand al centro (1/2/3 Nether Star), armored, summoner, ultimate (solo nel Nether). Tutte: si rigenera, si cura con le uccisioni dei teschi, raffiche di teschi quando colpito, cariche sotto metà vita e se non ti vede, esplode alla morte, ogni uccisione lascia una Wither Rose. Armored: armatura alta; summoner: Wither Minion (alcuni con arco) e cura alta; ultimate: tutto. Dalla armored in su le esplosioni ignorano i blocchi wither-proof")
-add("minecraft:wither", "Explosion Overhaul", "nessun knockback dalle esplosioni")
+add("minecraft:wither", "Explosion Tweaks", "nessun knockback dalle esplosioni")
 
 # --- VB new mobs
 add("minecraft:creaking", "Vanilla Backport `creaking`", "nasce di notte dal Creaking Heart nel Pale Garden; non si ferma il giorno (`do_creaking_hearts_work_on_day` = false)")
