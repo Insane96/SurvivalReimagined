@@ -21,7 +21,7 @@
 		#Percentage of max stamina removed per armor point
 		# Default: 0.025
 		# Range: 0.0 ~ 1.7976931348623157E308
-		"Percentage reduction per armor point" = 0.025
+		"Percentage reduction per armor point" = 0.0
 		#If enabled, max stamina will always be bound to max health and no longer with current health
 		"Bound to max health" = false
 
@@ -77,7 +77,7 @@
 		#Percentage of stamina regen removed per armor point
 		# Default: 0.025
 		# Range: 0.0 ~ 1.7976931348623157E308
-		"Reduction per armor point" = 0.025
+		"Reduction per armor point" = 0.0
 
 	[Stamina.Lock]
 		#When max health is equal or less than this, stamina will be locked and set to 0, and won't regenerate. With locked stamina, the player can't sprint
