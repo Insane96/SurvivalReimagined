@@ -8,12 +8,20 @@
 * Updated Mods
   * Amendments 2.3.1 -> 2.3.2
     * Mobs that pick up an item no longer stay forever: after 10 minutes they can despawn again, dropping what they picked up
-  * Enhanced AI 4.3.5.0 -> 4.3.5.1
+  * Enhanced AI 4.3.5.0 -> 4.3.6.0
+    * Villagers and Wandering Traders can be carried in Boats and Minecarts again, instead of breaking them
+    * Slimes and Magma Cubes jump less often
+    * Animals fleeing from players no longer stop to eat, breed or wander around
+    * Mobs no longer keep running away from Creepers and TNT that already exploded
+    * Fixed Fishers, Web Throwers and Witches throwing broken projectiles when you're right above or below them
   * Explosion Overhaul 1.0.0.1 -> Explosion Tweaks 1.0.1.0
     * Renamed from Explosion Overhaul
     * Big explosions show a cloud of poof and smoke particles again, instead of the big explosion particle
     * Fixed the Mining Charge exploding like TNT instead of digging a tunnel
-  * InsaneSurvivalOverhaul 5.16.9.0 -> 5.16.9.1
+  * InsaneSurvivalOverhaul 5.16.9.0 -> 5.16.10.0
+    * Hoes and Daggers deal more knockback
+    * Copper Armor lasts longer and has 5 rune sockets instead of 4. Copper Horse Armor and Copper Nautilus Armor last longer too
+    * Fixed the tools' Mining Speed tooltip sometimes appearing below the runes instead of with the other attributes
     * Fixed climbing a ledge going past its top instead of landing smoothly on it
     * Fixed the "Getting an Upgrade" and "Small traces in stone" advancements unlocking on any inventory change instead of when getting a Hoe or an Iron Nugget
   * Moonlight 3.8.5 -> 3.9.0

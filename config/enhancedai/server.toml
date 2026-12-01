@@ -1283,12 +1283,12 @@
 	[Slimes."Slime jump delay"]
 
 		[Slimes."Slime jump delay"."Jump delay"]
-			# Default: 5.0
+			# Default: 10.0
 			# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-			Minimum = 5.0
-			# Default: 15.0
+			Minimum = 10.0
+			# Default: 20.0
 			# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-			Maximum = 15.0
+			Maximum = 20.0
 
 	#Only entity types in `enhancedai:slime/spawn_size` tag are affected by this feature.
 	[Slimes."Slime size"]
