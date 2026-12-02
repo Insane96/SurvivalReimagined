@@ -1,5 +1,6 @@
 # Upcoming
 * Fixed stepping up 1.6 blocks instead of 1.1
+* Fixed the info page and advancement of Prickly Pears saying that cooked ones cure Wither: only raw ones do
 
 # 4.11.2
 * Monsters spot you from at least 32 blocks away instead of 24 (up to 48), Enhanced AI's default
