@@ -54,6 +54,12 @@
     "throw.spring": 4.0,
     "pickup.ticks": 5.0,
     "merge.ticks": 3.0,
-    "despawn.ticks": 3.0
+    "despawn.ticks": 3.0,
+    "dust.size": 1.0,
+    "dust.speed": 1.0,
+    "dust.pace": 1.0,
+    "dust.alpha": 1.0,
+    "dust.poofs": 8.0,
+    "dust.wisps": 14.0
   }
 }

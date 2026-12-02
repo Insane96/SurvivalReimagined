@@ -2,6 +2,19 @@
 * Monsters spot you from at least 32 blocks away instead of 24 (up to 48), Enhanced AI's default
 * Armor no longer lowers your max stamina and stamina regeneration
 * Piglins and Zombified Piglins no longer spawn with Golden Spears, as Spears are disabled
+* Updated Mods
+  * Amendments 2.3.2 -> 2.3.3
+    * The experimental settings warning no longer shows up when loading a world
+  * Bits and Balance 2.5.9 -> 2.5.10
+  * CreativeCore 2.13.56 -> 2.13.57
+  * Having a Blast 0.2.10 -> 0.2.12
+    * Lit TNT plays a cartoon fuse: it hops, rattles and swells with a sparkler on top until it explodes
+    * Explosions show Minecraft's own cloud instead of the cartoon fireball, and blasted blocks fly less far
+  * Moonlight 3.9.0 -> 3.9.2
+  * Snappy Blocks 0.0.65 -> 0.0.69
+    * Block crumbs from breaking, running and falling shrink away instead of blinking out
+    * Fixed break chips hanging from the ceiling and spinning when mining under a roof
+    * Fixed poof clouds sometimes turning black, e.g. when placing blocks quickly
 
 # 4.11.1
 * Prickly Pears drop less: 1, plus a 33% chance of 1 more per level of Fortune when fully grown (was 2-4)
