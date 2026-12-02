@@ -546,8 +546,10 @@
 		#If true, mobs will try to pathfind to the standing position of the player, not the current position. Fixes mobs unable to pathfind to players that have no blocks below them (e.g. when crouching over an edge)
 		"Pathfind to standing position" = true
 		"Fix walking over open trapdoors" = true
-		#If true, mobs can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails)
+		#If true, mobs with a target can freely pathfind over rails even when not already walking on one (by default only mobs already standing on a rail can walk over other rails). Mobs without a target still avoid rails
 		"Mobs can walk on rails" = true
+		#If true, mobs no longer try to walk through pointed dripstone (and other non-pathfindable blocks that are marked as cautious), getting stuck in them. They can still jump on top of them
+		"Prevent walking through pointed dripstone" = true
 
 	#Only entity types in `enhancedai:mobs/random_stroll` tag are affected by this feature.
 	[Mobs."Random stroll"]

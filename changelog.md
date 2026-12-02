@@ -12,8 +12,11 @@
     * The experimental settings warning no longer shows up when loading a world
   * Bits and Balance 2.5.9 -> 2.5.10
   * CreativeCore 2.13.56 -> 2.13.57
-  * Enhanced AI 4.3.6.0 -> 4.3.6.1
+  * Enhanced AI 4.3.6.0 -> 4.3.7.0
     * Fixed not being able to hit a Phantom carrying you to make it let go
+    * Mobs no longer get stuck walking into Pointed Dripstone, but can still jump on top of it
+    * Mobs only walk over rails when chasing a target, otherwise they avoid them
+    * Mobs lose track of you when you move out of their reduced sight range (e.g. while invisible or sneaking)
   * Having a Blast 0.2.10 -> 0.2.12
     * Lit TNT plays a cartoon fuse: it hops, rattles and swells with a sparkler on top until it explodes
     * Explosions show Minecraft's own cloud instead of the cartoon fireball, and blasted blocks fly less far
