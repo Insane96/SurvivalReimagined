@@ -220,46 +220,26 @@
 	# Default: 0.3
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 	"Damage Reduction" = 0.3
-	#Multiple runes don't increase this multiple times
-	# Default: 0.3
-	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Explosion Knockback Reduction" = 0.3
 
 [fire_protection]
 	# Default: 0.3
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 	"Damage Reduction" = 0.3
-	#Multiple runes don't increase this multiple times
-	# Default: 0.3
-	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Burning Duration Reduction" = 0.3
 
 [projectile_protection]
 	# Default: 0.3
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 	"Damage Reduction" = 0.3
-	#Mobs follow range will be multiplied by this before checking if they can see the entity. Multiple runes don't increase this multiple times.
-	# Default: 0.8
-	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Sight Modifier" = 0.8
 
 [melee_protection]
 	# Default: 0.3
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 	"Damage Reduction" = 0.3
-	#Multiple runes don't increase this multiple times
-	# Default: 0.1
-	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Bonus Attack Speed" = 0.1
 
 [magic_protection]
 	# Default: 0.3
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 	"Damage Reduction" = 0.3
-	#Multiple runes don't increase this multiple times
-	# Default: 0.8
-	# Range: 0.0 ~ 1.0
-	"Negative Effects Duration Multiplier" = 0.8
 
 [healthy]
 	# Default: 2.0
@@ -391,10 +371,9 @@
 	# Default: 1
 	# Range: > -2147483648
 	"Extra Jumps" = 1
-	#Percentage
-	# Default: 0.02
-	# Range: 0.0 ~ 1.0
-	"Durability Consumed" = 0.02
+	# Default: 4
+	# Range: > 0
+	"Durability Consumed" = 4
 
 [steady_fall]
 	# Default: 4.0

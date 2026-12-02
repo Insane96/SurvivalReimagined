@@ -2,15 +2,38 @@
 * Monsters spot you from at least 32 blocks away instead of 24 (up to 48), Enhanced AI's default
 * Armor no longer lowers your max stamina and stamina regeneration
 * Piglins and Zombified Piglins no longer spawn with Golden Spears, as Spears are disabled
+* Ghostly after respawning lasts 2 minutes instead of 2 and a half
+* Copper Horse Armor and Copper Nautilus Armor have 5 rune sockets instead of 4, like Copper Armor
 * Updated Mods
   * Amendments 2.3.2 -> 2.3.3
     * The experimental settings warning no longer shows up when loading a world
   * Bits and Balance 2.5.9 -> 2.5.10
   * CreativeCore 2.13.56 -> 2.13.57
+  * Enhanced AI 4.3.6.0 -> 4.3.6.1
+    * Fixed not being able to hit a Phantom carrying you to make it let go
   * Having a Blast 0.2.10 -> 0.2.12
     * Lit TNT plays a cartoon fuse: it hops, rattles and swells with a sparkler on top until it explodes
     * Explosions show Minecraft's own cloud instead of the cartoon fireball, and blasted blocks fly less far
+  * InsaneSurvivalOverhaul 5.16.10.0 -> 5.16.11.0
+    * Copper Tools and Weapons have 5 rune sockets instead of 4, like Copper Armor
+    * Golden Daggers have 5 rune sockets and can have 2 curses, and Netherite Daggers can't burn or be blown up as items, like the other equipment of their material
+    * The durability lost on death no longer breaks items: they're left at 1 durability instead
+    * Tiredness is fully kept on death, instead of being lowered to Tired I
+    * Shears with runes can be used to craft Saplings from Leaves
+    * Mobs drop fewer of the arrows stuck in them (25% instead of 50%)
+    * Golden Carrots found in loot have an 80% chance to be replaced by 4-5 Gold Nuggets each
+    * Fixed Saplings and Mangrove Propagules growing at vanilla speed instead of slower
+    * Fixed Cave Vines growing slower underground instead of above sea level or under the open sky
   * Moonlight 3.9.0 -> 3.9.2
+  * RuneEnchanting 1.6.0.0-beta -> 1.6.1.0
+    * Blast, Fire, Melee, Magic and Projectile Protection only reduce the damage of their type: they no longer reduce explosion knockback, burning time, negative effects' duration and how far mobs see you, or increase attack speed
+    * Double Jump consumes 4 durability per jump instead of 2% of the boots' durability, and no longer pushes you far forward when sprinting
+    * Taking off armor with Healthy and putting it back on gives you back the health it took away, instead of having to regenerate it (not if you die in between)
+    * Curses can be removed in the Runic Table even if the item is left with more runes than sockets
+    * Charged Jump plays a sound each time the jump charges, higher pitched at each level
+    * Fixed not hearing Momentum's sound when reaching its maximum level
+  * Shields+ 2.3.1.0 -> 2.3.1.1
+    * Fixed Banners not being applicable to Shields
   * Snappy Blocks 0.0.65 -> 0.0.69
     * Block crumbs from breaking, running and falling shrink away instead of blinking out
     * Fixed break chips hanging from the ceiling and spinning when mining under a roof

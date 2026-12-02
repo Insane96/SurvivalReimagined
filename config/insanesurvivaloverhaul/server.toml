@@ -296,9 +296,9 @@
 	#Mobs hit by pickupable arrows remember them, and drop a percentage of those arrows on death. Any arrow type is dropped back as a normal arrow.
 	[Combat."Stuck arrows"]
 		#Chance, for each arrow stuck in the mob, to be dropped on death.
-		# Default: 0.5
+		# Default: 0.25
 		# Range: 0.0 ~ 1.0
-		"Drop amount" = 0.5
+		"Drop amount" = 0.25
 
 	#Gives a use to the fletching table, letting you craft better arrows out of vanilla ones.
 	[Combat.Fletching]
@@ -355,7 +355,7 @@
 	#Makes you lose a percentage of items and durability and xp on death. By default death_keep_equipment is enabled with a 15% death_durability_penalty, the other game rules are set to 0. Controlled via game rules.
 	#Items percentage lost can be configured with the insanesurvivaloverhaul:death_lose_items_percentage, insanesurvivaloverhaul:death_durability_penalty and insanesurvivaloverhaul:death_destroy_items game rules.
 	# insanesurvivaloverhaul:death_experience_lost for the percentage of experience dropped and insanesurvivaloverhaul:death_destroy_experience if the experience should be dropped or destroyed.
-	#insanesurvivaloverhaul:death_keep_equipment makes worn armor, the offhand and the hotbar items with durability stay in the inventory (with the death_durability_penalty applied), while everything else drops normally (e.g. into a grave mod). When enabled, the other item and experience game rules are ignored.
+	#insanesurvivaloverhaul:death_keep_equipment makes worn armor, the offhand and the hotbar items with durability stay in the inventory (with the death_durability_penalty applied, which never breaks items but leaves them at 1 durability), while everything else drops normally (e.g. into a grave mod). When enabled, the other item and experience game rules are ignored.
 	#The feature does nothing if the vanilla keep_inventory game rule is enabled.
 	"Enable Death inventory penalty" = true
 	#Makes players lose max health on death and adds a new item to gain them back.
@@ -687,7 +687,7 @@
 
 	#Prevents enchanted items from being wasted as crafting ingredients, as fuel or by smelting. If Rune Enchanting is installed, items with runes count as enchanted.
 	[Items."Enchanted items restrictions"]
-		#If true, enchanted items can't be used in crafting recipes (e.g. an enchanted bow to craft a dispenser). Special recipes, such as repairing, are not affected.
+		#If true, enchanted items can't be used in crafting recipes (e.g. an enchanted bow to craft a dispenser). Only vanilla shaped and shapeless recipes are affected: special recipes (e.g. repairing) and recipes with custom types (e.g. crafting saplings with shears) are not.
 		"No crafting" = true
 		#If true, enchanted items can't be used as furnace fuel.
 		"No fuel" = true
@@ -1259,7 +1259,7 @@
 		#How many seconds of the Ghostly effect is given to the player on respawn.
 		# Default: 150
 		# Range: > 0
-		"Time on respawn" = 150
+		"Time on respawn" = 120
 
 	#Health and hunger penalties on respawn
 	[Respawn.Penalties]
