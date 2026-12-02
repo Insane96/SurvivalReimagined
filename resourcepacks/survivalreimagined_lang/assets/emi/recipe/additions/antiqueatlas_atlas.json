@@ -1,0 +1,10 @@
+{
+    "type": "emi:info",
+    "stacks": [
+        "item:antiqueatlas:empty_antique_atlas",
+        "item:antiqueatlas:antique_atlas"
+    ],
+    "text": [
+        "emi.info.antiqueatlas.atlas"
+    ]
+}

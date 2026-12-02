@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "map_atlases:atlas"
+			"id": "antiqueatlas:antique_atlas"
 		},
 		"title": {
 			"translate": "advancements.survivalreimagined.atlas.title"
@@ -21,7 +21,10 @@
 			"conditions": {
 				"items": [
 					{
-						"items": "map_atlases:atlas"
+						"items": [
+							"antiqueatlas:empty_antique_atlas",
+							"antiqueatlas:antique_atlas"
+						]
 					}
 				]
 			}

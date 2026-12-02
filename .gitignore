@@ -21,6 +21,7 @@ fieldguide_cache/
 minecraftinstance.json
 options.txt
 user-prefs.json
+supportercache.json
 usercache.json
 usernamecache.json
 *.toml.bak

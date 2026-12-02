@@ -4,6 +4,9 @@
 * Piglins and Zombified Piglins no longer spawn with Golden Spears, as Spears are disabled
 * Ghostly after respawning lasts 2 minutes instead of 2 and a half
 * Copper Horse Armor and Copper Nautilus Armor have 5 rune sockets instead of 4, like Copper Armor
+* Replaced Map Atlases with Antique Atlas
+  * Atlases from Map Atlases disappear from existing worlds
+  * Added UnionLib, needed by Antique Atlas
 * Updated Mods
   * Amendments 2.3.2 -> 2.3.3
     * The experimental settings warning no longer shows up when loading a world

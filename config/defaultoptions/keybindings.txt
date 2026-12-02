@@ -119,12 +119,7 @@ key_key.jei.previousCategory:key.keyboard.page.up:SHIFT
 key_key.jei.nextCategory:key.keyboard.page.down:SHIFT
 key_key.jei.closeRecipeGui:key.keyboard.escape:
 key_key.jei.copy.recipe.id:key.keyboard.unknown:
-key_key.map_atlases.open_minimap:key.keyboard.m:
-key_key.map_atlases.zoom_out_minimap:key.keyboard.keypad.subtract:
-key_key.map_atlases.zoom_in_minimap:key.keyboard.keypad.add:
-key_key.map_atlases.place_pin:key.keyboard.b:
-key_key.map_atlases.increase_slice:key.keyboard.unknown:
-key_key.map_atlases.decrease_slice:key.keyboard.unknown:
+key_key.openatlas.desc:key.keyboard.m:
 key_key.configured.open_mod_list:key.keyboard.unknown:
 key_key.personality.crawl:key.keyboard.unknown:
 key_key.personality.sit:key.keyboard.z:

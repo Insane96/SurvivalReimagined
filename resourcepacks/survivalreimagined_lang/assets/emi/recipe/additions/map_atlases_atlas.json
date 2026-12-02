@@ -1,9 +1,0 @@
-{
-    "type": "emi:info",
-    "stacks": [
-        "item:map_atlases:atlas"
-    ],
-    "text": [
-        "emi.info.map_atlases.atlas"
-    ]
-}
