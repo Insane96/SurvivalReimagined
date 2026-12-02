@@ -1,6 +1,22 @@
 # Upcoming
 * Fixed stepping up 1.6 blocks instead of 1.1
 * Fixed the info page and advancement of Prickly Pears saying that cooked ones cure Wither: only raw ones do
+* Updated Mods
+  * Amendments 2.3.3 -> 2.3.4
+  * Enhanced AI 4.3.7.0 -> 4.3.7.1
+    * Telekinesis also picks up the rune dropped by Leaders
+  * Having a Blast 0.2.12 -> 0.2.13
+  * RuneEnchanting 1.6.1.0 -> 1.6.2.0
+    * Enduring increases durability by 150% instead of 200%
+    * Telekinesis picks up items like when walking over them, so they can go into Quivers and Shulker Boxes with auto pickup. Items that don't fit in the inventory are dropped at your feet
+    * The Runic Table always shows the description of runes, without holding Shift
+    * Unknown Curses have a description that tells how to discover them
+    * Soulbound and Sweeping Edge, disabled in this pack, are shown as "Disabled Rune". Right click with one in hand to turn it into a random rune
+    * Fixed Telekinesis deleting the drops of mobs killed by your arrows if you died in the meantime
+    * Fixed Charged Jump playing its sound only for the first charge
+    * Fixed Momentum's sound still not playing when reaching its maximum level
+  * Shields+ 2.3.1.1 -> 2.3.1.2
+    * Fixed Banners flickering on Shields with runes
 
 # 4.11.2
 * Monsters spot you from at least 32 blocks away instead of 24 (up to 48), Enhanced AI's default
