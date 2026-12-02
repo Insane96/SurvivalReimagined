@@ -1,4 +1,4 @@
-# Upcoming
+# 4.11.2
 * Monsters spot you from at least 32 blocks away instead of 24 (up to 48), Enhanced AI's default
 * Armor no longer lowers your max stamina and stamina regeneration
 * Piglins and Zombified Piglins no longer spawn with Golden Spears, as Spears are disabled
