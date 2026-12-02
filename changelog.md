@@ -1,3 +1,6 @@
+# Upcoming
+* Fixed stepping up 1.6 blocks instead of 1.1
+
 # 4.11.2
 * Monsters spot you from at least 32 blocks away instead of 24 (up to 48), Enhanced AI's default
 * Armor no longer lowers your max stamina and stamina regeneration
