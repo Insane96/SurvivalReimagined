@@ -8,6 +8,15 @@
 "Enable Respawn" = true
 "Enable Sleep" = true
 "Enable World" = true
+"Enable Blocks" = true
+"Enable Effects" = true
+"Enable Mobs" = true
+
+[Items]
+	#Bee Nests and Beehives show the amount of contained bees in their tooltip.
+	"Enable Bee count tooltip" = true
+	#Breaking item particles (e.g. a dyed leather armor breaking) are tinted like the item.
+	"Enable Colored crack particles" = true
 
 	[Items."Disabled items"]
 		#If set to true items in the 'no_damage', 'no_efficiency', 'no_equip' and 'disabled' item tags will get a tooltip.
@@ -17,32 +26,37 @@
 		#Items with durability get a durability tooltip. Items in the `insanesurvivaloverhaul:no_durability_tooltip` item tag will not get the tooltip.
 		"Durability tooltip" = true
 
-	[Mining."Mining misc"]
-		#Tools with a mining speed set via the minecraft:tool component show it as a tooltip.
-		"Mining speed tooltip" = true
+[Mining]
+	#Tools with a mining speed set via the minecraft:tool component show it as a tooltip.
+	"Enable Mining speed tooltip" = true
+	#The outline around blocks will be red if the tool in hand will make drops not ... drop.
+	"Enable Red outline with wrong tool" = true
 
 [Misc]
-	"Enable Misc" = true
 	#Changes to sounds and music. Disabling this feature requires a Minecraft restart.
 	"Enable Sounds & Music" = true
-
-	[Misc.Misc]
-		#If true, the outline around blocks will be red if the tool in hand will make drops not ... drop.
-		"Red block outline with wrong tool" = true
-		#If true, camera will not tilt when taking magic, wither, on fire, cramming, drowning and thorns damage.
-		"No tilting with non directional damage types" = true
-		#Moves the hotbar this amount of pixels up (like bedrock edition). Other mods' GUI elements should work flawlessly if registered correctly and using the correct fields
-		# Default: 2
-		# Range: > 0
-		"Floaty hotbar" = 2
-		#Vanilla has cut the selected-slot highlight texture for ... reasons. This fixes the size of the slot selected highlight and enables a resource pack that fixes the texture.
-		"Slot selection resource pack" = true
-		#If true, hunger will be rendered even when the player is in riding an entity. Also hides the jump bar unless jumping (showing the XP bar)
-		"Fix mounts gui" = true
-		#If true, health will not shake if player's max health is below 4
-		"Prevent shake based off max health" = true
-		#If true, the crosshair's 'ready to attack' indicator is shown based on whether the held item actually has bonus attack damage, instead of vanilla's attack-speed threshold (which never shows it for weapons faster than 4 attacks/sec, e.g. some Daggers).
-		"Attack indicator based on damage" = true
+	#Enchantment and effect levels without a translation (vanilla only has up to X) are shown as roman numerals instead of the raw translation key. Effects above level X also show their level in the inventory.
+	"Enable Boundless levels" = true
+	#Pressing Enter while a command suggestion is highlighted applies it instead of sending the command.
+	"Enable Enter selects suggestion" = true
+	#Moves the hotbar up (like bedrock edition). Other mods' GUI elements should work flawlessly if registered correctly and using the correct fields
+	"Enable Floaty hotbar" = true
+	#The player in the inventory keeps following the cursor even when it's outside the game window.
+	"Enable Inventory player follows cursor" = true
+	#The on-fire overlay is lower, and it's hidden while you're immune to fire (e.g. Fire Resistance).
+	"Enable Less annoying fire" = true
+	#Hunger will be rendered even when the player is riding an entity. Also hides the jump bar unless jumping (showing the XP bar)
+	"Enable Fix mounts GUI" = true
+	#Inventories and other screens can be opened while standing in a Nether Portal.
+	"Enable Open screens in nether portals" = true
+	#Animated textures (water, lava, fire, portals, ...) stop animating while the game is paused.
+	"Enable Pause freezes textures" = true
+	#Right clicking a text field clears it.
+	"Enable Right click clears text fields" = true
+	#Menus use the Max Framerate option instead of being capped at 60 FPS.
+	"Enable Uncap menu FPS" = false
+	#Formats the player chat messages. Applied on your client only.
+	"Enable Chat formatting" = true
 
 	#Changes to sounds and music. Disabling this feature requires a Minecraft restart.
 	[Misc."Sounds & Music"]
@@ -50,6 +64,22 @@
 		# Default: 0.1
 		# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 		"Music delay multiplier" = 0.1
+
+	#Moves the hotbar up (like bedrock edition). Other mods' GUI elements should work flawlessly if registered correctly and using the correct fields
+	[Misc."Floaty hotbar"]
+		#Moves the hotbar this amount of pixels up
+		# Default: 2
+		# Range: > 1
+		Pixels = 2
+		#Vanilla has cut the selected-slot highlight texture for ... reasons. This fixes the size of the slot selected highlight and enables a resource pack that fixes the texture.
+		"Fix selected slot highlight" = true
+
+	#Formats the player chat messages. Applied on your client only.
+	[Misc."Chat formatting"]
+		#Player chat messages support markdown: **bold** or __bold__, *italic* or _italic_, ~underline~ and ~~strikethrough~~.
+		Markdown = true
+		#Links in player chat messages can be clicked to open them.
+		"Clickable links" = true
 
 [World]
 	"Enable Fog" = true
@@ -107,3 +137,46 @@
 		# Default: 128.0
 		# Range: 1.0 ~ 1.7976931348623157E308
 		"Cap height" = 128.0
+
+[Blocks]
+	#Upwards bubble columns pop with particles and sounds at the water surface.
+	"Enable Bubble column pop" = true
+	#End Portal blocks render their sides when exposed, instead of only the top and bottom faces.
+	"Enable End portal sides" = true
+	#Dyed sign text uses the actual dye color instead of a darkened one, making it easier to read.
+	"Enable Legible signs" = false
+	#Pasting multiple lines in a sign fills the following lines. Ctrl+Shift+C copies all the sign lines.
+	"Enable Multiline sign paste" = true
+
+	[Blocks."Note blocks"]
+		#Tuning or punching a Note Block shows its note and instrument above the hotbar
+		"Show note" = true
+		#How the notes of Note Blocks are called. LETTERS: C, D, E... DO_RE_MI: Do, Re, Mi... AUTO: the one used in the language of the system (not the one of the game).
+		#Allowed Values: AUTO, LETTERS, DO_RE_MI
+		"Note naming" = "AUTO"
+
+[Combat]
+	#The crosshair's 'ready to attack' indicator is shown based on whether the held item actually has bonus attack damage, instead of vanilla's attack-speed threshold (which never shows it for weapons faster than 4 attacks/sec, e.g. some Daggers).
+	"Enable Attack indicator based on damage" = true
+	#Shields with a banner use the full resolution banner patterns instead of the low resolution shield ones.
+	"Enable Full resolution banner shields" = true
+	#Camera will not tilt when taking magic, wither, on fire, cramming, drowning and thorns damage.
+	"Enable No tilt with non directional damage" = true
+
+[Effects]
+	#Non-living entities (minecarts, boats, items, ...) flagged as invisible are no longer rendered. Item Frames keep their own invisible behaviour.
+	"Enable Inanimates can be invisible" = true
+	#Night Vision no longer brightens the fog color.
+	"Enable Normal fog with night vision" = true
+	#The Nether Portal overlay is rendered even when you have Nausea.
+	"Enable Portal overlay with nausea" = true
+
+["Hunger & Health"]
+	#Health will not shake if player's max health is below 4
+	"Enable No health shake with low max health" = true
+
+[Mobs]
+	#Creepers take the foliage color of the biome they're in.
+	"Enable Foliage creepers" = true
+	#Ghasts swell up while charging a fireball, like in Beta.
+	"Enable Ghast charging animation" = true

@@ -103,8 +103,8 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - ISO Aging: non invecchia: non è in nessun tag `*_lifespan`
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
 - ISO `Ocelot to cat` = false: non si ottiene dagli Ocelot; c'è quello della Swamp Hut e il CatSpawner vanilla li fa comparire nei villaggi costruiti dai giocatori (almeno 5 letti entro 48 blocchi)
+- ISO `Passive regen`: si cura lentamente da solo
 - EAI MPR `small_animals`: attacco più debole
 - Amendments `pets_follow_teleports`: gli animali che ti seguono si teletrasportano con te (anche portali)
 - Bits and Balance `friendlyFireFriendlies`: non puoi colpire per sbaglio i tuoi animali
@@ -115,6 +115,8 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: Overworld: Sulfur Caves
 - **Strutture**: Hellish Trials (trial spawner); Incendium (piazzato); Jungle Temple (DnT) (piazzato); Philips' Ruins (piazzato, spawner); Stronghold (DnT) (piazzato, spawner); Trial Chambers (trial spawner)
 - **Altre fonti**: spawner nelle Mineshaft
+- ISO Wet entities `Spiders cant climb`: non salgono i muri da bagnati (acqua, pioggia, Splash Water Bottle e qualche secondo dopo)
+- ISO `Spider proof blocks`: non salgono la Glazed Terracotta (tag `#insanesurvivaloverhaul:spiders_cant_climb`)
 - EAI MPR `spiders`: quasi niente danno da caduta, un po' più lento
 - EAI Riding: a volte cavalca altri mob
 - EAI Web thrower: a volte lancia ragnatele che rallentano; le ragnatele avvelenano
@@ -242,7 +244,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: —
 - **Strutture**: Incendium (piazzato); Philips' Ruins (piazzato); Woodland Mansion (DnT Illager Manor) (piazzato)
 - **Altre fonti**: Woodland Mansion (DnT Illager Manor) e raid
-- ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
+- ISO `Passive regen`: si cura lentamente da solo
 - EAI Climbing: sale le scale a pioli
 - EAI Jump: salta sul posto se sei poco più in alto
 - EAI Open doors: apre le porte
@@ -254,7 +256,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: Overworld: Dappled Forest, Grove, Old Growth Pine Taiga, Old Growth Spruce Taiga, Snowy Taiga, Taiga
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
+- ISO `Passive regen`: si cura lentamente da solo
 - EAI MPR `small_animals`: attacco più debole
 - Ecologics `foxesAttackSquirrels`: cacciano gli Squirrel
 - Supplementaries Cage: catturabile in gabbia
@@ -291,7 +293,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 ### Guardian (`minecraft:guardian`)  · D S T X
 - **Dove (biomi)**: Overworld: Deep Cold Ocean, Deep Frozen Ocean, Deep Lukewarm Ocean, Deep Ocean
 - **Strutture**: Ocean Monument (DnT) (trial spawner); Philips' Ruins (spawn naturale, spawner)
-- ISO `Guardian magic damage only`: solo danno magico (ignora l'armatura)
+- ISO `Guardian magic damage`: solo danno magico (ignora l'armatura)
 - ISO `Guardians in deep oceans`: spawnano anche negli oceani profondi, sotto Y 32: più piccoli e con molta meno vita di quelli del Monumento
 
 ### Hoglin (`minecraft:hoglin`)  · D S T X
@@ -338,7 +340,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: —
 - **Strutture**: Pillager Outpost (piazzato); Stronghold (DnT) (piazzato); Woodland Mansion (DnT Illager Manor) (piazzato)
 - **Altre fonti**: si costruisce (4 blocchi di ferro + Carved Pumpkin); i villager lo evocano (ogni tanto, più spesso in pericolo); piazzato in Pillager Outpost (gabbia), Woodland Mansion, Stronghold (DnT)
-- ISO `Fixed iron golem damage`: danno fisso invece che casuale
+- ISO Iron golems `Fixed damage`: danno fisso invece che casuale
 - EAI MPR `iron_golems`: subisce molto meno danno e quasi non viene spinto
 - EAI Patrol: torna dove è spawnato
 - EAI Villager golem repair: riparato dai fabbri, va da loro se ferito
@@ -390,7 +392,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 ### Ocelot (`minecraft:ocelot`)  · D S T X
 - **Dove (biomi)**: Overworld: Bamboo Jungle, Jungle
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
-- ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
+- ISO `Passive regen`: si cura lentamente da solo
 - Supplementaries Cage: catturabile in gabbia
 - **Cibo (tag)**: `minecraft:ocelot_food` = cod, salmon (ultimo: minecraft)
 
@@ -406,8 +408,8 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
 - ISO Livestock: addomesticati e fatti innamorare solo con Semi di Melone e Zucca
-- ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
-- ISO `Shoulder dismount fall distance` 4: cadono dalla spalla solo dopo una caduta di qualche blocco
+- ISO Shoulder entities `Dismount fall distance` 4: cadono dalla spalla solo dopo una caduta di qualche blocco
+- ISO `Passive regen`: si cura lentamente da solo
 - Amendments `pets_follow_teleports`: gli animali che ti seguono si teletrasportano con te (anche portali)
 - Bits and Balance `friendlyFireFriendlies`: non puoi colpire per sbaglio i tuoi animali
 - Supplementaries Cage: catturabile in gabbia
@@ -427,6 +429,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - ISO Aging: vita media
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
+- ISO `Unsaddle with shears`: le cesoie tolgono la sella, se non c'è nessuno in groppa
 - Supplementaries Cage: catturabile in gabbia da cucciolo
 - Supplementaries Fodder: mangia il Fodder
 - Vanilla Backport `farm_animal_variants` = false: spento: nessuna variante
@@ -455,7 +458,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: —
 - **Strutture**: Incendium (piazzato); Philips' Ruins (piazzato); Pillager Outpost (spawn naturale); Woodland Mansion (DnT Illager Manor) (piazzato)
 - **Altre fonti**: Pillager Outpost, pattuglie nell'Overworld, raid; Woodland Mansion (DnT)
-- ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
+- ISO `Passive regen`: si cura lentamente da solo
 - ISO villagers overhaul: fonte di Smeraldi; pattuglie e raid attivi (`WSCommands.toml`)
 - EAI Climbing: sale le scale a pioli
 - EAI Flee target: a volte si tiene a distanza
@@ -486,7 +489,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: —
 - **Strutture**: Incendium (piazzato); Woodland Mansion (DnT Illager Manor) (piazzato)
 - **Altre fonti**: raid; Woodland Mansion (DnT)
-- ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
+- ISO `Passive regen`: si cura lentamente da solo
 
 ### Salmon (`minecraft:salmon`)  · D S T X
 - **Dove (biomi)**: Overworld: Cold Ocean, Deep Cold Ocean, Deep Frozen Ocean, Frozen Ocean, Frozen River, River
@@ -507,6 +510,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: —
 - **Strutture**: Philips' Ruins (piazzato)
 - **Altre fonti**: End City; Philips' Ruins (End Gate Fortress)
+- ISO `Shulker bullets fall` = false: spento: ci pensa già Bits and Balance
 - EAI Shulker armor: armatura anche da aperto e da socchiuso
 - Bits and Balance `despawnBulletsWithShulker`: i proiettili spariscono con lo Shulker
 - Enhanced AI `Shulker armor`/`bullets`/`attack`: armatura 24 chiuso, 16 socchiuso, 8 aperto; sotto metà vita spara socchiuso (`EAIShulkerAttackGoal`), sotto un quarto smette di sparare se sei entro 4 blocchi; Levitation VI breve (5 s, 8 s su Hard)
@@ -576,6 +580,8 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: quasi tutto l'Overworld (54/57; manca: Deep Dark, Mushroom Fields, Sulfur Caves)
 - **Strutture**: Adventure Dungeons (trial spawner); Jungle Temple (DnT) (spawn naturale); Stronghold (DnT) (spawn naturale); Trial Chambers (trial spawner); Woodland Mansion (DnT Illager Manor) (spawner)
 - **Altre fonti**: spawner nei Dungeon
+- ISO Wet entities `Spiders cant climb`: non salgono i muri da bagnati (acqua, pioggia, Splash Water Bottle e qualche secondo dopo)
+- ISO `Spider proof blocks`: non salgono la Glazed Terracotta (tag `#insanesurvivaloverhaul:spiders_cant_climb`)
 - EAI MPR `spiders`: quasi niente danno da caduta, un po' più lento
 - EAI Riding: altri mob possono cavalcarlo
 - EAI Web thrower: a volte lancia ragnatele che rallentano
@@ -606,6 +612,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Strutture**: Incendium (piazzato)
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
+- ISO `Unsaddle with shears`: le cesoie tolgono la sella, se non c'è nessuno in groppa
 - **Cibo (tag)**: `minecraft:strider_food` = warped_fungus (ultimo: minecraft) · `minecraft:strider_tempt_items` = warped_fungus, warped_fungus_on_a_stick (ultimo: minecraft)
 
 ### Tadpole (`minecraft:tadpole`)  · D S T X
@@ -644,8 +651,8 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: —
 - **Strutture**: Igloo (piazzato); Moog's Structure Lib (piazzato); Stronghold (DnT) (piazzato); Woodland Mansion (DnT Illager Manor) (piazzato)
 - **Altre fonti**: solo curando Zombie Villager (ISO); pochi nelle strutture: cella dello Stronghold (DnT), Woodland Mansion (DnT), Igloo
-- ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
 - ISO Villagers: solo curando Zombie Villager; niente riproduzione; commerciano solo vendendo per 1 Smeraldo; prezzi che salgono e non scendono; 1 restock al giorno; mantengono i trade se perdono il job site
+- ISO `Passive regen`: si cura lentamente da solo
 - EAI Villager alert protectors: se in pericolo avvisa gli Iron Golem
 - EAI Villager attacking: si difende
 - EAI Villager eat to heal: mangia per curarsi
@@ -658,7 +665,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: —
 - **Strutture**: Incendium (piazzato); Woodland Mansion (DnT Illager Manor) (piazzato)
 - **Altre fonti**: Woodland Mansion (DnT Illager Manor), raid
-- ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
+- ISO `Passive regen`: si cura lentamente da solo
 - EAI Climbing: sale le scale a pioli
 - EAI Jump: salta sul posto se sei poco più in alto
 - EAI Lunge at target: si ferma un attimo e poi si lancia contro il bersaglio
@@ -686,7 +693,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - **Dove (biomi)**: quasi tutto l'Overworld (55/57; manca: Deep Dark, Mushroom Fields)
 - **Strutture**: Jungle Temple (DnT) (spawn naturale); Philips' Ruins (spawner); Stronghold (DnT) (spawn naturale); Swamp Hut (DnT) (piazzato, spawn naturale); Woodland Mansion (DnT Illager Manor) (piazzato)
 - **Altre fonti**: raid
-- ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
+- ISO `Passive regen`: si cura lentamente da solo
 - EAI Allied monsters: lancia pozioni buone ai mostri vicini
 - EAI Climbing: sale le scale a pioli
 - EAI Flee target: a volte si tiene a distanza
@@ -721,7 +728,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - ISO Aging: vita molto lunga; invecchiano ma non muoiono di vecchiaia (`Die of old age` e `Stop aging with poisonous potato` = false, da ISO 5.16.9.0 vale anche per Asini, Muli e Cammelli)
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
+- ISO `Passive regen`: si cura lentamente da solo
 - EAI MPR `slow_passive_healing`: si cura lentamente da solo
 - EAI MPR `wolves`: più veloce
 - Amendments `pets_follow_teleports`: gli animali che ti seguono si teletrasportano con te (anche portali)
@@ -903,5 +910,5 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 ### Plunderer (`supplementaries:plunderer`)
 - **Dove (biomi)**: —
 - **Altre fonti**: nei raid vicino all'acqua, al timone delle barche dei Pillager (Galleon spenti)
-- ISO Misc mobs `Passive regen chance`: si cura lentamente da solo
+- ISO `Passive regen`: si cura lentamente da solo
 - Supplementaries `naval_raid_chance` 0.75: nei raid parte dei Pillager arriva in barca dal mare, guidata da un Plunderer; Galleon spenti

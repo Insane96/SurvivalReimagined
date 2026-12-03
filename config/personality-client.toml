@@ -10,7 +10,7 @@
 	#If there should be a special animation for climbing ladders
 	"Climbing animation" = true
 	#If Ghasts should have a squish animation when shooting fireballs
-	"Ghast attack animation" = true
+	"Ghast attack animation" = false
 
 	[tweaks.armor]
 		#If the armor model should be deflated using the inner and outer armor deformations

@@ -24,7 +24,7 @@
 #   #insanesurvivaloverhaul:energy_boost such as Cookies).
 # - Monsters: Enhanced AI's MPR presets speed_bonus, outside_nerf (outdoors without a full moon) and deepness_buff
 #   (health and xray follow range in Overworld caves), its xray range override (half of the mobs), and the zombie and
-#   skeleton equipment presets.
+#   skeleton equipment presets. Wet monsters: ISO's Wet entities `Prevent sun burn`.
 M = "minecraft"
 JOURNAL = {
     "field_guide": {
@@ -80,6 +80,7 @@ JOURNAL = {
         "texts": [
             "Monsters are fast and swim quickly, and many can sense you through walls when you're close. Those that appear under the open sky are a little slower and lose track of you sooner, except under a full moon.",
             "In Overworld caves monsters get tougher the deeper you go: they have more health and sense you through walls from farther away. Zombies and Skeletons are better equipped deep underground and under a full moon, and Zombies under the open sky too. In caves some Zombies are Miners that dig through blocks to reach you, more often the deeper you go.",
+            "Monsters that burn in sunlight don't while they're wet: in the rain, in water and for a few seconds after.",
         ],
     },
 }

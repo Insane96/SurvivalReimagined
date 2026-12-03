@@ -21,7 +21,7 @@
 
 	#Data and resource packs for mobs loot.
 	[Mobs."Misc mobs"]
-		#Reworks the loot tables of several mobs (blaze, cave spider, creeper, enderman, ghast, magma cube, phantom, piglin brute, pillager, skeleton, slime, spider, stray, witch, wither skeleton, zombified piglin), gives bogged extra drops (glowstone dust, mushrooms), makes snow golems drop their carved pumpkin on death if they still have it, and makes mobs drop reduced loot if not killed by a player
+		#Reworks the loot tables of several mobs (blaze, bogged, cave spider, creeper, enderman, ghast, magma cube, phantom, piglin brute, pillager, skeleton, slime, spider, stray, witch, wither skeleton, zombified piglin), gives bogged extra drops (glowstone dust, mushrooms), removes iron ingots from zombies, makes snow golems drop their carved pumpkin on death if they still have it, and makes mobs drop reduced loot if not killed by a player
 		"Loot changes" = true
 		#If true, renames Heart of the Sea to Divine Fragment and retextures it accordingly
 		"Rename heart of the sea to divine fragment" = true
@@ -226,7 +226,7 @@
 	#Data packs for materials and ores.
 	"Enable Materials and ores" = true
 	#Enables a Data Pack that generates large ore veins underground. On the surface you can find ore rocks indicating a huge vein below.
-	"Enable Big ore veins" = true
+	"Enable Big ore veins" = false
 	#Change, through data packs, some blocks properties, from hardness to explosion resistance to speed and jump factors to bone meal chance to fail.
 	"Enable Block definition" = true
 	#Data and resource packs of Anvil Crafting.
@@ -236,14 +236,18 @@
 
 	#Data packs for materials and ores.
 	[Mining."Materials and ores"]
-		#Enables a data pack that removes the vanilla feature of discarding ores if exposed to air. This applies to: coal, diamonds, gold and lapis
+		#Enables a data pack with the following changes:
+		#* Ores are no longer discarded if exposed to air. This applies to: coal, diamonds, gold and lapis (to incentivize cave mining instead of strip mining)
+		#* Buried (the ones that never generate exposed to air) and medium diamond veins no longer generate (same)
+		#* Ores generate bigger veins with twice the ore in some biomes: iron in Taigas and Lush Caves, coal in Deserts, copper in Savannas, diamonds in Jungles, lapis in Plains and Meadows, redstone in Oceans
+		#* Adds advancements telling where each ore is mostly found
 		"Ore generation overhaul" = true
 		#Enables a data pack with the following changes:
 		#* Stone (Broken with a non Silk-Touch tool) can drop Iron Nuggets
 		#* Silverfish can drop Iron Nuggets
 		"Farmable iron data pack" = false
 		#Enables the following changes to vanilla data pack:
-		#* Smelting Raw Copper and Raw Iron takes 2x time
+		#* Smelting Raw Copper takes 2x time, Raw Iron 4x
 		#* Blasting raw minerals takes 1x time
 		#* Blasting ores now takes 2x time but yields 2x materials from minerals (2x the normal drops without Fortune), and yields 3x raw minerals for iron, gold and copper
 		#* You can no longer smelt anything other than Raw Copper and Raw Iron. A Blast Furnace is required

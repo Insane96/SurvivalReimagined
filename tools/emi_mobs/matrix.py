@@ -105,7 +105,7 @@ T = {  # tag -> (source, italian text); "OFF" source = present but neutralized
  "insanesurvivaloverhaul:really_low_lifespan": ("ISO Aging", "vita molto breve"), "insanesurvivaloverhaul:low_lifespan": ("ISO Aging", "vita breve"),
  "insanesurvivaloverhaul:medium_lifespan": ("ISO Aging", "vita media"), "insanesurvivaloverhaul:high_lifespan": ("ISO Aging", "vita lunga"),
  "insanesurvivaloverhaul:really_high_lifespan": ("ISO Aging", "vita molto lunga"),
- "insanesurvivaloverhaul:passive_regen": ("ISO Misc mobs `Passive regen chance`", "si cura lentamente da solo"),
+ "insanesurvivaloverhaul:passive_regen": ("ISO `Passive regen`", "si cura lentamente da solo"),
  "supplementaries:cage_catchable": ("Supplementaries Cage", "catturabile in gabbia"), "supplementaries:cage_baby_catchable": ("Supplementaries Cage", "catturabile in gabbia da cucciolo"),
  "supplementaries:jar_catchable": ("Supplementaries Jar", "catturabile in un barattolo"), "supplementaries:jar_baby_catchable": ("Supplementaries Jar", "catturabile in un barattolo da cucciolo"),
  "supplementaries:flute_pet": ("Supplementaries Flute", "richiamabile con il Flauto"), "supplementaries:eats_fodder": ("Supplementaries Fodder", "mangia il Fodder"),

@@ -1,4 +1,6 @@
 # Upcoming
+* The huge ore veins marked by Ore Rocks on the surface no longer generate, as ores now form bigger veins in some biomes (InsaneSurvivalOverhaul's default)
+* Removed the Low On Fire resource pack: InsaneSurvivalOverhaul now lowers the fire on the screen, and hides it while you're immune to fire
 * Fixed stepping up 1.6 blocks instead of 1.1
 * Fixed the info page and advancement of Prickly Pears saying that cooked ones cure Wither: only raw ones do
 * Updated Mods
@@ -16,6 +18,60 @@
   * InsaneLib 2.5.3.1 -> 2.5.6.0
     * Players and mobs drip water for 5 seconds after touching water, rain or being hit by a Splash or Lingering Water Bottle
     * The config screen of Insane96's mods shows each feature in a single row, with the button to enable or disable it next to its options
+  * InsaneSurvivalOverhaul 5.16.11.0 -> 5.17.0.0-beta
+    * Ores form bigger veins, with twice the ore, in some biomes: iron in Taigas and Lush Caves, coal in Deserts, copper in Savannas, diamonds in Jungles, lapis in Plains and Meadows, redstone in Oceans
+      * Diamonds are around 75% rarer, 50% in Jungles
+      * Added advancements for collecting 64 of each ore, which tell where to find it
+    * Added the Sextant (Spyglass, Iron Ingot and Gold Nugget), which tells the biome you're in when used. Just by carrying it, the biome is shown in the HUD
+    * Wet players and mobs that catch fire put it out and dry. Wet mobs don't burn in sunlight and wet Spiders can't climb
+    * Spiders can't climb Glazed Terracotta: a single row in a wall is enough to stop them
+    * You can grab a ledge in mid-air: jump against a wall to climb it, up to 2 blocks high (fences and walls included), unless you're falling from high enough to get hurt. Climbing ledges is faster when sprinting and slower when sneaking or slowed down
+    * Minecarts
+      * Minecarts move at the same speed whether they're empty, full or carrying someone (except Furnace Minecarts). With someone in them they're faster on Powered Rails, and the others travel much farther without them
+      * Furnace Minecarts accept any furnace fuel and hold more of it. The better the fuel, the longer it lasts
+      * Fixed fast minecarts going back on slopes, stopping at curves with blocks around them and sometimes derailing. Golden Powered Rails can be used on slopes
+    * Note Blocks
+      * They play as long as any of their sides is free, not only the top one, and when something lands on them
+      * Sneak while tuning one with empty hands to go back to the previous note, or use Sticks on it to pick an exact note (1 Stick is the lowest, 25 the highest, not consumed)
+      * Tuning or punching one shows its note and instrument above the hotbar
+    * Cacti no longer break next to other blocks, destroy items and experience, or hurt if you wear a chestplate (boots when standing on them). Farms that rely on Cacti breaking no longer work
+    * Sneaking no longer avoids the effects of walking on blocks: Magma Blocks hurt, Turtle Eggs can break and Slime Blocks slow you down
+    * Breaking a double slab while sneaking only breaks the half you're looking at
+    * Using a Shovel on snow removes one layer at a time, without consuming durability
+    * Water and Powder Snow poured into Cauldrons evaporate in the Nether
+    * Thrown Ender Pearls break after 30 seconds or when nobody is near them, so they can't be kept floating to teleport later
+    * Thrown Tridents toggle the Levers they hit
+    * Arrows are slowed down much less by water
+    * Splash Potions of Invisibility also make Item Frames, Armor Stands, Minecarts, Boats and other objects invisible, until they get wet
+    * Shears take the Saddle back from Pigs and Striders
+    * Dropped items blink during their last 10 seconds before despawning
+    * Mobs that turn into another mob keep their Name Tag and drop it on death
+    * Telekinesis also picks up Name Tags and the arrows stuck in mobs
+    * The HUD also shows the info of items inside Pouches
+    * Mob loot
+      * Blazes drop 1-2 Blaze Rods instead of 1, and Boggeds 1-2 Arrows and Bones instead of 0-2
+      * Wither Skeletons drop their skull less often (10% instead of 15%)
+      * Zombies no longer drop Iron Ingots
+      * Looting increases the chance to get Spider Eyes and Magma Cream, instead of their amount
+      * Snow Golems no longer drop less if not killed by a player
+    * Ghasts outside the Nether scream, and Silverfish make a sound when they move
+    * Visual changes
+      * Shields with a Banner show its patterns in full resolution
+      * Creepers take the color of the leaves of their biome
+      * Ghasts swell up while charging a fireball, and are no longer drawn slightly smaller than in vanilla
+      * Night Vision no longer brightens the fog
+      * Bubble columns pop at the surface of the water, End Portals show their sides when exposed and the particles of breaking items have the item's color
+    * Interface changes
+      * Chat messages support markdown (`**bold**`, `*italic*`, `~underline~`, `~~strikethrough~~`) and clickable links
+      * Pressing Enter applies the highlighted command suggestion, right clicking a text field clears it, and you can paste multiple lines in a Sign or copy them all with Ctrl+Shift+C
+      * Bee Nests and Beehives show how many bees they contain
+      * Effects above level X show their level in the inventory
+      * You can open inventories while standing in a Nether Portal
+    * Fixed the max health gained with Crystal Hearts or lost on death being reset when coming back from the End or leaving the game at the death screen
+    * Fixed the Ender Dragon no longer hurting and pushing away players that touch it after being hit by an arrow
+    * Fixed Iron Golems not dropping Iron Ingots when killed by a player with arrows or Tridents
+    * Fixed Bone Meal being wasted on plants that can't grow, like fully grown Cacti and Sugar Canes
+    * Fixed Bundles' tooltip not counting the increased stack sizes
   * Mobs Properties Randomness 6.2.1.0 -> 6.2.2.0
   * RuneEnchanting 1.6.1.0 -> 1.6.2.0
     * Enduring increases durability by 150% instead of 200%
