@@ -1,8 +1,7 @@
 {
     "type": "emi:info",
     "stacks": [
-        "item:supplementaries:jar",
-        "item:supplementaries:jar_tinted"
+        "item:supplementaries:jar"
     ],
     "text": [
         "emi.info.supplementaries.jar.1",
