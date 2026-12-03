@@ -391,6 +391,8 @@
 	"Enable Web thrower" = true
 	#Melee mobs stop for a moment and then lunge at their target when in range. Only entity types in `enhancedai:mobs/can_lunge` tag are affected by this feature, and only while they're attacking in melee.
 	"Enable Lunge at target" = true
+	#Makes mobs wet the entities they hit, both in melee and with projectiles. How long entities stay wet can be changed in InsaneLib's config. Being wet does nothing on its own, but other mods and data packs can use it (e.g. Insane's Survival Overhaul). Only entity types in the enhancedai:mobs/wetting_attacks tag are affected by this feature.
+	"Enable Wetting attacks" = true
 
 	#Only entity types in the enhancedai:mobs/air_stealer tag are affected by this feature.
 	[Mobs."Air steal"]
