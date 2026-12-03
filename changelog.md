@@ -1,4 +1,4 @@
-# Upcoming
+# 4.12.0-beta
 * The huge ore veins marked by Ore Rocks on the surface no longer generate, as ores now form bigger veins in some biomes (InsaneSurvivalOverhaul's default)
 * Removed the Low On Fire resource pack: InsaneSurvivalOverhaul now lowers the fire on the screen, and hides it while you're immune to fire
 * Fixed stepping up 1.6 blocks instead of 1.1
