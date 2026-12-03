@@ -3,9 +3,18 @@
 * Fixed the info page and advancement of Prickly Pears saying that cooked ones cure Wither: only raw ones do
 * Updated Mods
   * Amendments 2.3.3 -> 2.3.4
+  * Bits and Balance 2.5.10 -> 2.5.11
   * Enhanced AI 4.3.7.0 -> 4.3.7.1
     * Telekinesis also picks up the rune dropped by Leaders
+  * Every Compat 2.11.62 -> 2.11.63
+  * Field Guide 1.26.0 -> 1.27.1
+    * The health of mobs with half a heart is no longer rounded down
+    * Copied pages keep the descriptions you wrote for variants
+    * Pressing Esc in a guide opened from the inventory goes back to the inventory
   * Having a Blast 0.2.12 -> 0.2.13
+  * InsaneLib 2.5.3.1 -> 2.5.6.0
+    * Players and mobs drip water for 5 seconds after touching water, rain or being hit by a Splash or Lingering Water Bottle
+    * The config screen of Insane96's mods shows each feature in a single row, with the button to enable or disable it next to its options
   * RuneEnchanting 1.6.1.0 -> 1.6.2.0
     * Enduring increases durability by 150% instead of 200%
     * Telekinesis picks up items like when walking over them, so they can go into Quivers and Shulker Boxes with auto pickup. Items that don't fit in the inventory are dropped at your feet

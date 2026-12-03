@@ -97,6 +97,8 @@ Updated jars show up in `git status` as a deleted old jar plus an untracked new 
 4. **Look for new integrations** the pack can use, or pack work that was waiting for this update (e.g. changelog entries already describing it).
 5. **Update `changelog.md`** under `# Upcoming` > `Updated Mods`, alphabetically: `<Mod> <old> -> <new>`, where `<old>` is the version of the last release. If the mod is already listed there, only change the new version and merge the sub-bullets. Sub-bullets list only the changes players notice in this pack (skip disabled features, internal fixes, code/API changes), rewritten in the pack's style. A newly added mod only gets `Added <mod>`.
 
+**Immersive Overlays and Item Descriptions are not wanted**, but CurseForge reinstalls them with every Field Guide update, as its CurseForge page lists them as required dependencies (they're optional in its `neoforge.mods.toml`; the author does it on purpose, see issue #111 of `evanbones/Field-Guide`). They only provide entry texts, which the pack writes itself, and the icons of the biome grid, which is off. When they show up after an update, they weren't added on purpose: delete their jars and configs (`config/immersiveoverlays.json`, `config/item_descriptions.toml`) and don't list them in the changelog. Other new jars that appear together with an update may be there for the same reason: check who requires them in `minecraftinstance.json` (`installedAddons[].installedFile.dependencies`, `type` 3 = required).
+
 ## Legacy content on the `v3` / `v2` branches
 
 Before this pack was updated to 1.21.1, datapack/resourcepack content lived under
