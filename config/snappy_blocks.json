@@ -1,6 +1,7 @@
 {
   "enabled": true,
   "pop": true,
+  "popStyle": "pop",
   "popSpeed": 100,
   "pulse": true,
   "pulseStyle": "shake",
@@ -16,6 +17,7 @@
   "cubes": true,
   "items": true,
   "pickup": true,
+  "landingStyle": "slime",
   "intensity": 100,
   "calm": false,
   "tune": {
@@ -60,6 +62,18 @@
     "dust.pace": 1.0,
     "dust.alpha": 1.0,
     "dust.poofs": 8.0,
-    "dust.wisps": 14.0
+    "dust.wisps": 14.0,
+    "place.twirl.spin": 5.5,
+    "place.twirl.settle": 3.5,
+    "place.twirl.turn": 270.0,
+    "place.twirl.lift": 0.45,
+    "place.drop.fall": 3.0,
+    "place.drop.settle": 5.5,
+    "place.drop.height": 0.6,
+    "place.drop.wobble": 14.0,
+    "place.jelly": 0.18,
+    "slime.squash": 0.45,
+    "slime.stretch": 0.3,
+    "slime.hop": 0.07
   }
 }

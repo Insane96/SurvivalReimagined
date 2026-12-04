@@ -1,3 +1,39 @@
+# Upcoming
+* Updated Mods
+  * Progressive Bosses 5.0.1.0-alpha -> 5.0.1.1-alpha
+    * Ender Dragon
+      * Fixed the first Dragon never appearing if you left the world after entering the End but before getting close to the exit portal. Worlds where it already happened are fixed too
+      * Fixed the Dragon not dropping her loot when killed while perched, or if the world was closed while she was dying
+      * Fixed the Phantoms summoned with a Corrupted End Crystal dying after 30 seconds even if the crystal was still there
+      * Fixed the particles and growls of the angered Dragon missing in multiplayer
+      * Corrupted End Crystals are immune to fire, like End Crystals
+    * Wither
+      * The Wither can no longer go through portals
+      * The Wither also charges at nearby players when it has no target
+      * Fixed Dispensers not placing Wither Skeleton Skulls to summon the normal Wither
+      * Fixed the boss bar showing "Wither" instead of the name of its level until the world was reloaded
+    * The minions of Elder Guardians only attack players, and no longer Squids and Axolotls
+  * RuneEnchanting 1.6.2.0 -> 1.6.4.1
+    * Luck, Telekinesis, Part Breaker and Curse of the Void depend on the weapon that killed the mob, instead of what you're holding when it dies
+      * They also work on mobs that die on their own (e.g. from fire or a fall) within 5 seconds of being hit, and on the ones killed by Shatterburst's shards and Explosive's explosions
+      * They no longer work on kills not made with a weapon (e.g. Snowballs, TNT or Thorns)
+    * Curse of the Void no longer destroys the items of killed players
+    * Runes follow the new wetness, which lasts for a while after leaving the water
+      * Impaling deals more damage to wet mobs, even if they're no longer in water or rain
+      * Curse of Corrosion hurts until you're dry
+      * Curse of Undead doesn't set you on fire while wet
+    * Charged Jump charges two levels at a time, with a quieter and lower sound
+  * Shields+ 2.3.1.2 -> 2.3.1.3
+    * Fixed the missing names of Shields with a Banner
+    * Fixed the Wooden Shield recipe being unlocked by picking up any item
+    * Shields are in the equipment tab of the recipe book
+  * Snappy Blocks 0.0.69 -> 0.0.82
+    * Dropped items stretch while falling and squash when they land, like slime. The old small hop can be chosen in the settings
+    * Added two placing animations to choose from in the settings: Twirl and Drop
+    * Flowers, grass and other plants play the placing animation with shaders too, and so do the ones that can be built over (e.g. Short Grass and Ferns)
+    * Fixed see-through gaps next to blocks being mined, placed or broken
+    * Fixed dark patches around blocks being placed, and block particles turning black when placing a block over them
+
 # 4.12.0-beta
 * The huge ore veins marked by Ore Rocks on the surface no longer generate, as ores now form bigger veins in some biomes (InsaneSurvivalOverhaul's default)
 * Removed the Low On Fire resource pack: InsaneSurvivalOverhaul now lowers the fire on the screen, and hides it while you're immune to fire
