@@ -13,7 +13,7 @@
       * Fixed Dispensers not placing Wither Skeleton Skulls to summon the normal Wither
       * Fixed the boss bar showing "Wither" instead of the name of its level until the world was reloaded
     * The minions of Elder Guardians only attack players, and no longer Squids and Axolotls
-  * RuneEnchanting 1.6.2.0 -> 1.6.4.1
+  * RuneEnchanting 1.6.2.0 -> 1.6.4.2
     * Luck, Telekinesis, Part Breaker and Curse of the Void depend on the weapon that killed the mob, instead of what you're holding when it dies
       * They also work on mobs that die on their own (e.g. from fire or a fall) within 5 seconds of being hit, and on the ones killed by Shatterburst's shards and Explosive's explosions
       * They no longer work on kills not made with a weapon (e.g. Snowballs, TNT or Thorns)
