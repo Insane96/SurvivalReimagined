@@ -1,6 +1,7 @@
 {
     "replace": false,
     "values": [
-        "runeenchanting:soulbound"
+        "runeenchanting:soulbound",
+        "runeenchanting:step_up"
     ]
 }
