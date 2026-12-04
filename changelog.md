@@ -1,4 +1,5 @@
-# Upcoming
+# 4.12.1
+* Fixed the Low On Fire resource pack still being installed with the modpack, after being removed in 4.12.0-beta
 * Updated Mods
   * Progressive Bosses 5.0.1.0-alpha -> 5.0.1.1-alpha
     * Ender Dragon
