@@ -1,5 +1,6 @@
 # Upcoming
 * Disabled Bits and Balance's Potions of Levitation: they couldn't be brewed, as Shulkers drop Shulker Boxes instead of Shulker Shells
+* Fixed Maps used on a Cauldron with water consuming the water without becoming Empty Maps
 
 # 4.12.1
 * Fixed the Low On Fire resource pack still being installed with the modpack, after being removed in 4.12.0-beta

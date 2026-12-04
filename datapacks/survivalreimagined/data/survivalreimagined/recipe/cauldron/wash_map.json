@@ -1,0 +1,10 @@
+{
+    "type": "amendments:cauldron_crafting",
+    "group": "",
+    "input_fluid": { "id": "moonlight:water" },
+    "input_items": [
+        { "item": "minecraft:filled_map" }
+    ],
+    "output_item": { "id": "minecraft:map" },
+    "fluid_amount_difference": -1
+}
