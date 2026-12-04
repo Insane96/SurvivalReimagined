@@ -1,0 +1,19 @@
+{
+    "removed": [
+        "item:minecraft:potion{\"minecraft:potion_contents\":{potion:\"bitsandbalance:levitation\"}}",
+        "item:minecraft:potion{\"minecraft:potion_contents\":{potion:\"bitsandbalance:long_levitation\"}}",
+        "item:minecraft:potion{\"minecraft:potion_contents\":{potion:\"bitsandbalance:strong_levitation\"}}",
+        "item:minecraft:splash_potion{\"minecraft:potion_contents\":{potion:\"bitsandbalance:levitation\"}}",
+        "item:minecraft:splash_potion{\"minecraft:potion_contents\":{potion:\"bitsandbalance:long_levitation\"}}",
+        "item:minecraft:splash_potion{\"minecraft:potion_contents\":{potion:\"bitsandbalance:strong_levitation\"}}",
+        "item:minecraft:lingering_potion{\"minecraft:potion_contents\":{potion:\"bitsandbalance:levitation\"}}",
+        "item:minecraft:lingering_potion{\"minecraft:potion_contents\":{potion:\"bitsandbalance:long_levitation\"}}",
+        "item:minecraft:lingering_potion{\"minecraft:potion_contents\":{potion:\"bitsandbalance:strong_levitation\"}}",
+        "item:minecraft:tipped_arrow{\"minecraft:potion_contents\":{potion:\"bitsandbalance:levitation\"}}",
+        "item:minecraft:tipped_arrow{\"minecraft:potion_contents\":{potion:\"bitsandbalance:long_levitation\"}}",
+        "item:minecraft:tipped_arrow{\"minecraft:potion_contents\":{potion:\"bitsandbalance:strong_levitation\"}}",
+        "item:supplementaries:bamboo_spikes_tipped{\"minecraft:potion_contents\":{potion:\"bitsandbalance:levitation\"}}",
+        "item:supplementaries:bamboo_spikes_tipped{\"minecraft:potion_contents\":{potion:\"bitsandbalance:long_levitation\"}}",
+        "item:supplementaries:bamboo_spikes_tipped{\"minecraft:potion_contents\":{potion:\"bitsandbalance:strong_levitation\"}}"
+    ]
+}

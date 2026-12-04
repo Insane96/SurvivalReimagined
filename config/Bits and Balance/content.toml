@@ -64,7 +64,7 @@
 		#Enable brewing for Levitation potions.
 		#Recipe: Slow Falling Potion + Shulker Shell = Levitation Potion
 		#Upgrades: Redstone for extended, Glowstone for stronger variants
-		enableLevitationPotion = true
+		enableLevitationPotion = false
 
 	#Haste Potion
 	[potions.haste]

@@ -1,3 +1,6 @@
+# Upcoming
+* Disabled Bits and Balance's Potions of Levitation: they couldn't be brewed, as Shulkers drop Shulker Boxes instead of Shulker Shells
+
 # 4.12.1
 * Fixed the Low On Fire resource pack still being installed with the modpack, after being removed in 4.12.0-beta
 * Updated Mods
