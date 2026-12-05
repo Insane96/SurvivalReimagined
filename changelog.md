@@ -1,4 +1,4 @@
-# Upcoming
+# 4.12.2
 * Disabled Bits and Balance's Potions of Levitation: they couldn't be brewed, as Shulkers drop Shulker Boxes instead of Shulker Shells
 * Disabled the Step Up rune. Existing ones are shown as "Disabled Rune": right click with one in hand to turn it into a random rune
 * Fixed Maps used on a Cauldron with water consuming the water without becoming Empty Maps
