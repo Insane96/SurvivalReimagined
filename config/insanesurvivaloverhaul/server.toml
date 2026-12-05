@@ -755,7 +755,7 @@
 	"Enable Off ground mining speed" = true
 	#Changes the mining speed when prone
 	"Enable Prone mining speed" = true
-	#Using a shovel on snow layers removes one layer, dropping its Snowball. Doesn't consume durability
+	#Using a shovel on snow layers removes one layer, dropping its Snowball and consuming 1 durability
 	"Enable Shovels remove snow layers" = true
 
 	#Various changes for different materials and ores.

@@ -2,6 +2,24 @@
 * Disabled Bits and Balance's Potions of Levitation: they couldn't be brewed, as Shulkers drop Shulker Boxes instead of Shulker Shells
 * Disabled the Step Up rune. Existing ones are shown as "Disabled Rune": right click with one in hand to turn it into a random rune
 * Fixed Maps used on a Cauldron with water consuming the water without becoming Empty Maps
+* Updated Mods
+  * Amendments 2.3.4 -> 2.3.5
+  * Balm 21.0.67 -> 21.0.68
+  * InsaneSurvivalOverhaul 5.17.0.0-beta -> 5.17.1.0
+    * Removing a layer of snow with a Shovel consumes 1 durability
+    * Fixed Creepers not being named in the death message when their explosion kills someone by throwing them against a wall
+    * Fixed the info page of Shulker Shells saying that Part Breaker can drop them: it drops Shulker Boxes
+  * Moog's Structure Lib 3.4.2 -> 4.1.0
+    * Nether structures meant to stay out of lava no longer generate on lava lakes, so there are fewer of them in big lava areas
+    * Tall Nether structures no longer break through the bedrock roof or leave holes in it
+    * Basalt Deltas and basalt columns no longer eat into the edges of Nether structures
+    * Fixed the world freezing while generating some small structures
+  * RuneEnchanting 1.6.4.2 -> 1.6.5.0
+    * Reworked Earthbend: the tool mines the blocks that don't need a tool as fast as if it was the right one (Efficiency included), but mining is 50% slower on every block
+      * Veining, Tunneling, Sunlit and Momentum also work on those blocks
+      * It can no longer go on Shears, where it did nothing
+    * Lowered the range and strength of Magnetic
+    * Vibration Detection no longer makes the wearer glow
 
 # 4.12.1
 * Fixed the Low On Fire resource pack still being installed with the modpack, after being removed in 4.12.0-beta

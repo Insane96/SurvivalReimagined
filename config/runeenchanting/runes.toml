@@ -12,10 +12,10 @@
 	"Brush Speed Bonus" = 1.0
 
 [earthbend]
-	#Percentage bonus mining speed
-	# Default: 0.25
-	# Range: 0.0 ~ 1.7976931348623157E308
-	"Bonus Mining Speed" = 0.25
+	#Percentage mining speed reduction, applied to every block
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	"Mining Speed Penalty" = 0.5
 
 [veining]
 	#Maximum number of additional connected blocks to mine
@@ -258,12 +258,12 @@
 	Chance = 0.35
 
 [magnetic]
-	# Default: 4.0
+	# Default: 3.5
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	Range = 4.0
-	# Default: 0.05
+	Range = 3.5
+	# Default: 0.04
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	Strength = 0.05
+	Strength = 0.04
 
 [respiration]
 	# Default: 1.5
