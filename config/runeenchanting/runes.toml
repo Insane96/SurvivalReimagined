@@ -15,7 +15,7 @@
 	#Percentage mining speed reduction, applied to every block
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	"Mining Speed Penalty" = 0.5
+	"Mining Speed Penalty" = 0.65
 
 [veining]
 	#Maximum number of additional connected blocks to mine
@@ -732,7 +732,7 @@
 	#Extra stamina consumed while sprinting, as a percentage of the normal consumption. Only applied if Stamina is installed
 	# Default: 0.3
 	# Range: 0.0 ~ 1.7976931348623157E308
-	"Extra Stamina Consumption" = 0.3
+	"Extra Stamina Consumption" = 0.5
 
 [puller]
 	#Multiplier to the strength hooked entities are pulled with

@@ -1,3 +1,12 @@
+# Upcoming
+* Removed Max Health Fix, as InsaneLib now does the same
+  * Removed Bookshelf and Prickle, as no other mod needs them
+* Updated Mods
+  * InsaneLib 2.5.6.0 -> 2.5.7.0
+  * RuneEnchanting 1.6.5.0 -> 1.6.6.0
+    * Mining with Earthbend is now 65% slower on every block, instead of 50%
+    * Sprinty consumes more stamina, and its tooltip shows how much
+
 # 4.12.2
 * Disabled Bits and Balance's Potions of Levitation: they couldn't be brewed, as Shulkers drop Shulker Boxes instead of Shulker Shells
 * Disabled the Step Up rune. Existing ones are shown as "Disabled Rune": right click with one in hand to turn it into a random rune
