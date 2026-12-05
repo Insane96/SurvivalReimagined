@@ -12,6 +12,7 @@ resourcepacks/*.zip
 saves/
 screenshots/
 shaderpacks/
+cosmetics/
 .curseclient
 command_history.txt
 defaultoptions.journal.json
