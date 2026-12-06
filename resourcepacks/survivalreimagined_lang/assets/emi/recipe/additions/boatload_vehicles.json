@@ -1,0 +1,15 @@
+{
+    "type": "emi:info",
+    "stacks": [
+        "#item:minecraft:boats",
+        "#item:minecraft:chest_boats",
+        "#item:boatload:large_boats",
+        "#item:boatload:furnace_boats",
+        "item:minecraft:minecart",
+        "item:minecraft:chest_minecart"
+    ],
+    "text": [
+        "emi.info.boatload.vehicles.1",
+        "emi.info.boatload.vehicles.2"
+    ]
+}

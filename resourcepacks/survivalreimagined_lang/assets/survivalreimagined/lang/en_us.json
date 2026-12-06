@@ -172,6 +172,8 @@
 	"emi.info.clayworks.pottery_table": "Used to customize Decorated Pots: change their color with a Dye, or add a trim by choosing a pattern and a trim material (Iron, Copper, Gold, Lapis, Amethyst, Diamond, Emerald, Netherite...).",
 	"emi.info.boatload.furnace_boat": "A boat with a Furnace that burns fuel to go faster. Sneak right-click it to open the fuel slot. The Furnace takes a seat, so it carries only one passenger.",
 	"emi.info.boatload.large_boat": "A wider boat that carries more passengers, or fewer if some of them are large mobs.",
+	"emi.info.boatload.vehicles.1": "Boats and Minecarts can be crafted with an Ender Chest or a Copper Chest instead of a Chest. Use a Name Tag on one to write its name on its sides, then a Dye or a Glow Ink Sac to color the text or make it glow.",
+	"emi.info.boatload.vehicles.2": "Use a Cushion on a Boat or Minecart to keep mobs from getting in. Boats can also carry a Banner as a sail. Both stay on the item when the vehicle is broken, and Shears take them off.",
 	"emi.info.bitsandbalance.glow_goo.1": "Throw it to leave a bright Glow Goo Splatter where it lands, which works as a light source even underwater. Mobs and players hit by it glow for a while.",
 	"emi.info.bitsandbalance.glow_goo.2": "Brewed into a Potion of Glowing (made from Glow Berries), it gives a Potion of Bioluminescence, which makes you emit light.",
 	"emi.info.bitsandbalance.music_disc_dog": "Dropped by Creepers killed by a Skeleton, like the other Music Discs, and found in some chests.",

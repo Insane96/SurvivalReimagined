@@ -13,7 +13,7 @@
 
 [earthbend]
 	#Percentage mining speed reduction, applied to every block
-	# Default: 0.5
+	# Default: 0.65
 	# Range: 0.0 ~ 1.0
 	"Mining Speed Penalty" = 0.65
 
@@ -725,12 +725,12 @@
 	# Default: 0.2
 	# Range: 0.0 ~ 1.7976931348623157E308
 	"Bonus Sprint Speed" = 0.2
-	#Extra hunger exhaustion while sprinting, as a percentage of the vanilla sprint exhaustion. Not applied if Stamina is installed
+	#Extra hunger exhaustion while sprinting, as a percentage of the vanilla sprint exhaustion
 	# Default: 0.5
 	# Range: 0.0 ~ 1.7976931348623157E308
 	"Extra Exhaustion" = 0.5
 	#Extra stamina consumed while sprinting, as a percentage of the normal consumption. Only applied if Stamina is installed
-	# Default: 0.3
+	# Default: 0.5
 	# Range: 0.0 ~ 1.7976931348623157E308
 	"Extra Stamina Consumption" = 0.5
 

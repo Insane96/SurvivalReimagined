@@ -2,6 +2,14 @@
 * Removed Max Health Fix, as InsaneLib now does the same
   * Removed Bookshelf and Prickle, as no other mod needs them
 * Updated Mods
+  * Blueprint 8.2.0 -> 8.2.1
+  * Boatload 6.0.2 -> 6.1.1
+    * Added Pale Oak and Poplar Boats with Furnace, and Large Pale Oak and Poplar Boats
+    * Boats and Minecarts can carry an Ender Chest or a Copper Chest, shown on the vehicle and on its item
+    * Right-click a Boat or Minecart with a Cushion to put it on: mobs no longer get in, and Shears take it back
+    * Name Tags work on Boats and Minecarts, showing the name on their sides. Dyes and Glow Ink Sacs change the text
+    * Boats keep their Banner when broken, and Shears take it off
+    * Added an info page to Boats and Minecarts about these features
   * InsaneLib 2.5.6.0 -> 2.5.7.0
   * RuneEnchanting 1.6.5.0 -> 1.6.6.0
     * Mining with Earthbend is now 65% slower on every block, instead of 50%
