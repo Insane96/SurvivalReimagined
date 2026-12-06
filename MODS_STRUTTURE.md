@@ -26,7 +26,7 @@ Legenda posizione:
 | `ruins_default_chest.json` (Ruins Standard) | stesse 4 mappe di cui sopra |
 | `ruins_desert_chest.json` (Ruins Desert) | stesse 4 mappe di cui sopra |
 
-Quindi trovando un Underground Camp o una qualsiasi Ruins "standard"/"desert" di adventuredungeons, hai buone probabilità di ottenere una mappa che porta a una delle sue 4 dungeon (Trial Rooms, Bygone Dungeon, Cold Lair, Murky Dungeon). Le altre mod con strutture (Incendium, Philips' Ruins, formationsnether, immersive_gateways, incubation, abridged, VanillaBackport, sawmill, YungsExtras) **non** hanno mappe proprie; **Supplementaries** ha i Road Sign come indicatori visivi ma non generano mappe.
+Quindi trovando un Underground Camp o una qualsiasi Ruins "standard"/"desert" di adventuredungeons, hai buone probabilità di ottenere una mappa che porta a una delle sue 4 dungeon (Trial Rooms, Bygone Dungeon, Cold Lair, Murky Dungeon). Le altre mod con strutture (Incendium, Philips' Ruins, formationsnether, incubation, abridged, VanillaBackport, sawmill, YungsExtras) **non** hanno mappe proprie; **Supplementaries** ha i Road Sign come indicatori visivi ma non generano mappe.
 
 L'unica altra eccezione è **dentro le mod DnT**, che modificano la loot table vanilla `illager_mansion/map_chest.json` (quella dentro le Magioni Silvestri) per aggiungere mappe verso *altre* strutture — vedi conflitto qui sotto, perché qui è emerso un problema vero.
 
@@ -207,12 +207,6 @@ Structure set `hellish_trials:minor_structures`: spacing 45, separation 25, `exc
 | Nether Wastes | Giant Skull | 54/46 |
 
 Config `config/moogs_structures.json`: `replace_nether_fortress = false`, quindi la **Mega Fortress si aggiunge** alla Fortezza DnT invece di sostituirla (con il preset attivo la Fortezza vanilla sparirebbe e la Mega Fortress passerebbe a 30/12). Moltiplicatori di frequenza tutti a 1.0, nessuna struttura disattivata. Le rune nei suoi vault sono aggiunte via il tag `survivalreimagined:loot/nether_vault` (vedi `CLAUDE.md`).
-
-### Immersive Gateways — 🟢 attiva, nessun config on/off (solo parametri di distanza)
-`immersive_gateways-neoforge-0.0.6.jar`. ☀️ Superficie, **solo Overworld** — nonostante il file `immersive_gateways.json` elenchi colori anche per biomi Nether/End (badlands, cherry_grove, desert, ice, jungle, mangrove_swamp, mountain, mushroom, plains, swamp: 10 biomi, tutti Overworld). Config regola solo `minDistance`/`maxDistance` tra i gateway (1024–8096 blocchi), non un enable/disable.
-
-### ✅ FIX APPLICATO — loot troppo forte
-L'unica loot table (`immersive_gateways:chests/default`, 4-8 estrazioni) aveva il 34% di possibilità **per estrazione** di un pezzo di equipaggiamento dorato incantato (9 voci su ~25) — ~92% delle casse ne davano almeno uno, in media ~2. Generano con spacing 32/separation 8 (densità da villaggio). Sostituita in `datapacks/survivalreimagined/data/immersive_gateways/loot_table/chests/default.json` con una copia di `philipsruins:chest/level_one_ruins_loot` (già riequilibrata) — niente più oro incantato, oggetti coerenti con una struttura di superficie comune.
 
 ### Incubation — 🟢 attiva, pollai disattivati
 `incubation-1.21.1-5.0.2.jar`. Pollaio ("chicken coop") aggiunto ai pool dei **villaggi** vanilla (desert/plains/savanna/snowy/taiga). ☀️ Superficie, **Overworld**.

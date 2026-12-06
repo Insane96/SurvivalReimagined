@@ -524,7 +524,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 
 ### Skeleton (`minecraft:skeleton`)  · D S T X
 - **Dove (biomi)**: quasi tutto l'Overworld (55/57; manca: Deep Dark, Mushroom Fields); Nether: Quartz Flats, Soul Sand Valley, Weeping Valley
-- **Strutture**: Adventure Dungeons (spawner); Desert Temple (DnT) (piazzato); Fortezza del Nether (DnT) (spawn naturale, trial spawner); Hellish Trials (trial spawner); Immersive Gateways (spawner); Incendium (piazzato); Jungle Temple (DnT) (spawn naturale); Moog's Nether Structures (piazzato, spawn naturale); Philips' Ruins (piazzato, spawn naturale, spawner); Stronghold (DnT) (piazzato, spawn naturale); Trial Chambers (trial spawner)
+- **Strutture**: Adventure Dungeons (spawner); Desert Temple (DnT) (piazzato); Fortezza del Nether (DnT) (spawn naturale, trial spawner); Hellish Trials (trial spawner); Incendium (piazzato); Jungle Temple (DnT) (spawn naturale); Moog's Nether Structures (piazzato, spawn naturale); Philips' Ruins (piazzato, spawn naturale, spawner); Stronghold (DnT) (piazzato, spawn naturale); Trial Chambers (trial spawner)
 - **Altre fonti**: spawner nei Dungeon
 - ISO `Remove skeletons from fortresses`: non spawna più nelle Fortezze del Nether (anche se lo `spawn_overrides` di DnT lo elenca)
 - EAI Climbing: sale le scale a pioli
@@ -746,7 +746,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 
 ### Zombie (`minecraft:zombie`)  · D S T X
 - **Dove (biomi)**: quasi tutto l'Overworld (55/57; manca: Deep Dark, Mushroom Fields)
-- **Strutture**: Adventure Dungeons (spawner, trial spawner); Immersive Gateways (spawner); Jungle Temple (DnT) (piazzato, spawn naturale); Philips' Ruins (piazzato, spawn naturale, spawner); Stronghold (DnT) (piazzato, spawn naturale); Trial Chambers (trial spawner)
+- **Strutture**: Adventure Dungeons (spawner, trial spawner); Jungle Temple (DnT) (piazzato, spawn naturale); Philips' Ruins (piazzato, spawn naturale, spawner); Stronghold (DnT) (piazzato, spawn naturale); Trial Chambers (trial spawner)
 - **Altre fonti**: spawner nei Dungeon
 - ISO `Always convert zombie`: i villager uccisi dagli zombie diventano sempre Zombie Villager
 - ISO `Zombie siege`: assedio di zombie anche lontano dai villaggi

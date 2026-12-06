@@ -417,6 +417,8 @@
 	"fieldguide.minecraft.wolf.description": "Lives in forests, taigas and groves. Tame a wild Wolf with a Bone: tamed Wolves follow you, sit when you right-click them and fight whatever you attack or attacks you, and Wolf Armor protects them. Wolves slowly heal over time, and tamed ones run to catch up with you. Pet one by crouching and right-clicking with an empty hand. Wolves left sitting for a while lie down. Wild Wolves hunt Sheep, Rabbits, Deer and Moles, and dig Moles out of the ground.\n\nSearch #wolf_food in EMI to see what it eats.\n\nIt falls in love on its own (see Breeding). It ages very slowly (see Aging).",
 	"fieldguide.minecraft.zombie_horse.description": "Roams Plains, Snowy Plains and Savannas at night and in their caves, but it's rare. It comes with a Zombie riding it and burns in sunlight unless it wears Horse Armor, which wears out instead. Without its rider it can be tamed by riding it and steered with a Saddle, but it can't breed. One under Weakness fed a Golden Carrot slowly turns into a Horse. Tougher but slower than a Horse; it swims with you on its back.\n\nSearch #zombie_horse_food in EMI to see what it eats.\n\nAll of its kind have the same stats. Once tamed, it stays near where you dismount it.",
 	"entity.vibrantparrots.parrot": "Parrot",
+	"filled_map.survivalreimagined.desert_ruins": "Desert Ruins Map",
+	"filled_map.survivalreimagined.wooded_badlands_abandoned_camp": "Wooded Badlands Abandoned Camp Map",
 	"tag.item.survivalreimagined.mooshroom_food": "Mooshroom Food",
 	"tag.item.survivalreimagined.donkey_food": "Donkey Food",
 	"tag.item.survivalreimagined.mule_food": "Mule Food",

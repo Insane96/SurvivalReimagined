@@ -1,6 +1,11 @@
 # Upcoming
+* Removed Immersive Gateways
+* The Wandering Trader can sell a Desert Ruins Map and maps to the Abandoned Camps of Cherry Groves, Flower Forests, Pale Gardens and Wooded Badlands
 * Enabled Supplementaries' Cage, which replaces Vibrant Parrots' Bird Cage. Besides Supplementaries' own list, it catches Parrots of every color, Squirrels, Silverfish, Copper Golems and baby Mooshrooms
   * Field Guide pages say which creatures can be caught in a Cage or a Jar
+* Updated Mods
+  * InsaneSurvivalOverhaul 5.17.1.1 -> 5.17.1.2
+    * Explorer Maps sold by Cartographers and Wandering Traders keep their name when made with the Cartographer's Quill
 
 # 4.12.3
 * Removed Max Health Fix, as InsaneLib now does the same

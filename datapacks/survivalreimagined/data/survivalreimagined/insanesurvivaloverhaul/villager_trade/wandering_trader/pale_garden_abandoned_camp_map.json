@@ -1,0 +1,35 @@
+{
+  "additional_wants": {
+    "count": 1,
+    "id": "minecraft:map"
+  },
+  "given_item_modifiers": [
+    {
+      "decoration": "minecraft:abandoned_camp",
+      "destination": "minecraft:on_abandoned_camp_pale_garden",
+      "function": "minecraft:exploration_map",
+      "search_radius": 100,
+      "skip_existing_chunks": true,
+      "zoom": 2
+    },
+    {
+      "function": "minecraft:set_name",
+      "name": {
+        "italic": false,
+        "translate": "filled_map.pale_garden_abandoned_camp"
+      },
+      "target": "custom_name"
+    }
+  ],
+  "gives": {
+    "count": 1,
+    "id": "minecraft:map"
+  },
+  "max_uses": 1,
+  "reputation_discount": 0.2,
+  "wants": {
+    "count": 1,
+    "id": "minecraft:emerald"
+  },
+  "xp": 1
+}

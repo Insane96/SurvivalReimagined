@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "survivalreimagined:wandering_trader/desert_ruins_map",
+    "survivalreimagined:wandering_trader/cherry_grove_abandoned_camp_map",
+    "survivalreimagined:wandering_trader/flower_forest_abandoned_camp_map",
+    "survivalreimagined:wandering_trader/pale_garden_abandoned_camp_map",
+    "survivalreimagined:wandering_trader/wooded_badlands_abandoned_camp_map"
+  ]
+}
