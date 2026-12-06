@@ -413,7 +413,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - Amendments `pets_follow_teleports`: gli animali che ti seguono si teletrasportano con te (anche portali)
 - Bits and Balance `friendlyFireFriendlies`: non puoi colpire per sbaglio i tuoi animali
 - Supplementaries Cage: catturabile in gabbia
-- Vibrant Parrots: colori diversi; innamorati depongono un uovo del loro colore; restano sulla spalla in volo/caduta; si tolgono accovacciandosi; Bird Cage
+- Vibrant Parrots: colori diversi; innamorati depongono un uovo del loro colore; restano sulla spalla in volo/caduta; si tolgono accovacciandosi
 - **Cibo (tag)**: `minecraft:parrot_food` = melon_seeds, pumpkin_seeds, supplementaries:flax_seeds (ultimo: supplementaries)
 
 ### Phantom (`minecraft:phantom`)  · D S T X

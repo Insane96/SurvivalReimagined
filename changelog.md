@@ -1,3 +1,7 @@
+# Upcoming
+* Enabled Supplementaries' Cage, which replaces Vibrant Parrots' Bird Cage. Besides Supplementaries' own list, it catches Parrots of every color, Squirrels, Silverfish, Copper Golems and baby Mooshrooms
+  * Field Guide pages say which creatures can be caught in a Cage or a Jar
+
 # 4.12.3
 * Removed Max Health Fix, as InsaneLib now does the same
   * Removed Bookshelf and Prickle, as no other mod needs them

@@ -1,0 +1,10 @@
+{
+    "type": "emi:info",
+    "stacks": [
+        "item:supplementaries:cage"
+    ],
+    "text": [
+        "emi.info.supplementaries.cage.1",
+        "emi.info.supplementaries.cage.2"
+    ]
+}

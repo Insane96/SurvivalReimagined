@@ -71,6 +71,7 @@
         "ecologics:stripped_azalea_log",
         "ecologics:stripped_azalea_wood",
         "incubation:hay_nest",
-        "incubation:twig_nest"
+        "incubation:twig_nest",
+        "vibrantparrots:bird_cage"
     ]
 }

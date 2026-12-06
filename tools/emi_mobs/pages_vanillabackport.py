@@ -11,7 +11,7 @@ M = "minecraft"
 PAGES = {
     (M, "camel_husk"): (["Some of the Husks in Deserts ride one, with a Parched behind them. Once its riders are gone it can be saddled and ridden like a Camel, but it can't be bred. It despawns like a monster until you interact with it."], ["food"]),
     (M, "copper_golem"): ([
-        "Build one by placing a Carved Pumpkin on a Block of Copper. It takes items from Copper Chests and puts them in nearby chests that already hold the same item, or in empty ones. Use it with an empty hand to take what it's carrying.",
+        "Build one by placing a Carved Pumpkin on a Block of Copper. It takes items from Copper Chests and puts them in nearby chests that already hold the same item, or in empty ones. Use it with an empty hand to take what it's carrying. Catch it in a Cage.",
         "It oxidizes over time, and once fully oxidized it can turn into a statue. Scrape it with an Axe to remove the oxidation, or wax it with a Honeycomb to stop it; lightning also removes some.",
     ], []),
     (M, "creaking"): (["Comes out of a Creaking Heart in the Pale Garden at night, and vanishes at sunrise. It only moves when no one is looking at it and can't be killed by attacking it: every hit makes Resin Clumps grow around its heart. Break the Creaking Heart to destroy it."], []),

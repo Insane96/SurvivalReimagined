@@ -7,9 +7,9 @@
 
 E = "ecologics"
 PAGES = {
-    (E, "coconut_crab"): (["Comes out of some of the Coconuts that smash when falling from Coconut trees on Beaches. With a Coconut on its back it takes less damage and fights back when hit; badly hurt, the shell breaks into Coconut Slices and it runs from players instead. Give it a Coconut to put a new one on its back. It takes no fall damage."], ["food", "breeds_alone", "lifespan.short"]),
-    (E, "penguin"): (["Lives in groups in Frozen Oceans, Frozen Rivers and Snowy Plains. It swims fast, holds its breath for a long time, slides on ice, hunts fish and picks up fish from the ground to eat. Standing near a big group of Penguins gives you Regeneration. After mating, a Penguin gives birth some time later, and a chick drops a Penguin Feather when it grows up."], ["food", "breeds_alone", "lifespan.medium"]),
-    (E, "squirrel"): (["Lives in Plains and climbs walls and trees. It runs from Foxes. Walnuts make it follow you and can win its trust: a trusting Squirrel picks up Saplings and plants them."], ["food", "breeds_alone", "lifespan.short"]),
+    (E, "coconut_crab"): (["Comes out of some of the Coconuts that smash when falling from Coconut trees on Beaches. With a Coconut on its back it takes less damage and fights back when hit; badly hurt, the shell breaks into Coconut Slices and it runs from players instead. Give it a Coconut to put a new one on its back. It takes no fall damage. Catch it in a Cage."], ["food", "breeds_alone", "lifespan.short"]),
+    (E, "penguin"): (["Lives in groups in Frozen Oceans, Frozen Rivers and Snowy Plains. It swims fast, holds its breath for a long time, slides on ice, hunts fish and picks up fish from the ground to eat. Standing near a big group of Penguins gives you Regeneration. After mating, a Penguin gives birth some time later, and a chick drops a Penguin Feather when it grows up. Catch it in a Cage."], ["food", "breeds_alone", "lifespan.medium"]),
+    (E, "squirrel"): (["Lives in Plains and climbs walls and trees. It runs from Foxes. Walnuts make it follow you and can win its trust: a trusting Squirrel picks up Saplings and plants them. Catch it in a Cage."], ["food", "breeds_alone", "lifespan.short"]),
 }
 
 HINTS = {
