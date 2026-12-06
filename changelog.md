@@ -4,8 +4,13 @@
 * Enabled Supplementaries' Cage, which replaces Vibrant Parrots' Bird Cage. Besides Supplementaries' own list, it catches Parrots of every color, Squirrels, Silverfish, Copper Golems and baby Mooshrooms
   * Field Guide pages say which creatures can be caught in a Cage or a Jar
 * Updated Mods
+  * Every Compat 2.11.63 -> 2.11.64
   * InsaneSurvivalOverhaul 5.17.1.1 -> 5.17.1.2
     * Explorer Maps sold by Cartographers and Wandering Traders keep their name when made with the Cartographer's Quill
+  * Moonlight 3.9.2 -> 3.9.3
+  * Snappy Blocks 0.0.82 -> 0.0.88
+    * The cracks on a block being mined now move with it while it shakes or bulges
+    * Fixed block crumbs turning black inside blocks lit by a dynamic light, such as a torch held in hand
 
 # 4.12.3
 * Removed Max Health Fix, as InsaneLib now does the same
