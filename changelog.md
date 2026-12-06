@@ -1,4 +1,4 @@
-# Upcoming
+# 4.12.3
 * Removed Max Health Fix, as InsaneLib now does the same
   * Removed Bookshelf and Prickle, as no other mod needs them
 * Updated Mods
