@@ -10,7 +10,10 @@
     * Name Tags work on Boats and Minecarts, showing the name on their sides. Dyes and Glow Ink Sacs change the text
     * Boats keep their Banner when broken, and Shears take it off
     * Added an info page to Boats and Minecarts about these features
-  * InsaneLib 2.5.6.0 -> 2.5.7.0
+  * InsaneLib 2.5.6.0 -> 2.5.7.1
+  * InsaneSurvivalOverhaul 5.17.1.0 -> 5.17.1.1
+    * Double Jump can no longer be used while climbing a Ladder or another climbable block
+    * Quark's Beacon Redirection now works on Beacons: Corundum Clusters turn the beam and Tinted Glass makes it more transparent. Added an info page to the Beacon about it
   * RuneEnchanting 1.6.5.0 -> 1.6.6.0
     * Mining with Earthbend is now 65% slower on every block, instead of 50%
     * Sprinty consumes more stamina, and its tooltip shows how much
