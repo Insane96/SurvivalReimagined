@@ -1,4 +1,4 @@
-# Upcoming
+# 4.12.4
 * Added Storage Drawers Tooltip
 * Removed Immersive Gateways
 * The Wandering Trader can sell a Desert Ruins Map and maps to the Abandoned Camps of Cherry Groves, Flower Forests, Pale Gardens and Wooded Badlands
