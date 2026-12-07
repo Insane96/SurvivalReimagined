@@ -1,4 +1,5 @@
 # Upcoming
+* Added Storage Drawers Tooltip
 * Removed Immersive Gateways
 * The Wandering Trader can sell a Desert Ruins Map and maps to the Abandoned Camps of Cherry Groves, Flower Forests, Pale Gardens and Wooded Badlands
 * Enabled Supplementaries' Cage, which replaces Vibrant Parrots' Bird Cage. Besides Supplementaries' own list, it catches Parrots of every color, Squirrels, Silverfish, Copper Golems and baby Mooshrooms
