@@ -1,3 +1,6 @@
+# Upcoming
+* Added Streams Reflowing
+
 # 4.12.4
 * Added Storage Drawers Tooltip
 * Removed Immersive Gateways
