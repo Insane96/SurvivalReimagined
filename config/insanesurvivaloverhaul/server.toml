@@ -1238,8 +1238,10 @@
 		# Default: 0.997
 		# Range: 0.0 ~ 1.0
 		"Uniform speed retention" = 0.997
-		#If true, Furnace Minecarts accept everything that burns in a Furnace, instead of only Coal and Charcoal, and can hold more fuel. The better the fuel, the longer it lasts.
+		#If true, Furnace Minecarts accept everything that burns in a Furnace, instead of only Coal and Charcoal, and can hold more fuel. The better the fuel, the longer it lasts. Has no effect with Railcraft Reborn, which already makes them accept any fuel.
 		"Furnace minecarts accept any fuel" = true
+		#If true, using Shears on a Chest, Furnace, Hopper or TNT Minecart drops the block, leaving an empty Minecart on the rails. Chest and Hopper Minecarts also drop their content. Doesn't work on primed TNT Minecarts.
+		"Shears remove blocks" = true
 
 	#Armor slows down the player. Enchantment Weights are controlled via json in this feature's folder. Please note that default mods' armor slowdown is done through item definitions within the combat_rework data pack
 	[Movement."Weighted armor"]

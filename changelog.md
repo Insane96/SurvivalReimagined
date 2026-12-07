@@ -6,8 +6,12 @@
   * Field Guide pages say which creatures can be caught in a Cage or a Jar
 * Updated Mods
   * Every Compat 2.11.63 -> 2.11.64
-  * InsaneSurvivalOverhaul 5.17.1.1 -> 5.17.1.2
+  * Field Guide 1.27.1 -> 1.27.2
+  * Having a Blast 0.2.13 -> 0.2.17
+    * Big explosions no longer stutter with dynamic lights
+  * InsaneSurvivalOverhaul 5.17.1.1 -> 5.17.2.0
     * Explorer Maps sold by Cartographers and Wandering Traders keep their name when made with the Cartographer's Quill
+    * Use Shears on a Minecart with a Chest, Furnace, Hopper or TNT to take the block back, leaving an empty Minecart on the rails. Items inside are dropped. Added an info page to these Minecarts about it
   * Moonlight 3.9.2 -> 3.9.3
   * Snappy Blocks 0.0.82 -> 0.0.88
     * The cracks on a block being mined now move with it while it shakes or bulges

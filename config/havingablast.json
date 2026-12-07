@@ -6,6 +6,7 @@
   "crystalRepair": false,
   "fireballRepair": false,
   "witherRepair": false,
+  "otherRepair": false,
   "repairDelaySeconds": 30,
   "repairSpeed": 100,
   "maxPendingBlocks": 200000,
