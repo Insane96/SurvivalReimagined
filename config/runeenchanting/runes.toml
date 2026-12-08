@@ -181,7 +181,7 @@
 [knockback]
 	# Default: 0.5
 	# Range: 0.0 ~ 1.7976931348623157E308
-	"Melee Knockback" = 0.8
+	"Melee Knockback" = 0.5
 	# Default: 0.4
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 	"Arrow Knockback" = 0.4
@@ -303,7 +303,7 @@
 	#Cooldown between activations in seconds
 	# Default: 45.0
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	Cooldown = 600
+	Cooldown = 45.0
 	#Duration of the fire resistance effect in seconds
 	# Default: 15.0
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
@@ -607,7 +607,7 @@
 	#How many nearby entities a discharge hits
 	# Default: 4
 	# Range: > -2147483648
-	"Chain Targets" = 2
+	"Chain Targets" = 4
 	#Damage the weapon must deal before its next hit discharges
 	# Default: 20.0
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308

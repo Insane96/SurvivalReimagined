@@ -1,3 +1,9 @@
+# Upcoming
+* Fixed Tiredness being lowered to Tired I on death: it's now fully kept, as announced in 4.11.2
+* Fixed the Fire Guardian rune having a 10 minute cooldown instead of 45 seconds
+* Fixed the Electrocution rune discharging on 2 nearby entities instead of 4, as announced in 4.6.0
+* Fixed the Knockback rune increasing melee knockback by 80% instead of 50%
+
 # 4.13.0
 * Added Streams Reflowing
 

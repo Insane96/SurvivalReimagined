@@ -1420,7 +1420,7 @@
 		#SET_AT_EFFECT keeps the current tiredness but if higher than 'Tiredness to effect' it's set to that
 		#REMOVE_ONE_LEVEL keeps the current tiredness but if higher than 'Tiredness to effect' removes one level of Tired to a minimum of I
 		#Allowed Values: RESET, KEEP, SET_AT_EFFECT, REMOVE_ONE_LEVEL
-		"On death behaviour" = "SET_AT_EFFECT"
+		"On death behaviour" = "KEEP"
 		#Phantoms will no longer spawn based on insomnia, but instead based off tiredness. Will spawn with Tired II+.
 		"Tired tied phantoms" = true
 		"Allow sleeping even when not tired" = false
