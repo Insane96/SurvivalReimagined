@@ -1000,20 +1000,24 @@
 
 	#Changes to mobs equipment
 	[Mobs.Equipment]
-		#Set the drop chance for mobs equipment.
-		# Default: 0.5
-		# Range: 0.0 ~ 2.0
-		"Drop chance" = 0.5
-		#Set the drop chance for mobs equipment when spawned from spawners.
-		# Default: 0.05
-		# Range: 0.0 ~ 2.0
-		"Drop chance from spawners" = 0.05
 		#Max durability of items dropped by mobs. This also fixes https://bugs.mojang.com/browse/MC-136374. Setting to 0 will disable this feature.
 		# Default: 0.6
 		# Range: 0.0 ~ 1.0
 		"Max durability" = 0.6
 		#All drops from mobs will be disenchanted.
 		"Disenchant equipment" = false
+		#Set the drop chance for mobs armor.
+		# Default: 0.3
+		# Range: 0.0 ~ 2.0
+		"Armor drop chance" = 0.3
+		#Set the drop chance for mobs hand equipment.
+		# Default: 0.7
+		# Range: 0.0 ~ 2.0
+		"Hand drop chance" = 0.7
+		#Set the drop chance for mobs equipment when spawned from spawners or trial spawners.
+		# Default: 0.1
+		# Range: 0.0 ~ 2.0
+		"Drop chance multiplier from spawners" = 0.1
 
 	#Add a brand new Echo Torch and some changes to mob spawn
 	[Mobs.Spawning]

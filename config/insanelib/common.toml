@@ -61,6 +61,8 @@
 #Set and use some tags to get and set some mobs properties. E.g. cause fire explosion for mobs, or get current light level.
 ["Nbt tags"]
 	"Apply no ammo consumption to pillagers" = false
+	#If true, you can read the current entity's light level through commands
+	"Save light level into entities" = false
 
 #Allows modifying item data components via data packs
 ["Item components"]

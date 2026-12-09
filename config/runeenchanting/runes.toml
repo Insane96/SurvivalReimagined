@@ -13,9 +13,13 @@
 
 [earthbend]
 	#Percentage mining speed reduction, applied to every block
-	# Default: 0.65
+	# Default: 0.6
 	# Range: 0.0 ~ 1.0
-	"Mining Speed Penalty" = 0.65
+	"Mining Speed Penalty" = 0.6
+	#Percentage of the tool's total mining speed applied to the blocks that don't require a tool (the mining speed penalty applies too)
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	"Other Blocks Speed Multiplier" = 0.6
 
 [veining]
 	#Maximum number of additional connected blocks to mine
@@ -779,3 +783,21 @@
 	# Default: 0.15
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 	"Bonus Speed" = 0.15
+
+[density]
+	#Bonus smash attack damage for each block fallen
+	# Default: 1.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	"Damage Per Block" = 1.0
+
+[breach]
+	#Reduction of the target's armor effectiveness (0.4 = armor is 40% less effective)
+	# Default: 0.4
+	# Range: 0.0 ~ 1.0
+	"Armor Effectiveness Reduction" = 0.4
+
+[wind_burst]
+	#Knockback multiplier of the wind burst (vanilla Wind Burst I, II and III: 1.2, 1.75, 2.2)
+	# Default: 1.5
+	# Range: 0.0 ~ 1.7976931348623157E308
+	"Knockback Multiplier" = 1.5

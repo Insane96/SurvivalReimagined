@@ -3,6 +3,19 @@
 * Fixed the Fire Guardian rune having a 10 minute cooldown instead of 45 seconds
 * Fixed the Electrocution rune discharging on 2 nearby entities instead of 4, as announced in 4.6.0
 * Fixed the Knockback rune increasing melee knockback by 80% instead of 50%
+* Updated Mods
+  * InsaneLib 2.5.7.1 -> 2.5.8.0
+    * Slightly improved performance
+  * InsaneSurvivalOverhaul 5.17.2.0 -> 5.17.3.0
+    * Mobs drop their armor less often (30% instead of 50%) and what they hold more often (70% instead of 50%)
+    * Mobs from Trial Spawners now drop their equipment as rarely as those from Spawners (3% armor, 7% held items)
+  * LambDynamicLights 4.8.11 -> 4.8.12
+    * Fixed dynamic lights staying in the world after turning them off
+  * Mobs Properties Randomness 6.2.2.0 -> 6.2.2.1
+  * RuneEnchanting 1.6.6.0 -> 1.6.7.0
+    * Added the Density, Breach and Wind Burst runes for Maces, like the vanilla enchantments. Maces now have 4 sockets and 1 curse socket
+    * Earthbend: the tool mines the blocks that don't need a tool at 60% of its speed, instead of as fast as the right one, and mining is 60% slower on every block instead of 65%
+    * Double Jump no longer triggers when pressing jump in a menu or while flying
 
 # 4.13.0
 * Added Streams Reflowing
