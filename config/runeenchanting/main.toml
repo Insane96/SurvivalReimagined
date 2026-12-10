@@ -9,9 +9,9 @@
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 	"Equipment rune conversion ratio" = 0.5
 	#Sockets given to the items in the runeenchanting:default_sockets item tag (e.g. other mods' tools, weapons and armor) that don't get them from data packs. Items in runeenchanting:no_default_sockets are excluded. 0 disables.
-	# Default: 4
+	# Default: 3
 	# Range: > -2147483648
-	"Default sockets" = 4
+	"Default sockets" = 3
 	#If false, curses are disabled: they can't be applied, are never generated and the ones already on items have no effect and give no sockets.
 	"Enable curses" = true
 	#Maximum number of curses that can be on items that don't set it with the runeenchanting:curse_sockets item component (e.g. other mods' equipment).

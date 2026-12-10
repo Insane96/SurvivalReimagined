@@ -206,7 +206,7 @@ Structure set `hellish_trials:minor_structures`: spacing 45, separation 25, `exc
 | Warped | Large House 1, Medium Warped Fungus (2), Medium Warped Well, Warped Dome, Warped House, Warped Pool | 24-42 / 13-38 |
 | Nether Wastes | Giant Skull | 54/46 |
 
-Config `config/moogs_structures.json`: `replace_nether_fortress = false`, quindi la **Mega Fortress si aggiunge** alla Fortezza DnT invece di sostituirla (con il preset attivo la Fortezza vanilla sparirebbe e la Mega Fortress passerebbe a 30/12). Moltiplicatori di frequenza tutti a 1.0, nessuna struttura disattivata. Le rune nei suoi vault sono aggiunte via il tag `survivalreimagined:loot/nether_vault` (vedi `CLAUDE.md`).
+Config `config/moogs_structures.json`: `replace_nether_fortress = false`, quindi la **Mega Fortress si aggiunge** alla Fortezza DnT invece di sostituirla (con il preset attivo la Fortezza vanilla sparirebbe e la Mega Fortress passerebbe a 30/12). Moltiplicatori di frequenza tutti a 1.0, nessuna struttura disattivata. Le rune nei suoi bauli e vault (tranne la biblioteca) seguono il tag `survivalreimagined:loot/nether` (vedi `CLAUDE.md`).
 
 ### Incubation — 🟢 attiva, pollai disattivati
 `incubation-1.21.1-5.0.2.jar`. Pollaio ("chicken coop") aggiunto ai pool dei **villaggi** vanilla (desert/plains/savanna/snowy/taiga). ☀️ Superficie, **Overworld**.

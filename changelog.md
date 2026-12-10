@@ -3,6 +3,10 @@
 * Fixed the Fire Guardian rune having a 10 minute cooldown instead of 45 seconds
 * Fixed the Electrocution rune discharging on 2 nearby entities instead of 4, as announced in 4.6.0
 * Fixed the Knockback rune increasing melee knockback by 80% instead of 50%
+* Runes found in all of the Ancient City's chests, pots and suspicious blocks favor Swift Sneak and leggings runes, not only in its main chests
+* Runes found in Nether structures (Hellish Trials, Moog's Nether Structures, the Nether Keep, Formations Nether) favor Soul Speed, Fire Protection, Fire Guardian, Fire Surge and Flame in all of their chests, vaults and Trial Spawners, not only in their ominous vaults. Their libraries still have any rune
+* Runes found in the Trident Trial Monument and in Philips' Ruins' ocean ruins favor water and fishing runes
+* Runes found in the badlands mining bridges favor mining runes, like Mineshafts
 * Updated Mods
   * InsaneLib 2.5.7.1 -> 2.5.8.0
     * Slightly improved performance
@@ -12,10 +16,24 @@
   * LambDynamicLights 4.8.11 -> 4.8.12
     * Fixed dynamic lights staying in the world after turning them off
   * Mobs Properties Randomness 6.2.2.0 -> 6.2.2.1
-  * RuneEnchanting 1.6.6.0 -> 1.6.7.0
+  * RuneEnchanting 1.6.6.0 -> 1.6.8.0
     * Added the Density, Breach and Wind Burst runes for Maces, like the vanilla enchantments. Maces now have 4 sockets and 1 curse socket
     * Earthbend: the tool mines the blocks that don't need a tool at 60% of its speed, instead of as fast as the right one, and mining is 60% slower on every block instead of 65%
     * Double Jump no longer triggers when pressing jump in a menu or while flying
+    * Diamond and Netherite equipment, Horse Armor and Nautilus Armor now have 3 sockets instead of 4: stronger materials trade runes for stats. Items that already have 4 runes and no curses lose their runes' effects until a rune is removed in the Runic Table
+    * Other mods' tools, weapons and armor now get 3 sockets instead of 4
+    * Shields, Flint and Steel, Carrots and Warped Fungi on a Stick now have 1 socket and 1 curse socket
+    * Elytras now have 4 sockets and 1 curse socket, and accept the chestplate runes and the ones for any armor piece. Absorbing and Curse of Corrosion stop at 1 durability instead of breaking them
+    * Experience Bottles found in chests always turn into runes, instead of 40% of the times
+    * Runes found in some places favor the place's runes (75% of the times)
+      * Mineshafts: mining runes
+      * Ancient Cities: Swift Sneak and leggings runes
+      * Bastions and Piglin bartering: boots runes
+      * Ominous Trial Chambers vaults: Wind Burst, Breach and Density
+      * Pillager Outposts: Multishot, Piercing and Quick Charge
+      * End Cities: Double Jump, Feather Falling and Gravity Defying
+      * Shipwrecks, Underwater Ruins and fishing: water and fishing runes
+      * Experience Bottles found in these places turn into the place's runes too
 
 # 4.13.0
 * Added Streams Reflowing

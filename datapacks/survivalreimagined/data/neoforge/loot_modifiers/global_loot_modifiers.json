@@ -7,11 +7,13 @@
     "survivalreimagined:add_philipsruins_underground_maps_ruin_loot",
     "survivalreimagined:add_philipsruins_underground_maps_ancient_ruins_loot",
     "survivalreimagined:add_philipsruins_underground_maps_level_one_ruins_loot",
-    "survivalreimagined:rune_loot_nether_trial_vault_ominous",
-    "survivalreimagined:rune_loot_mns_dragon_arena_vault_ominous",
-    "survivalreimagined:rune_loot_mns_large_arena_vault_ominous",
+    "survivalreimagined:rune_loot_abridged_badlands_mining",
+    "survivalreimagined:rune_loot_nether",
+    "survivalreimagined:rune_loot_ocean",
+    "survivalreimagined:rune_loot_dnt_ancient_city",
     "survivalreimagined:add_vault_normal_loot",
     "survivalreimagined:add_drowned_trident_fragment",
+    "runeenchanting:experience_bottle_to_rune",
     "runeenchanting:catch_all"
   ]
 }

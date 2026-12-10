@@ -1,0 +1,147 @@
+{
+  "type": "runeenchanting:rune_loot",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "hellish_trials:chests/nether_trial/nether_trial_vault_normal"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "hellish_trials:chests/nether_trial/nether_trial_vault_ominous"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "hellish_trials:pots/nether_trial/nether_trial_pots"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "hellish_trials:spawners/nether_trial/nether_trial_normal"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "hellish_trials:spawners/nether_trial/nether_trial_ominous"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:vaults/dragon_arena/main"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:vaults/dragon_arena/main_ominous"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:vaults/large_arena/main"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:vaults/large_arena/main_ominous"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/dragon_arena/epic"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/dragon_arena/mid"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/houses"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/large_arena/common"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/large_arena/treasure"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/mega_fortress/intact_gold_treasure"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/mega_fortress/intact_treasure"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/mega_fortress/intact_uncommon"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/mega_fortress/ravaged"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/mega_fortress/ravaged_treasure"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/mega_fortress/ruined"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/small_arena/gold_treasure"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/small_arena/rare"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/treasure"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/uncommon"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "nova_structures:chests/nether_keep/vault_keep"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "nova_structures:chests/nether_keep/vault_keep_generic"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "nova_structures:spawners/nether_keep/spawner_keep_ominous"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "formationsnether:blackstone_castle"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "formationsnether:blackstone_remnant"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "formationsnether:large_house/chest"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "formationsnether:parkour_challenge"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "formationsnether:small_fire_arena"
+        }
+      ]
+    }
+  ],
+  "rune_tags": [
+    {
+      "tag": "survivalreimagined:loot/nether",
+      "weight": 3
+    },
+    {
+      "weight": 1
+    }
+  ]
+}

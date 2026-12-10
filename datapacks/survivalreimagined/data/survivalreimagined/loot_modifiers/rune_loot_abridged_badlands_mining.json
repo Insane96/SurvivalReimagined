@@ -3,12 +3,12 @@
   "conditions": [
     {
       "condition": "neoforge:loot_table_id",
-      "loot_table_id": "mns:vaults/dragon_arena/main_ominous"
+      "loot_table_id": "abridged:chests/badlands_mining"
     }
   ],
   "rune_tags": [
     {
-      "tag": "survivalreimagined:loot/nether_vault",
+      "tag": "runeenchanting:loot/abandoned_mineshaft",
       "weight": 3
     },
     {
