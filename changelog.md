@@ -25,11 +25,13 @@
   * Collective 8.88 -> 8.91
   * Iceberg 1.3.2 -> 1.3.3
     * Fixed a possible crash with stacks of more than 99 items
-  * InsaneLib 2.5.7.1 -> 2.5.8.0
+  * InsaneLib 2.5.7.1 -> 2.5.8.1
     * Slightly improved performance
-  * InsaneSurvivalOverhaul 5.17.2.0 -> 5.17.3.0
+    * Falling Coconuts break when they land again, so they can spawn Coconut Crabs
+  * InsaneSurvivalOverhaul 5.17.2.0 -> 5.17.4.0
     * Mobs drop their armor less often (30% instead of 50%) and what they hold more often (70% instead of 50%)
     * Mobs from Trial Spawners now drop their equipment as rarely as those from Spawners (3% armor, 7% held items)
+    * Iron tools and weapons last longer (688 durability instead of 588, Axe 550 instead of 470), and so do Shears (178 instead of 138)
   * LambDynamicLights 4.8.11 -> 4.8.12
     * Fixed dynamic lights staying in the world after turning them off
   * MezzConfig 0.7.1 -> 0.7.3
