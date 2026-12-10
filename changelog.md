@@ -8,6 +8,23 @@
 * Runes found in the Trident Trial Monument and in Philips' Ruins' ocean ruins favor water and fishing runes
 * Runes found in the badlands mining bridges favor mining runes, like Mineshafts
 * Updated Mods
+  * Amendments 2.3.5 -> 2.3.6
+  * Blueprint 8.2.1 -> 8.2.2
+    * Fixed trimmed armor items rendering wrong
+    * Cherry Boats and Bamboo Rafts can now be crafted with a Copper Chest or an Ender Chest too
+  * Boatload 6.1.1 -> 6.1.2
+    * Sneak right-click a Boat or Minecart with a Chest, Barrel or Furnace to put it in, and with a Pickaxe or an Axe to take it out
+      * This replaces Shears on Minecarts, which always gave back a plain Chest and lost the Cushion
+    * Boats and Minecarts can carry a Barrel
+    * Banners and Cushions can also be put on vehicles in the crafting grid
+    * Boats with a Banner show it on their item
+    * Boats play the sounds of their wood when placed, hit and broken
+    * Fixed some crashes with Vanilla Backport
+  * Cirrus 1.4.2 -> 1.4.3
+    * Clouds and stars render faster
+  * Collective 8.88 -> 8.91
+  * Iceberg 1.3.2 -> 1.3.3
+    * Fixed a possible crash with stacks of more than 99 items
   * InsaneLib 2.5.7.1 -> 2.5.8.0
     * Slightly improved performance
   * InsaneSurvivalOverhaul 5.17.2.0 -> 5.17.3.0
@@ -15,7 +32,10 @@
     * Mobs from Trial Spawners now drop their equipment as rarely as those from Spawners (3% armor, 7% held items)
   * LambDynamicLights 4.8.11 -> 4.8.12
     * Fixed dynamic lights staying in the world after turning them off
+  * MezzConfig 0.7.1 -> 0.7.3
   * Mobs Properties Randomness 6.2.2.0 -> 6.2.2.1
+  * Moog's Structure Lib 4.1.0 -> 4.1.1
+  * Moonlight 3.9.3 -> 3.9.4
   * RuneEnchanting 1.6.6.0 -> 1.6.8.0
     * Added the Density, Breach and Wind Burst runes for Maces, like the vanilla enchantments. Maces now have 4 sockets and 1 curse socket
     * Earthbend: the tool mines the blocks that don't need a tool at 60% of its speed, instead of as fast as the right one, and mining is 60% slower on every block instead of 65%
@@ -34,6 +54,10 @@
       * End Cities: Double Jump, Feather Falling and Gravity Defying
       * Shipwrecks, Underwater Ruins and fishing: water and fishing runes
       * Experience Bottles found in these places turn into the place's runes too
+  * Snappy Blocks 0.0.88 -> 0.0.89
+  * Tiny Takeover Backport 1.8.3 -> 1.8.4
+    * Fixed the armor of Baby Piglins and Baby Zombified Piglins being too big
+  * YUNG's Better Caves 3.1.6 -> 3.1.7
 
 # 4.13.0
 * Added Streams Reflowing
