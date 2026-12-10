@@ -1149,6 +1149,8 @@
 	"Enable Fall from mount" = true
 	#Changes how much damage vehicles (boats, minecarts, ...) require to be broken
 	"Enable Vehicle breaking" = true
+	#Changes to rails
+	"Enable Rails" = true
 
 	#Players's slides down climbable blocks faster and stands still when opening an interface
 	[Movement."Better climbable"]
@@ -1282,6 +1284,15 @@
 		# Default: 2
 		# Range: > 0
 		"Damage required" = 2
+
+	#Changes to rails
+	[Movement.Rails]
+		#If true, using a rail on another rail places it at the end of the line, in the direction you're looking, like Scaffolding. Sneak to place rails as in vanilla.
+		"Extend line" = true
+		#How far, in blocks from the clicked rail, the end of the line can be with 'Extend line'.
+		# Default: 12
+		# Range: 1 ~ 64
+		"Extend line range" = 12
 
 [Respawn]
 	#Gives the player the Ghostly effect on respawn, making you really hard to see for mobs.

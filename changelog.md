@@ -22,13 +22,14 @@
     * Fixed some crashes with Vanilla Backport
   * Cirrus 1.4.2 -> 1.4.3
     * Clouds and stars render faster
-  * Collective 8.88 -> 8.91
+  * Collective 8.88 -> 8.92
   * Iceberg 1.3.2 -> 1.3.3
     * Fixed a possible crash with stacks of more than 99 items
   * InsaneLib 2.5.7.1 -> 2.5.8.1
     * Slightly improved performance
     * Falling Coconuts break when they land again, so they can spawn Coconut Crabs
-  * InsaneSurvivalOverhaul 5.17.2.0 -> 5.17.4.0
+  * InsaneSurvivalOverhaul 5.17.2.0 -> 5.18.0.0
+    * Using a Rail on another Rail places it at the end of the line, in the direction you're looking (up to 12 blocks away), like Scaffolding, following slopes. Sneak to place it as in vanilla
     * Mobs drop their armor less often (30% instead of 50%) and what they hold more often (70% instead of 50%)
     * Mobs from Trial Spawners now drop their equipment as rarely as those from Spawners (3% armor, 7% held items)
     * Iron tools and weapons last longer (688 durability instead of 588, Axe 550 instead of 470), and so do Shears (178 instead of 138)
@@ -57,6 +58,9 @@
       * Experience Bottles found in these places turn into the place's runes too
     * Double Jump no longer triggers when pressing jump in a menu or while flying
   * Snappy Blocks 0.0.88 -> 0.0.89
+  * Supplementaries 4.1.4 -> 4.1.5
+    * The Cage is now a full block with a new look, and the creature inside stands on its floor
+    * Fixed some issues with Pulleys
   * Tiny Takeover Backport 1.8.3 -> 1.8.4
     * Fixed the armor of Baby Piglins and Baby Zombified Piglins being too big
   * YUNG's Better Caves 3.1.6 -> 3.1.7
