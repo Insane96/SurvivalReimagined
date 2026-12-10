@@ -1,4 +1,4 @@
-# Upcoming
+# 4.13.1
 * Runes found in all of the Ancient City's chests, pots and suspicious blocks favor Swift Sneak and leggings runes, not only in its main chests
 * Runes found in Nether structures (Hellish Trials, Moog's Nether Structures, the Nether Keep, Formations Nether) favor Soul Speed, Fire Protection, Fire Guardian, Fire Surge and Flame in all of their chests, vaults and Trial Spawners, not only in their ominous vaults. Their libraries still have any rune
 * Runes found in the Trident Trial Monument and in Philips' Ruins' ocean ruins favor water and fishing runes
@@ -28,7 +28,7 @@
   * InsaneLib 2.5.7.1 -> 2.5.8.1
     * Slightly improved performance
     * Falling Coconuts break when they land again, so they can spawn Coconut Crabs
-  * InsaneSurvivalOverhaul 5.17.2.0 -> 5.18.0.0
+  * InsaneSurvivalOverhaul 5.17.2.0 -> 5.17.4.0
     * Using a Rail on another Rail places it at the end of the line, in the direction you're looking (up to 12 blocks away), like Scaffolding, following slopes. Sneak to place it as in vanilla
     * Mobs drop their armor less often (30% instead of 50%) and what they hold more often (70% instead of 50%)
     * Mobs from Trial Spawners now drop their equipment as rarely as those from Spawners (3% armor, 7% held items)
