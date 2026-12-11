@@ -17,7 +17,7 @@
   "cubes": true,
   "items": true,
   "pickup": true,
-  "landingStyle": "slime",
+  "landingStyle": "hop",
   "intensity": 100,
   "calm": false,
   "tune": {

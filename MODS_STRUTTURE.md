@@ -26,7 +26,7 @@ Legenda posizione:
 | `ruins_default_chest.json` (Ruins Standard) | stesse 4 mappe di cui sopra |
 | `ruins_desert_chest.json` (Ruins Desert) | stesse 4 mappe di cui sopra |
 
-Quindi trovando un Underground Camp o una qualsiasi Ruins "standard"/"desert" di adventuredungeons, hai buone probabilità di ottenere una mappa che porta a una delle sue 4 dungeon (Trial Rooms, Bygone Dungeon, Cold Lair, Murky Dungeon). Le altre mod con strutture (Incendium, Philips' Ruins, formationsnether, incubation, abridged, VanillaBackport, sawmill, YungsExtras) **non** hanno mappe proprie; **Supplementaries** ha i Road Sign come indicatori visivi ma non generano mappe.
+Quindi trovando un Underground Camp o una qualsiasi Ruins "standard"/"desert" di adventuredungeons, hai buone probabilità di ottenere una mappa che porta a una delle sue 4 dungeon (Trial Rooms, Bygone Dungeon, Cold Lair, Murky Dungeon). Dalla 3.2.0 anche **Moog's Nether Structures** ha mappe proprie, nei suoi bauli: `chests/houses` (Giant Skull, Train, Copper Tower), `chests/uncommon` (Small Arena, Nether Tower), `small_arena/rare` (Large Arena) e `large_arena/treasure` (Dragon Arena). Le altre mod con strutture (Incendium, Philips' Ruins, formationsnether, incubation, abridged, VanillaBackport, sawmill, YungsExtras) **non** hanno mappe proprie; **Supplementaries** ha i Road Sign come indicatori visivi ma non generano mappe.
 
 L'unica altra eccezione è **dentro le mod DnT**, che modificano la loot table vanilla `illager_mansion/map_chest.json` (quella dentro le Magioni Silvestri) per aggiungere mappe verso *altre* strutture — vedi conflitto qui sotto, perché qui è emerso un problema vero.
 
@@ -193,20 +193,25 @@ Tre structure_set, nessuna `exclusion_zone`:
 Structure set `hellish_trials:minor_structures`: spacing 45, separation 25, `exclusion_zone` verso `minecraft:nether_complexes`. **Override** in `datapacks/survivalreimagined/data/hellish_trials/worldgen/structure_set/minor_structures.json`: `chunk_count` da 10 a 5. Con la griglia 16/8 di Fortezze e Bastioni (vedi Conflitto 2), 10 chunk escludevano quasi tutte le posizioni (sopravviveva circa lo 0,4% dei tentativi). Le rune nei suoi vault ominosi sono aggiunte con un modifier `runeenchanting:rune_loot` nel datapack (vedi `CLAUDE.md`).
 
 ### Moog's Nether Structures — 🟢 attiva (config in `moogs_structures.json`)
-`MoogsNetherStructures-universal-1.21-3.1.1.jar` (libreria `MoogsStructureLib`). **Dimensione: Nether**, 50 strutture jigsaw in 40 structure_set separati, con il placement `moogs_structures:advanced_random_spread`. Nessuna ha una `exclusion_zone` verso `nether_complexes`, quindi possono nascere vicino o sopra a Fortezze e Bastioni.
+`MoogsNetherStructures-universal-1.21-3.2.1.jar` (libreria `MoogsStructureLib`). **Dimensione: Nether**, 57 strutture jigsaw in 43 structure_set, con il placement `moogs_structures:advanced_random_spread`. Dalla 3.2.0 ogni set ha una `super_exclusion_zone` di 10 chunk, ma solo verso `#mns:fortresses` (la Mega Fortress e le fortezze di Moog's Fortress Reimagined, non installata): nessuna esclusione verso `nether_complexes`, quindi possono nascere vicino o sopra a Fortezze e Bastioni.
 
 | Biomi (tag `mns:has_structure/...`) | Strutture | spacing/separation |
 |---|---|---|
-| Tutto il Nether | Very Small Nether Brick (3 varianti), Very Small Blackstone (4), Circle Nether Brick, Leafy Rubble, Medium Blackstone, Small Nether Brick, Shrine/Smoking Shrine, Soul Fire | 22-25 / 11-20 |
+| Tutto il Nether | **Hanging Spire** (appesa al soffitto delle caverne alte, sopra Y 40) | **12/6** |
+| Tutto il Nether | Very Small Nether Brick (3 varianti), Very Small Blackstone (4), Circle Nether Brick, Leafy Rubble, Medium Blackstone, Small Nether Brick, Shrine/Smoking Shrine, Soul Fire, 6 Bridge (un solo set, solo sopra laghi di lava) | 22-26 / 11-20 |
 | Tutto il Nether | Large Blackstone Pillars/Walls, Large Nether Brick, Ruined Portal, Lava Pool, Sandy Skull, Medium House (2) | 27-44 / 11-36 |
-| Tutto il Nether | Train, Copper Tower, Nether Wart Farm, 6 Bridge, Nether Tower | 65-115 / 25-70 |
+| Tutto il Nether | Train, Copper Tower, Nether Wart Farm, Nether Tower (solo in laghi di lava) | 65-115 / 25-56 |
 | Tutto il Nether | **Mega Fortress** | **116/76** |
 | Tutto il Nether | **Mega Arenas**: Small Arena (peso 5), Large Arena (3), Dragon Arena (1) | **150/100** |
-| Crimson | Crimson Forge, Crimson Lava Well, Medium Crimson Fungus (2), Medium Crimson Well, Sword | 22-45 / 12-42 |
-| Warped | Large House 1, Medium Warped Fungus (2), Medium Warped Well, Warped Dome, Warped House, Warped Pool | 24-42 / 13-38 |
+| Crimson | Crimson Forge, Crimson Lava Well, Medium Crimson Fungus (2), Medium Crimson Well, Sword, Crimson Library, **Crimson Manor** | 22-60 / 12-42 |
+| Warped | Large House 1, Medium Warped Fungus (2), Medium Warped Well, Warped Dome, Warped House, Warped Pool, Warped Tower | 24-54 / 13-40 |
+| Warped | **Warped Citadel** (vault e Trial Spawner) | **110/60** |
 | Nether Wastes | Giant Skull | 54/46 |
+| Soul | Circle Blackstone, Grave Yard, Giant Ribcage | 22-45 / 15-35 |
 
-Config `config/moogs_structures.json`: `replace_nether_fortress = false`, quindi la **Mega Fortress si aggiunge** alla Fortezza DnT invece di sostituirla (con il preset attivo la Fortezza vanilla sparirebbe e la Mega Fortress passerebbe a 30/12). Moltiplicatori di frequenza tutti a 1.0, nessuna struttura disattivata. Le rune nei suoi bauli e vault (tranne la biblioteca) seguono il tag `survivalreimagined:loot/nether` (vedi `CLAUDE.md`).
+Dalla 3.2.0 i tag dei biomi includono anche i biomi di Better Nether e Incendium: le strutture Crimson generano anche in Ash Barrens e Infernal Dunes, quelle Soul in Quartz Flats e Weeping Valley.
+
+Config `config/moogs_structures.json`: `replace_nether_fortress = false`, quindi la **Mega Fortress si aggiunge** alla Fortezza DnT invece di sostituirla (con il preset attivo la Fortezza vanilla sparirebbe e la Mega Fortress passerebbe a 30/12). Dalla 3.2.0 il preset è attivo di default nelle nuove installazioni, ma il valore esplicito nel file vince. La Mega Fortress passerà alla mod separata Moog's Fortress Reimagined e un aggiornamento futuro la toglierà da qui. Moltiplicatori di frequenza tutti a 1.0, nessuna struttura disattivata. Le rune nei suoi bauli e vault (tranne la biblioteca e i bauli senza libri né oggetti incantati, come `hanging_spire/forge` e `stores`) seguono il tag `survivalreimagined:loot/nether` (vedi `CLAUDE.md`). Le vault normali (Large Arena, Dragon Arena, Warped Citadel) hanno gli override con lo Shortbow e il loot extra di `add_vault_normal_loot`.
 
 ### Incubation — 🟢 attiva, pollai disattivati
 `incubation-1.21.1-5.0.2.jar`. Pollaio ("chicken coop") aggiunto ai pool dei **villaggi** vanilla (desert/plains/savanna/snowy/taiga). ☀️ Superficie, **Overworld**.
@@ -333,8 +338,8 @@ Scelta presa: **disattivata del tutto** (`data/minecraft/worldgen/structure_set/
 
 - **Strutture disattivate nel pack: Echo Pillar** (ISO, `"Enable Echo pillar" = false`), **Galleon** e **Road Sign** (Supplementaries, entrambe spente in `supplementaries-common.toml`). Tutte le altre strutture elencate sopra sono attive.
 - **8 strutture vanilla sono sostituite** dalle mod DnT (7 jar + 1 datapack): Città Antica, Piramide del Deserto, Tempio della Giungla, Monumento Oceanico, Fortezza, Capanna della Strega, Magione Silvestre (Illager Manor), **Fortezza del Nether** (quest'ultima dentro `datapacks/`, non nei jar).
-- **Concentrazione nel Nether**: ci generano Fortezza DnT e Bastione (16/8, più comuni di vanilla per scelta), formationsnether (set `common` a 5/2), Moog's Nether Structures (50 strutture, da 22/11 a 150/100, più la Mega Fortress) e il Nether Trial di Hellish Trials (45/25). Quasi tutte sono "di superficie" nel Nether, non sepolte. Solo Hellish Trials ha una `exclusion_zone` verso Fortezze e Bastioni: le altre possono sovrapporsi. Incendium **non** è in questa lista: le sue 9 strutture sono disattivate da `ibo`, restano solo i suoi biomi. Amplified Nether cambia solo il terreno, ma questo influisce su dove le strutture di superficie riescono a posizionarsi.
+- **Concentrazione nel Nether**: ci generano Fortezza DnT e Bastione (16/8, più comuni di vanilla per scelta), formationsnether (set `common` a 5/2), Moog's Nether Structures (57 strutture, da 12/6 a 150/100, compresa la Mega Fortress) e il Nether Trial di Hellish Trials (45/25). Quasi tutte sono "di superficie" nel Nether, non sepolte. Solo Hellish Trials ha una `exclusion_zone` verso Fortezze e Bastioni: le altre possono sovrapporsi. Incendium **non** è in questa lista: le sue 9 strutture sono disattivate da `ibo`, restano solo i suoi biomi. Amplified Nether cambia solo il terreno, ma questo influisce su dove le strutture di superficie riescono a posizionarsi.
 - ~~Overworld sovraffollato di rovine generiche~~ — **ritrattato**: in gioco non hai trovato troppe strutture, e i numeri lo confermano. Guardando gli spacing/separation reali (estratti dai `structure_set`): adventuredungeons ha spacing 30-40, Philips' Ruins varia da 40 a 360 (Rare Ruin, come dice il nome, è molto rara). YungsExtras non usa nemmeno il sistema a griglia (`structure_set`) ma decorazioni via `biome_modifier`, quindi non compete per lo spazio con le altre. La mia frase precedente era una supposizione non verificata sui numeri — la densità reale non sembra eccessiva.
 - Nessuna struttura tra quelle elencate genera nell'**End** — nessuna mod del pack tocca quella dimensione.
-- **Nessuna struttura del pack ha una propria explorer map** (vedi sezione dedicata sopra).
+- **Solo adventuredungeons e Moog's Nether Structures hanno explorer map proprie** (vedi sezione dedicata sopra).
 - **Due conflitti reali di sovrascrittura file** trovati tra mod DnT tra loro e tra Incendium/DnT — **entrambi ora risolti**: vedi sezione "⚠️ Conflitti reali trovati" sopra per i dettagli (loot table della Magione con mappe verso strutture inesistenti → sistemata con un unico override; griglia di generazione di Fortezza/Bastione del Nether ridefinita da Incendium, ibo e DnT con parametri diversi → fissata a 16/8 nello zip di DnT, che vince).

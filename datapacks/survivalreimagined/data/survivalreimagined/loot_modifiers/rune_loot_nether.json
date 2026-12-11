@@ -42,6 +42,14 @@
         },
         {
           "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:vaults/warped_citadel/main"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:vaults/warped_citadel/main_ominous"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
           "loot_table_id": "mns:chests/dragon_arena/epic"
         },
         {
@@ -86,6 +94,18 @@
         },
         {
           "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/hanging_spire/vault"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/nether_tower/barrel"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/nether_tower/top"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
           "loot_table_id": "mns:chests/small_arena/gold_treasure"
         },
         {
@@ -99,6 +119,18 @@
         {
           "condition": "neoforge:loot_table_id",
           "loot_table_id": "mns:chests/uncommon"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/warped_citadel/treasure"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/warped_tower/barrel"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/warped_tower/top"
         },
         {
           "condition": "neoforge:loot_table_id",

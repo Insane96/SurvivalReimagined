@@ -22,6 +22,10 @@
         },
         {
           "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:vaults/warped_citadel/main"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
           "loot_table_id": "nova_structures:chests/trident_trial_monument/ttm_common_vault"
         }
       ]

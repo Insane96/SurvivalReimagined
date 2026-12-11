@@ -1,3 +1,22 @@
+# Upcoming
+* Dropped items land with a small hop again, instead of squashing like slime
+* Updated Mods
+  * Ambient Sounds 6.3.11 -> 6.3.12
+    * Fixed some rare crashes
+  * CreativeCore 2.13.57 -> 2.13.58
+  * FWA 1.3.10 -> 1.3.10-patch.1
+  * Moog's Nether Structures 3.1.1 -> 3.2.1
+    * Added the Crimson Manor, the Crimson Library, the Warped Citadel, the Warped Tower and the Giant Ribcage
+    * Added the Hanging Spire, an upside-down tower hanging from the ceilings of the Nether's tallest caverns, guarded by Blazes and Wither Skeletons
+    * Runes found in the new structures favor the Nether runes, and the Warped Citadel's vaults can give Shortbows and modded Arrows, like the other arenas
+    * Nether chests can hold maps to the Giant Skull, the Train, the Copper Tower, the Nether Tower and the arenas
+    * Added advancements for finding its structures
+    * Crimson Forest structures also generate in Ash Barrens and Infernal Dunes, Soul Sand Valley ones in Quartz Flats and Weeping Valley
+    * Structures sit in the ground more naturally instead of cutting square holes
+    * Bridges only generate over lava lakes, spread across the Nether instead of in clusters, and the Nether Tower only stands in lava lakes
+  * Snappy Blocks 0.0.89 -> 0.0.90
+  * Supplementaries 4.1.5 -> 4.1.6
+
 # 4.13.1
 * Runes found in all of the Ancient City's chests, pots and suspicious blocks favor Swift Sneak and leggings runes, not only in its main chests
 * Runes found in Nether structures (Hellish Trials, Moog's Nether Structures, the Nether Keep, Formations Nether) favor Soul Speed, Fire Protection, Fire Guardian, Fire Surge and Flame in all of their chests, vaults and Trial Spawners, not only in their ominous vaults. Their libraries still have any rune
