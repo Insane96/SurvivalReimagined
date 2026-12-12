@@ -1,8 +1,10 @@
 # Upcoming
 * Dropped items land with a small hop again, instead of squashing like slime
+* Controllify is now configured and can be installed separately
 * Updated Mods
   * Ambient Sounds 6.3.11 -> 6.3.12
     * Fixed some rare crashes
+  * Collective 8.92 -> 8.94
   * CreativeCore 2.13.57 -> 2.13.58
   * FWA 1.3.10 -> 1.3.10-patch.1
   * Moog's Nether Structures 3.1.1 -> 3.2.1
@@ -14,6 +16,13 @@
     * Crimson Forest structures also generate in Ash Barrens and Infernal Dunes, Soul Sand Valley ones in Quartz Flats and Weeping Valley
     * Structures sit in the ground more naturally instead of cutting square holes
     * Bridges only generate over lava lakes, spread across the Nether instead of in clusters, and the Nether Tower only stands in lava lakes
+  * Moonlight 3.9.4 -> 3.9.5
+    * Its config screen also shows the other mods with a config screen
+  * Quark 4.1-489 -> 4.1-490
+    * Nether Obsidian Spikes have some Crying Obsidian in them, and reach down to the lava sea
+    * Fixed the Abacus' count not matching what it shows
+    * Fixed Glass Item Frames on ceilings being darker
+    * Fixed the Light Gray and Gray Glass Shards looking the same
   * Snappy Blocks 0.0.89 -> 0.0.90
   * Supplementaries 4.1.5 -> 4.1.6
 
