@@ -1,12 +1,13 @@
 # Upcoming
 * Dropped items land with a small hop again, instead of squashing like slime
-* Controllify is now configured and can be installed separately
+* Controlify is now configured and can be installed separately
 * Updated Mods
   * Ambient Sounds 6.3.11 -> 6.3.12
     * Fixed some rare crashes
   * Collective 8.92 -> 8.94
   * CreativeCore 2.13.57 -> 2.13.58
   * FWA 1.3.10 -> 1.3.10-patch.1
+  * InsaneLib 2.5.8.1 -> 2.5.9.0
   * Moog's Nether Structures 3.1.1 -> 3.2.1
     * Added the Crimson Manor, the Crimson Library, the Warped Citadel, the Warped Tower and the Giant Ribcage
     * Added the Hanging Spire, an upside-down tower hanging from the ceilings of the Nether's tallest caverns, guarded by Blazes and Wither Skeletons
