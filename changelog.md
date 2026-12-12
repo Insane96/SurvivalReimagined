@@ -1,4 +1,4 @@
-# Upcoming
+# 4.13.2
 * Dropped items land with a small hop again, instead of squashing like slime
 * Controlify is now configured and can be installed separately
 * Updated Mods
