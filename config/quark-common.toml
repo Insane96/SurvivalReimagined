@@ -1356,7 +1356,7 @@
 
 			#Biome names this should spawn in. Must match both this and 'types' to spawn.
 			[world.spiral_spires.biomes.biomes]
-				Biomes = ["minecraft:end_highlands"]
+				Biomes = ["minecraft:end_highlands", "nullscape:void_barrens"]
 				"Is Blacklist" = false
 
 [mobs]

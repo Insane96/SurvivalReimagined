@@ -1,3 +1,8 @@
+# Upcoming
+* Added Nullscape
+* End City chests can also have Iron and Diamond Axes, Hoes and Shields, and always have 1 to 3 loose runes, which favor the End runes like the ones on the chests' equipment
+* End City chests no longer have the Stasis book from Supplementaries, which only turned into a random rune
+
 # 4.13.2
 * Dropped items land with a small hop again, instead of squashing like slime
 * Controlify is now configured and can be installed separately
