@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "structory:abandoned_chapel",
+      "weight": 5
+    },
+    {
+      "structure": "structory:graveyard",
+      "weight": 2
+    },
+    {
+      "structure": "structory:abandoned_camp",
+      "weight": 3
+    }
+  ],
+  "placement": {
+    "salt": 420,
+    "spacing": 70,
+    "separation": 22,
+    "type": "minecraft:random_spread"
+  }
+}
