@@ -1,4 +1,4 @@
-# Upcoming
+# 4.14.0
 * Added Nullscape
 * Added Structory
 * End City chests can also have Iron and Diamond Axes, Hoes and Shields, and always have 1 to 3 loose runes, which favor the End runes like the ones on the chests' equipment
