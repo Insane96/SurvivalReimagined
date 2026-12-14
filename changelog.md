@@ -3,6 +3,17 @@
 * Added Structory
 * End City chests can also have Iron and Diamond Axes, Hoes and Shields, and always have 1 to 3 loose runes, which favor the End runes like the ones on the chests' equipment
 * End City chests no longer have the Stasis book from Supplementaries, which only turned into a random rune
+* Updated Mods
+  * Blueprint 8.2.2 -> 8.2.3
+  * Clayworks 4.0.3 -> 4.0.4
+    * Decorated Pots can have a Resin trim
+  * Cloth Config 15.0.140 -> 15.0.166
+  * Collective 8.94 -> 8.97
+  * Drip Sounds 0.6.3 -> 0.6.4
+  * Field Guide 1.27.2 -> 1.27.3
+  * FWA 1.3.10-patch.1 -> 1.3.14
+    * Block animations render faster
+  * Moonlight 3.9.5 -> 3.9.6
 
 # 4.13.2
 * Dropped items land with a small hop again, instead of squashing like slime
