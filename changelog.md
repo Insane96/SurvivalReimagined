@@ -8,12 +8,28 @@
   * Clayworks 4.0.3 -> 4.0.4
     * Decorated Pots can have a Resin trim
   * Cloth Config 15.0.140 -> 15.0.166
-  * Collective 8.94 -> 8.97
+  * Collective 8.94 -> 8.98
   * Drip Sounds 0.6.3 -> 0.6.4
   * Field Guide 1.27.2 -> 1.27.3
   * FWA 1.3.10-patch.1 -> 1.3.14
     * Block animations render faster
+  * Having a Blast 0.2.17 -> 0.2.18
+  * MidnightLib 1.10.0 -> 1.10.1
   * Moonlight 3.9.5 -> 3.9.6
+  * RuneEnchanting 1.6.8.0 -> 1.6.9.0
+    * Encased Runes now need 1 Rune, 3 Lapis Blocks and a Diamond (from 2 Runes, 5 Lapis Blocks and 2 Gold Blocks), so a Rune is rerolled 1:1
+    * Protection has been replaced by Environmental Protection: -30% damage from drowning, suffocation, cramming, cactus and sweet berry bushes, freezing, lightning, falling blocks (anvils, stalactites, ...) and flying into walls with an Elytra
+      * Items with Protection now have Environmental Protection
+    * Thorns now always deals back 30% of the damage taken (before armor) to melee attackers, instead of a 35% chance to deal 1-2 damage. It can now only be applied to chestplates, Elytras, horse armor, wolf armor and Nautilus Armor
+    * Magnetic can now only be applied to helmets, horse armor, wolf armor and Nautilus Armor
+    * Enduring now gives a 60% chance to not consume durability (items last 2.5 times longer), instead of +150% durability
+      * Items with Enduring lose the bonus durability: those that have already used more durability than they have without it break the next time they're used
+    * Lapis-fueled chance to not consume durability lowered (66.7% -> 60%), items last 2.5 times longer like with Enduring
+    * Blood-fueled has been disabled: on items it's shown as a Disabled Rune, which can be removed, and Runes with it can be rerolled into another Rune
+    * Runes and Curses on items they can no longer be applied to (e.g. Magnetic on boots) are disabled on that item and shown greyed out: they have no effect, don't take Sockets (Curses don't grant one) and can always be removed in a Runic Table or with a Grindstone
+    * Items with Runes found in loot now roll the place's Runes (75%) or any Rune (25%) for each Rune, instead of once for the whole item, so they can mix the two
+    * End Cities' Runes now also include Hoppy, Momentum and Zippy
+  * Snappy Blocks 0.0.90 -> 0.0.94
 
 # 4.13.2
 * Dropped items land with a small hop again, instead of squashing like slime

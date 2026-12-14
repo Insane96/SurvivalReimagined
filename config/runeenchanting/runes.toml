@@ -215,11 +215,6 @@
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 	"Arrow Spread" = 10.0
 
-[protection]
-	# Default: 0.06
-	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Damage Reduction" = 0.06
-
 [blast_protection]
 	# Default: 0.3
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
@@ -251,15 +246,10 @@
 	"Bonus Health" = 2.0
 
 [thorns]
-	# Default: 1.0
+	#Percentage of the damage taken (before armor) dealt back to the attacker
+	# Default: 0.3
 	# Range: 0.0 ~ 1.7976931348623157E308
-	"Min Damage" = 1.0
-	# Default: 2.0
-	# Range: 0.0 ~ 1.7976931348623157E308
-	"Max Damage" = 2.0
-	# Default: 0.35
-	# Range: 0.0 ~ 1.0
-	Chance = 0.35
+	"Reflected Damage" = 0.3
 
 [magnetic]
 	# Default: 3.5
@@ -419,13 +409,10 @@
 	"Bonus Reach" = 0.2
 
 [enduring]
-	#Percentage bonus durability
-	# Default: 1.5
-	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Bonus Durability" = 1.5
-	# Default: 80
-	# Range: > -2147483648
-	"Bonus Durability Flat" = 0
+	#Chance to not consume durability. 0.6 makes the item last 2.5 times longer
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	"Save Chance" = 0.6
 
 [curse_of_blood_pact]
 	# Default: 0.1
@@ -566,10 +553,10 @@
 	Chance = 0.2
 
 [lapis_fueled]
-	#Chance to not consume durability
-	# Default: 0.667
+	#Chance to not consume durability. 0.6 makes the item last 2.5 times longer
+	# Default: 0.6
 	# Range: 0.0 ~ 1.0
-	"Save Chance" = 0.667
+	"Save Chance" = 0.6
 	#Chance to consume a lapis lazuli when durability is saved
 	# Default: 0.1
 	# Range: 0.0 ~ 1.0
@@ -801,3 +788,8 @@
 	# Default: 1.5
 	# Range: 0.0 ~ 1.7976931348623157E308
 	"Knockback Multiplier" = 1.5
+
+[environmental_protection]
+	# Default: 0.3
+	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
+	"Damage Reduction" = 0.3
