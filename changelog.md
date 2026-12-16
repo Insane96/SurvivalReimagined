@@ -3,6 +3,7 @@
   * A new world is recommended: in existing worlds only unexplored chunks change, leaving cliffs and cut-off oceans at the edge of the explored area
 * Removed Antique Atlas
   * Antique Atlases disappear from existing worlds
+* Removed the spear advancement, as spears are disabled
 
 # 4.14.0
 * Added Nullscape
