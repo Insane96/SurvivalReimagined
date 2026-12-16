@@ -4,6 +4,7 @@
 * Removed Antique Atlas
   * Antique Atlases disappear from existing worlds
 * Removed the spear advancement, as spears are disabled
+* Copper Horse Armor can be crafted with 6 Copper Ingots around 1 Wool, like the other Horse Armors
 * Enhanced AI Leaders now always hold a weapon: zombies that spawn empty-handed get a sword, dagger, axe or tool, skeletons get one from the same weapons and tools instead of the bow and fight in melee
 * Updated Mods
   * Bits and Balance 2.5.11 -> 2.6.0
@@ -14,9 +15,24 @@
     * Chests, Barrels and Furnaces are now taken out of Boats and Minecarts with a Hoe, instead of a Pickaxe or an Axe
     * Fixed taking a Chest out of a vehicle dropping a Furnace
   * Collective 8.98 -> 9.1
+  * Experience Tweaks 1.1.6.1 -> 1.1.7.0
+    * Netherite Ingots repair 75% of the durability in the anvil instead of 50%
+    * Anvil repairs in EMI show how much each material repairs and how many are needed below the recipe, instead of in a tooltip
   * FWA 1.3.14 -> 1.3.15-patch.2
     * Better Cauldron, Composter and End Portal Frame animations
     * Fixed some modded doors and trapdoors missing faces while they move
+  * InsaneLib 2.5.9.0 -> 2.5.10.0
+  * InsaneSurvivalOverhaul 5.17.4.0 -> 5.18.1.0
+    * Added Repair Kits for Leather, String, Feather, Phantom Membrane, Turtle Scute, Armadillo Scute, Breeze Rod, Prismarine Shard, Prismarine Crystals and Blaze Powder
+    * Copper and Wooden Repair Kits are crafted with Flint instead of an Amethyst Shard
+    * Fixed Repair Kits made from tags having odd names (e.g. "Ingots Iron Repair Kit")
+    * Leather Horse Armor is crafted with 6 Leather around 1 Wool, and Iron, Golden and Diamond Horse Armor can be crafted the same way
+    * The Quartz Block recipe makes 2 blocks
+    * Azaleas, Flowering Azaleas, Moss Blocks and Moss Carpets can no longer be composted
+    * Shortbows can be repaired with String in an anvil
+    * If you are still tired enough after dying, you respawn already Tired, instead of having to get tired again before sleeping
+    * Fixed "You start feeling tired" showing up after respawning
+    * Daggers have new, shorter textures
   * MezzConfig 0.7.3 -> 0.7.4
   * Particle Rain 4.0.4 -> 4.0.5
     * Fixed rain streaks sliding through blocks and dripping indoors
