@@ -1,3 +1,7 @@
+# Upcoming
+* Added Continents
+  * A new world is recommended: in existing worlds only unexplored chunks change, leaving cliffs and cut-off oceans at the edge of the explored area
+
 # 4.14.0
 * Added Nullscape
 * Added Structory
