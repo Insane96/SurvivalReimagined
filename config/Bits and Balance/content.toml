@@ -107,6 +107,8 @@
 	kneeSlabMining = true
 	#Allow placing different slab types together to create mixed double slabs (e.g. oak bottom + stone top in one block position).
 	mixedDoubleSlabs = true
+	#Source slab block IDs (e.g. example:machine_slab) to skip when generating vertical slabs, steps and vertical steps. Restart required. Match this list on the server and clients.
+	blacklist = []
 
 #Vertical Slabs
 #Dynamic vertical slab variants crafted from slabs.

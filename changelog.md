@@ -5,6 +5,22 @@
   * Antique Atlases disappear from existing worlds
 * Removed the spear advancement, as spears are disabled
 * Enhanced AI Leaders now always hold a weapon: zombies that spawn empty-handed get a sword, dagger, axe or tool, skeletons get one from the same weapons and tools instead of the bow and fight in melee
+* Updated Mods
+  * Bits and Balance 2.5.11 -> 2.6.0
+    * Fixed slabs duplicating, or getting the wrong textures or drops
+    * Chunks generate faster
+  * Blueprint 8.2.3 -> 8.2.5
+  * Boatload 6.1.2 -> 6.1.3
+    * Chests, Barrels and Furnaces are now taken out of Boats and Minecarts with a Hoe, instead of a Pickaxe or an Axe
+    * Fixed taking a Chest out of a vehicle dropping a Furnace
+  * Collective 8.98 -> 9.1
+  * FWA 1.3.14 -> 1.3.15-patch.2
+    * Better Cauldron, Composter and End Portal Frame animations
+    * Fixed some modded doors and trapdoors missing faces while they move
+  * MezzConfig 0.7.3 -> 0.7.4
+  * Particle Rain 4.0.4 -> 4.0.5
+    * Fixed rain streaks sliding through blocks and dripping indoors
+  * Snappy Blocks 0.0.94 -> 0.0.95
 
 # 4.14.0
 * Added Nullscape
