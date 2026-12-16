@@ -4,6 +4,7 @@
 * Removed Antique Atlas
   * Antique Atlases disappear from existing worlds
 * Removed the spear advancement, as spears are disabled
+* Enhanced AI Leaders now always hold a weapon: zombies that spawn empty-handed get a sword, dagger, axe or tool, skeletons get one from the same weapons and tools instead of the bow and fight in melee
 
 # 4.14.0
 * Added Nullscape

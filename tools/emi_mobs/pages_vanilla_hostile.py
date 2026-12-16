@@ -1,8 +1,8 @@
 SHARED = {
-    "zombie.1": "Zombies come in different sizes. They climb ladders, sprint when close and bite back if you hit them without a weapon. Some lunge at you, some carry a Fishing Rod to pull you in or Ender Pearls to reach you, some pick up other mobs and throw them at you, and some ride other mobs. Leaders wear a black banner and armor, and call others to help.",
+    "zombie.1": "Zombies come in different sizes. They climb ladders, sprint when close and bite back if you hit them without a weapon. Some lunge at you, some carry a Fishing Rod to pull you in or Ender Pearls to reach you, some pick up other mobs and throw them at you, and some ride other mobs. Leaders wear a black banner and armor, always hold a weapon or a tool, and call others to help.",
     "zombie.2": "They're better equipped under a full moon, under the open sky and deep underground. Some are miners that dig their way to you: in caves, more often the deeper you go, and a few outside on full moon nights.",
     "drowned.2": "They're better equipped under a full moon, under the open sky and deep underground.",
-    "skeleton": "Skeletons shoot arrows from a long range and back away if you get close, but aren't very accurate. They wear armor more often under a full moon and deep underground, and they come in different sizes. They climb ladders, some ride other mobs and leaders, with a black banner and armor, call others to help.",
+    "skeleton": "Skeletons shoot arrows from a long range and back away if you get close, but aren't very accurate. They wear armor more often under a full moon and deep underground, and they come in different sizes. They climb ladders, some ride other mobs and leaders, with a black banner and armor, fight up close with a weapon or a tool and call others to help.",
 }
 
 M = "minecraft"
@@ -54,19 +54,22 @@ HINTS = {
 # pack's MPR miner_mobs preset), Fishers a Fishing Rod and Pearlers Ender Pearls, also in the off-hand. Husks only
 # spawn under the open sky, so their Miners come only from Enhanced AI's full moon chance (MINER_OUTSIDE). Drowned
 # get no Miner: both of Enhanced AI's miner rules skip mobs in water, where Drowned spawn. Leaders wear the black Mojang banner on their head (the pack's MPR
-# leaders preset, which also gives them armor), for every mob in #enhancedai:mobs/leaders.
+# leaders preset, which also gives them armor), for every mob in #enhancedai:mobs/leaders. Leaders always hold a weapon
+# (leaders_weapons_*): Zombies keep what they spawned with or get one from Enhanced AI's pool, tools included;
+# Skeletons get one from the same pool instead of the bow, so they fight in melee.
 NORMAL = (None, "An ordinary one.")  # the "default" variant: the mob's own description
 MINER = ("A Miner holds a pickaxe in its other hand and digs through blocks to reach you. Miners live in caves, more often the deeper you go, and a few roam outside on full moon nights.", "One with a pickaxe in its other hand, found in caves and outside on full moon nights.")
 MINER_OUTSIDE = ("A Miner holds a pickaxe in its other hand and digs through blocks to reach you. A few roam outside on full moon nights.", "One with a pickaxe in its other hand, found on full moon nights.")
 FISHER = ("A Fisher holds a Fishing Rod in its other hand and pulls you in or your equipment with it.", "One with a Fishing Rod in its other hand.")
-LEADER = ("A Leader wears a black banner on its head and a full set of armor, and calls other monsters to help when hurt.", "One with a black banner on its head.")
+LEADER = ("A Leader wears a black banner on its head and a full set of armor, always holds a weapon or a tool, and calls other monsters to help when hurt.", "One with a black banner on its head.")
+LEADER_SKELETON = ("A Leader wears a black banner on its head and a full set of armor, fights up close with a weapon or a tool instead of a bow, and calls other monsters to help when hurt.", "One with a black banner on its head.")
 PEARLER = ("A Pearler holds Ender Pearls in its other hand and throws them to reach you.", "One with Ender Pearls in its other hand.")
 VARIANTS = {
     (M, "zombie"): {"default": NORMAL, "miner": MINER, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
     (M, "zombie_villager"): {"default": NORMAL, "miner": MINER, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
     (M, "drowned"): {"default": NORMAL, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
     (M, "husk"): {"default": NORMAL, "miner": MINER_OUTSIDE, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
-    (M, "skeleton"): {"default": NORMAL, "leader": LEADER},
-    (M, "stray"): {"default": NORMAL, "leader": LEADER},
-    (M, "bogged"): {"default": NORMAL, "leader": LEADER},
+    (M, "skeleton"): {"default": NORMAL, "leader": LEADER_SKELETON},
+    (M, "stray"): {"default": NORMAL, "leader": LEADER_SKELETON},
+    (M, "bogged"): {"default": NORMAL, "leader": LEADER_SKELETON},
 }
