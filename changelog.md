@@ -1,4 +1,4 @@
-# Upcoming
+# 4.15.0
 * Added Continents
   * A new world is recommended: in existing worlds only unexplored chunks change, leaving cliffs and cut-off oceans at the edge of the explored area
 * Removed Antique Atlas
