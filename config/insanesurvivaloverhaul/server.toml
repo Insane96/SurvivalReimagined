@@ -109,7 +109,7 @@
 	"Enable Critical rework" = true
 	#Players will deal reduced knockback if attacking with a non-weapon or spamming. Knockback reductions are defined via Data Packs with Item Definitions (the item_stats integrated data pack already does this)
 	"Enable Knockback" = true
-	#Adds a new attribute that deals bonus damage that bypasses armor
+	#Adds a new attribute that deals bonus damage that bypasses armor.
 	"Enable Piercing damage" = true
 	#This feature disables itself if Shields+ is installed
 	"Enable Shields" = true
@@ -185,7 +185,7 @@
 		# Range: 0.0 ~ 1.0
 		"Projectile knockback" = 0.7
 
-	#Adds a new attribute that deals bonus damage that bypasses armor
+	#Adds a new attribute that deals bonus damage that bypasses armor.
 	[Combat."Piercing damage"]
 		#Bonus Piercing Damage granted by the Armor Piercer enchantment, per level, per point of the weapon's Attack Damage. Default is 0.25 every 5 points of Attack Damage (0.05 per point), so weaker/faster weapons (e.g. hoes) get less bonus than a sword or axe.
 		# Default: 0.05

@@ -25,8 +25,8 @@
   * FWA 1.3.14 -> 1.3.15-patch.2
     * Better Cauldron, Composter and End Portal Frame animations
     * Fixed some modded doors and trapdoors missing faces while they move
-  * InsaneLib 2.5.9.0 -> 2.5.10.0
-  * InsaneSurvivalOverhaul 5.17.4.0 -> 5.18.1.0
+  * InsaneLib 2.5.9.0 -> 2.5.10.1
+  * InsaneSurvivalOverhaul 5.17.4.0 -> 5.18.1.1
     * Added Repair Kits for Leather, String, Feather, Phantom Membrane, Turtle Scute, Armadillo Scute, Breeze Rod, Prismarine Shard, Prismarine Crystals and Blaze Powder
     * Copper and Wooden Repair Kits are crafted with Flint instead of an Amethyst Shard
     * Fixed Repair Kits made from tags having odd names (e.g. "Ingots Iron Repair Kit")
