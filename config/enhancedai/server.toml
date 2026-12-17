@@ -300,6 +300,10 @@
 			# Default: 4.0
 			# Range: 0.0 ~ 12.0
 			"Explosion power" = 4.0
+			#Multiplier for the items dropped by the Angry Creeper's loot table. Decimal parts are a chance for one more item
+			# Default: 4.0
+			# Range: 0.0 ~ 64.0
+			"Drops multiplier" = 4.0
 
 [Drowned]
 	#Replaces the drowned swim up goal with a better one, allowing them to leap out of the water. Only entity types in the enhancedai:drowned/change_swim_up tag are affected by this feature.

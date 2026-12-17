@@ -17,6 +17,8 @@
     * Chests, Barrels and Furnaces are now taken out of Boats and Minecarts with a Hoe, instead of a Pickaxe or an Axe
     * Fixed taking a Chest out of a vehicle dropping a Furnace
   * Collective 8.98 -> 9.1
+  * Enhanced AI 4.3.8.1 -> 4.3.9.0
+    * Angry Creepers drop 4 times as much loot
   * Experience Tweaks 1.1.6.1 -> 1.1.7.0
     * Netherite Ingots repair 75% of the durability in the anvil instead of 50%
     * Anvil repairs in EMI show how much each material repairs and how many are needed below the recipe, instead of in a tooltip
@@ -38,6 +40,11 @@
   * MezzConfig 0.7.3 -> 0.7.4
   * Particle Rain 4.0.4 -> 4.0.5
     * Fixed rain streaks sliding through blocks and dripping indoors
+  * RuneEnchanting 1.6.9.0 -> 1.6.10.0
+    * Fire Protection has been merged into Environmental Protection, which now also reduces fire damage by 30%
+      * Items with Fire Protection now have Environmental Protection. Runes that are more than once on the same item (e.g. an item that had both) work only once: the other copies are greyed out, don't take Sockets and can always be removed in a Runic Table or with a Grindstone
+      * Nether structures' loot now has Environmental Protection among its Runes instead of Fire Protection
+    * Breach, Density and Wind Burst now show the Mace among the items they can be applied to
   * Snappy Blocks 0.0.94 -> 0.0.95
 
 # 4.14.0

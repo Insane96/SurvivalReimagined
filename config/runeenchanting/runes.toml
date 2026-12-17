@@ -220,11 +220,6 @@
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 	"Damage Reduction" = 0.3
 
-[fire_protection]
-	# Default: 0.3
-	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Damage Reduction" = 0.3
-
 [projectile_protection]
 	# Default: 0.3
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308

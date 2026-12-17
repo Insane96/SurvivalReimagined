@@ -68,7 +68,7 @@ VARIANTS = {
     },
     (M, "creeper"): {
         "default": (None, "An ordinary one."),
-        "angry": ("An Angry Creeper is named and gives off particles, and its explosion is much bigger.", "A rare Creeper named Angry Creeper."),
+        "angry": ("An Angry Creeper is named and gives off particles, its explosion is much bigger and it drops much more loot.", "A rare Creeper named Angry Creeper."),
         "charged": ("A Charged Creeper has been struck by lightning: it glows and its explosion is bigger.", "A Creeper struck by lightning."),
     },
 }
