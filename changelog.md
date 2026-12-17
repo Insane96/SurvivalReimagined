@@ -5,6 +5,8 @@
   * Antique Atlases disappear from existing worlds
 * Removed the spear advancement, as spears are disabled
 * Copper Horse Armor can be crafted with 6 Copper Ingots around 1 Wool, like the other Horse Armors
+* Field Guide and EMI info pages use the Void's names (Voidman, Void Pearl, Void City...), like the rest of the game, and the Corrupted End Crystal and Corrupted Ender Dragon are now Corrupted Void Crystal and Corrupted Dragon
+* Reworded a few Field Guide and EMI info pages to describe what things do; the Crate and Pipe pages now explain what they are for
 * Enhanced AI Leaders now always hold a weapon: zombies that spawn empty-handed get a sword, dagger, axe or tool, skeletons get one from the same weapons and tools instead of the bow and fight in melee
 * Updated Mods
   * Bits and Balance 2.5.11 -> 2.6.0

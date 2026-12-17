@@ -1,0 +1,7 @@
+{
+	"entity.progressivebosses.corrupted_end_crystal": "Corrupted Void Crystal",
+	"item.progressivebosses.corrupted_end_crystal": "Corrupted Void Crystal",
+	"entity.minecraft.ender_dragon.0": "Dragon",
+	"entity.minecraft.ender_dragon.4": "Corrupted Dragon",
+	"emi.info.progressivebosses.corrupted_end_crystal": "Placed like a Void Crystal. Respawning the Dragon with four of them on the Exit Portal summons the Corrupted Dragon, much stronger than the normal one. Mixing them with normal Void Crystals doesn't work: the respawn fails and the crystals drop."
+}

@@ -72,7 +72,7 @@ JOURNAL = {
         ],
     },
     "monsters": {
-        "name": "Stronger Monsters",
+        "name": "Monsters",
         "icon": "fieldguide:textures/gui/icons/zombie.png",
         "unlock": [f"{M}:{m}" for m in ["zombie", "husk", "drowned", "zombie_villager", "skeleton", "stray", "bogged",
                                          "creeper", "spider", "cave_spider", "parched"]],

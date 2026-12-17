@@ -1,5 +1,5 @@
 SHARED = {
-    "zombie.1": "Zombies come in different sizes. They climb ladders, sprint when close and bite back if you hit them without a weapon. Some lunge at you, some carry a Fishing Rod to pull you in or Ender Pearls to reach you, some pick up other mobs and throw them at you, and some ride other mobs. Leaders wear a black banner and armor, always hold a weapon or a tool, and call others to help.",
+    "zombie.1": "Zombies come in different sizes. They climb ladders, sprint when close and bite back if you hit them without a weapon. Some lunge at you, some carry a Fishing Rod to pull you in or Void Pearls to reach you, some pick up other mobs and throw them at you, and some ride other mobs. Leaders wear a black banner and armor, always hold a weapon or a tool, and call others to help.",
     "zombie.2": "They're better equipped under a full moon, under the open sky and deep underground. Some are miners that dig their way to you: in caves, more often the deeper you go, and a few outside on full moon nights.",
     "drowned.2": "They're better equipped under a full moon, under the open sky and deep underground.",
     "skeleton": "Skeletons shoot arrows from a long range and back away if you get close, but aren't very accurate. They wear armor more often under a full moon and deep underground, and they come in different sizes. They climb ladders, some ride other mobs and leaders, with a black banner and armor, fight up close with a weapon or a tool and call others to help.",
@@ -17,11 +17,11 @@ PAGES = {
     ], []),
     (M, "drowned"): (["Lives in oceans, rivers and Dripstone Caves. An underwater Zombie: some throw Tridents. It attacks during the day too and only starts burning in sunlight after a while. It jumps out of water, swims fast, grabs you to drag you underwater and steals your air when it hits. In oceans, half of them ride a Zombie Nautilus."], ["zombie.1", "drowned.2"]),
     (M, "enderman"): (["Lives almost everywhere, in all three dimensions. A tall, neutral monster that wanders around picking up and moving blocks. It attacks if you look at it, even from the side, unless you wear a Carved Pumpkin on your head. It teleports away from arrows, and water and rain hurt it. It climbs ladders, and if you attack it from where it can't reach, it teleports. It can also teleport other monsters next to you."], []),
-    (M, "endermite"): (["Sometimes comes out of a thrown Ender Pearl. Also found in Strongholds and in the spawners of some ruins. A tiny bug that bites, and Endermen attack it on sight. Catch it in a Cage."], []),
+    (M, "endermite"): (["Sometimes comes out of a thrown Void Pearl. Also found in Strongholds and in the spawners of some ruins. A tiny bug that bites, and Voidmen attack it on sight. Catch it in a Cage."], []),
     (M, "evoker"): (["Lives in Woodland Mansions and joins raids. An Illager spellcaster: it summons rows of biting fangs from the ground and calls Vexes, which die with it. It opens doors and slowly heals over time."], []),
     (M, "guardian"): (["Comes out of the trial spawners of Ocean Monuments, and also lives deep down in deep oceans: those are smaller and much weaker. A spiky fish that charges a laser beam at you, and its spikes hurt you when you hit it. It deals magic damage."], []),
     (M, "husk"): (["Lives in Deserts and is found in Desert Temples. A desert Zombie that doesn't burn in sunlight. In Deserts it can ride a Camel Husk, with a Parched behind it."], Z),
-    (M, "phantom"): (["Comes at night for players who are very tired and under the open sky, and these Phantoms only go after tired players, most often the most tired. It also lives in some Nether biomes and in the Shadowlands of the End, where it attacks anyone. It circles high in the sky and swoops down to bite, burns in sunlight and is scared of Cats. Comes in random sizes, some very big. Its hits slow you down more and more and make you fall slowly, and it grabs you and carries you up in the air until you hit it back."], []),
+    (M, "phantom"): (["Comes at night for players who are very tired and under the open sky, and these Phantoms only go after tired players, most often the most tired. It also lives in some Nether biomes and in the Shadowlands of the Void, where it attacks anyone. It circles high in the sky and swoops down to bite, burns in sunlight and is scared of Cats. Comes in random sizes, some very big. Its hits slow you down more and more and make you fall slowly, and it grabs you and carries you up in the air until you hit it back."], []),
     (M, "pillager"): (["Lives in Pillager Outposts and Woodland Mansions, and comes in patrols, led by a captain carrying a banner, and in raids. An Illager with a Crossbow: it shoots accurately from a long range, sometimes keeps its distance, opens doors and slowly heals over time."], []),
     (M, "ravager"): (["Comes with raids, and some are kept in Woodland Mansions. A huge beast that charges and headbutts, breaks leaves and crops in its way and roars to knock back everything around it. Other Illagers sometimes ride it. It slowly heals over time."], []),
     (M, "silverfish"): (["Hides in infested blocks in Strongholds and mountains, and comes from Stronghold spawners and Urns broken in caves. A small bug that bursts out when you break the block it's hiding in. When hurt, it wakes up many Silverfish hiding nearby. Catch it in a Cage."], []),
@@ -41,7 +41,7 @@ PAGES = {
 }
 
 HINTS = {
-    (M, "phantom"): "Comes at night for players who are very tired and under the open sky, and also lives in some Nether biomes and in the Shadowlands of the End.",
+    (M, "phantom"): "Comes at night for players who are very tired and under the open sky, and also lives in some Nether biomes and in the Shadowlands of the Void.",
     (M, "guardian"): "Comes out of the trial spawners of Ocean Monuments, and also lives deep down in deep oceans.",
     (M, "pillager"): "Lives in Pillager Outposts and Woodland Mansions, and comes in patrols and raids.",
     (M, "silverfish"): "Hides in infested blocks in Strongholds and mountains.",
@@ -63,7 +63,7 @@ MINER_OUTSIDE = ("A Miner holds a pickaxe in its other hand and digs through blo
 FISHER = ("A Fisher holds a Fishing Rod in its other hand and pulls you in or your equipment with it.", "One with a Fishing Rod in its other hand.")
 LEADER = ("A Leader wears a black banner on its head and a full set of armor, always holds a weapon or a tool, and calls other monsters to help when hurt.", "One with a black banner on its head.")
 LEADER_SKELETON = ("A Leader wears a black banner on its head and a full set of armor, fights up close with a weapon or a tool instead of a bow, and calls other monsters to help when hurt.", "One with a black banner on its head.")
-PEARLER = ("A Pearler holds Ender Pearls in its other hand and throws them to reach you.", "One with Ender Pearls in its other hand.")
+PEARLER = ("A Pearler holds Void Pearls in its other hand and throws them to reach you.", "One with Void Pearls in its other hand.")
 VARIANTS = {
     (M, "zombie"): {"default": NORMAL, "miner": MINER, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
     (M, "zombie_villager"): {"default": NORMAL, "miner": MINER, "fisher": FISHER, "pearler": PEARLER, "leader": LEADER},
