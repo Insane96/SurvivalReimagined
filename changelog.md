@@ -1,5 +1,6 @@
 # Upcoming
 * Increased Tropical Stew nutrition
+* Stools can now be colored from any color
 
 # 4.15.1
 * Removed Continents
