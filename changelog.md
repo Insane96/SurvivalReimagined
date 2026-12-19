@@ -2,6 +2,7 @@
 * Increased Tropical Stew nutrition
 * Stools can now be colored from any color
 * Leaders no longer panic when on fire
+* Fixed TNT and other blocks being duplicated with pistons, Tripwire Hooks being duplicated and huge mushrooms replacing blocks when growing
 
 # 4.15.1
 * Removed Continents
