@@ -1,3 +1,7 @@
+# Upcoming
+* Removed Continents
+  * In worlds created with it, unexplored chunks generate vanilla land again, leaving cliffs and cut-off oceans at the edge of the explored area
+
 # 4.15.0
 * Added Continents
   * A new world is recommended: in existing worlds only unexplored chunks change, leaving cliffs and cut-off oceans at the edge of the explored area
