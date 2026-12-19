@@ -35,6 +35,11 @@
             ]
         },
         {
+            "property": "enhancedai:change_data",
+            "data": "enhancedai:panic_on_fire/panic_on_fire",
+            "value": 0
+        },
+        {
             "property": "presets",
             "mode": "before",
             "presets": [

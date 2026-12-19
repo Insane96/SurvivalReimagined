@@ -1,6 +1,7 @@
 # Upcoming
 * Increased Tropical Stew nutrition
 * Stools can now be colored from any color
+* Leaders no longer panic when on fire
 
 # 4.15.1
 * Removed Continents
