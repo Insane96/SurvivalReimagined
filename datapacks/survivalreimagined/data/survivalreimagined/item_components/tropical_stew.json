@@ -2,7 +2,7 @@
     "item": "ecologics:tropical_stew",
     "merge_components": {
         "minecraft:food": {
-            "nutrition": 5,
+            "nutrition": 6,
             "saturation": 6
         }
     }

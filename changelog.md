@@ -1,3 +1,6 @@
+# Upcoming
+* Increased Tropical Stew nutrition
+
 # 4.15.1
 * Removed Continents
   * In worlds created with it, unexplored chunks generate vanilla land again, leaving cliffs and cut-off oceans at the edge of the explored area
