@@ -1,4 +1,4 @@
-# Upcoming
+# 4.15.1
 * Removed Continents
   * In worlds created with it, unexplored chunks generate vanilla land again, leaving cliffs and cut-off oceans at the edge of the explored area
 * 1 block in the Nether is now 3 blocks in the Overworld (was 2)
