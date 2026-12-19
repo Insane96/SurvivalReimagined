@@ -1,6 +1,8 @@
 # Upcoming
 * Removed Continents
   * In worlds created with it, unexplored chunks generate vanilla land again, leaving cliffs and cut-off oceans at the edge of the explored area
+* 1 block in the Nether is now 3 blocks in the Overworld (was 2)
+  * In existing worlds, Nether Portals built before may now lead to different places
 * Updated Mods
   * Ambient Sounds 6.3.12 -> 6.4.0
     * Sulfur Caves have their own ambient sound
@@ -17,6 +19,8 @@
   * Field Guide 1.27.3 -> 1.27.6
   * FWA 1.3.15-patch.2 -> 1.3.17
     * Fixed some visual glitches in block animations
+  * InsaneSurvivalOverhaul 5.18.1.1 -> 5.18.2.0
+    * Daggers are held by the handle again
   * MezzConfig 0.7.4 -> 0.7.5
   * Snappy Blocks 0.0.95 -> 0.0.96
   * Supplementaries 4.1.6 -> 4.1.7
