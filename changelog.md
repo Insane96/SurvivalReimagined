@@ -1,6 +1,27 @@
 # Upcoming
 * Removed Continents
   * In worlds created with it, unexplored chunks generate vanilla land again, leaving cliffs and cut-off oceans at the edge of the explored area
+* Updated Mods
+  * Ambient Sounds 6.3.12 -> 6.4.0
+    * Sulfur Caves have their own ambient sound
+    * Jungles no longer play the kookaburra call
+  * Amendments 2.3.6 -> 2.3.7
+    * Mobs that despawn now only drop the items they picked up, not the equipment they spawned with
+  * Arrow In The Knee 1.2.2 -> 1.3.0
+    * Arrows stuck in big mobs, like Ghasts, are no longer drawn bigger
+  * Boatload 6.1.3 -> 6.1.4
+    * Fixed an error when naming Boats with Chests
+  * Collective 9.1 -> 9.3
+  * CreativeCore 2.13.58 -> 2.13.59
+  * Cupboard 4.2 -> 4.4
+  * Field Guide 1.27.3 -> 1.27.6
+  * FWA 1.3.15-patch.2 -> 1.3.17
+    * Fixed some visual glitches in block animations
+  * MezzConfig 0.7.4 -> 0.7.5
+  * Snappy Blocks 0.0.95 -> 0.0.96
+  * Supplementaries 4.1.6 -> 4.1.7
+  * Weaker Spiderwebs 4.0 -> 4.1
+    * Cobwebs now also break when you are only partly inside them
 
 # 4.15.0
 * Added Continents
