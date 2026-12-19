@@ -3,6 +3,7 @@
   * In worlds created with it, unexplored chunks generate vanilla land again, leaving cliffs and cut-off oceans at the edge of the explored area
 * 1 block in the Nether is now 3 blocks in the Overworld (was 2)
   * In existing worlds, Nether Portals built before may now lead to different places
+  * The "Subspace Bubble" advancement now requires travelling 3 km in the Overworld instead of 7 km
 * Updated Mods
   * Ambient Sounds 6.3.12 -> 6.4.0
     * Sulfur Caves have their own ambient sound
