@@ -67,7 +67,7 @@ JOURNAL = {
         "hint": "Get tired to unlock this page.",
         "texts": [
             "You get tired by doing tiring things, like running, jumping, swimming, fighting and mining. You can only sleep once you're tired, and then you can sleep during the day too. The more tired you are, the longer you sleep.",
-            "Tired, you start hearing monsters and footsteps that aren't there. Very tired, you move and attack more slowly, and Phantoms come hunting you.",
+            "Tired, you start hearing monsters and footsteps that aren't there. Very tired, you move and attack more slowly, and Phantoms come hunting you: the more tired you are, the more often they come, the more of them and the bigger.",
             "Cookies and a few other sweet foods give Energy Boost, which slowly makes you less tired.",
         ],
     },

@@ -3,6 +3,17 @@
 * Stools can now be colored from any color
 * Leaders no longer panic when on fire
 * Fixed TNT and other blocks being duplicated with pistons, Tripwire Hooks being duplicated and huge mushrooms replacing blocks when growing
+* Updated Mods
+  * Ambient Sounds 6.4.0 -> 6.4.1
+    * Fixed a crash when entering the Nether
+  * Collective 9.3 -> 9.5
+  * Every Compat 2.11.64 -> 2.11.65
+  * InsaneSurvivalOverhaul 5.18.2.0 -> 5.18.4.0
+    * Phantoms that come for tired players are reworked: the more tired you are past Tired I, the more likely they come (always from Tired V), the more of them and the more likely they are bigger
+    * Golden tools and weapons have less durability (64, Axe 51), and so does Golden Armor (Helmet / Chestplate / Leggings / Boots 33 / 48 / 45 / 39)
+    * Renamed the Tired X advancement to "Go TF to sleep"
+  * MezzConfig 0.7.5 -> 0.7.6
+  * Supplementaries 4.1.7 -> 4.1.8
 
 # 4.15.1
 * Removed Continents
