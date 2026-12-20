@@ -8,7 +8,7 @@
     * Fixed a crash when entering the Nether
   * Collective 9.3 -> 9.5
   * Every Compat 2.11.64 -> 2.11.65
-  * InsaneSurvivalOverhaul 5.18.2.0 -> 5.18.4.0
+  * InsaneSurvivalOverhaul 5.18.2.0 -> 5.18.4.1
     * Phantoms that come for tired players are reworked: the more tired you are past Tired I, the more likely they come (always from Tired V), the more of them and the more likely they are bigger
     * Golden tools and weapons have less durability (64, Axe 51), and so does Golden Armor (Helmet / Chestplate / Leggings / Boots 33 / 48 / 45 / 39)
     * Renamed the Tired X advancement to "Go TF to sleep"
