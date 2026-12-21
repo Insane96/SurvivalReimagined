@@ -1,4 +1,4 @@
-# Upcoming
+# 4.16.0
 * Increased Tropical Stew nutrition
 * Stools can now be colored from any color
 * Leaders no longer panic when on fire
