@@ -7,6 +7,11 @@
 * Fixed TNT and other blocks being duplicated with pistons, Tripwire Hooks being duplicated and huge mushrooms replacing blocks when growing
 * Cranks can now be broken faster with a Pickaxe and Item Shelves with an Axe
 * Removed Spawners from Philip's Ruins' surface ruins exposed to sunlight, including the ones with stronger glowing Zombies
+* Cheaper wooden Trapdoors: 4 Planks (2x2) now make 8 (was 6 Planks for 2)
+  * They burn for less in Furnaces
+* The Crafting Table is now crafted with 4 wooden slabs, of any wood
+* Iron Bars are now crafted with Iron Nuggets instead of Iron Ingots, giving 2
+* Shingles are now crafted with 3 Terracotta in a row, giving 3
 * Updated Mods
   * Ambient Sounds 6.4.0 -> 6.4.1
     * Fixed a crash when entering the Nether

@@ -1,0 +1,10 @@
+{
+  "values": {
+    "#minecraft:wooden_trapdoors": {
+      "burn_time": 100
+    }
+  },
+  "remove": [
+    "#minecraft:non_flammable_wood"
+  ]
+}
