@@ -1,3 +1,6 @@
+# Upcoming
+* Obsidian Pressure Plates now need Redstone, like the others, and are crafted 2 at a time
+
 # 4.16.0
 * Increased Tropical Stew nutrition
 * Stools can now be colored from any color
