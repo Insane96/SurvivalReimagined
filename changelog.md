@@ -9,13 +9,27 @@
 * Updated Mods
   * Ambient Sounds 6.4.0 -> 6.4.1
     * Fixed a crash when entering the Nether
+  * Carry On 2.2.6.13 -> 2.2.7
+    * Taking any damage (falls and fire included) now makes you drop the block you're carrying, attacking no longer does
+    * A dropped block with no space to be placed becomes an item instead of replacing another block
+    * Blocks like stairs are placed according to where you click
+    * Carried blocks are shown as they are (e.g. unlit Campfires no longer look lit), and Brewing Stands are no longer invisible
+    * Fixed carried blocks being lost when placed outside the build height
+    * Fixed the hotbar selection jumping back after pressing Shift + number
   * Collective 9.3 -> 9.5
+  * Enhanced AI 4.3.9.0 -> 4.3.9.1
+    * Fixed a rare server crash with dying Creepers
   * Every Compat 2.11.64 -> 2.11.65
   * InsaneSurvivalOverhaul 5.18.2.0 -> 5.18.4.1
     * Phantoms that come for tired players are reworked: the more tired you are past Tired I, the more likely they come (always from Tired V), the more of them and the more likely they are bigger
     * Golden tools and weapons have less durability (64, Axe 51), and so does Golden Armor (Helmet / Chestplate / Leggings / Boots 33 / 48 / 45 / 39)
     * Renamed the Tired X advancement to "Go TF to sleep"
   * MezzConfig 0.7.5 -> 0.7.6
+  * Moog's Nether Structures 3.2.1 -> 3.2.2
+  * RuneEnchanting 1.6.10.0 -> 1.6.11.0
+    * Protection runes have been reworked: each one now divides the damage by 1.7 (Feather Falling by 4) for each piece of equipment that has it, with no cap (from -30% each, Feather Falling -75%, up to -80% combined)
+      * E.g. with Melee Protection on 1 / 2 / 3 / 4 pieces you take 59% / 35% / 20% / 12% of the damage
+      * When more protection runes reduce the same damage (e.g. Environmental and Projectile Protection against fireballs), only the strongest one counts
   * Supplementaries 4.1.7 -> 4.1.8
 
 # 4.15.1
