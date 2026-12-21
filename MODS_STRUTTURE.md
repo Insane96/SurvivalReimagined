@@ -275,6 +275,7 @@ Trovato bottino da endgame (spada di diamante, mele dorate...) su strutture "bas
 - **Loot riequilibrato**: 22 pezzi di Field Stone Ruins/Pumpkin Ruins (+1 di Ancient Ruins) spostati da `level_three_ruins_loot` a loot table di fascia bassa coerente.
 - **Nomi di debug rimossi**: 287 `CustomName` (es. "Level Three Ruins loot") tolti da 107 file `.nbt` — le casse ora mostrano il titolo normale.
 - **`level_one_ruins_loot`**: rimossi elmo/vanga di ferro e forbici.
+- **Spawner a cielo aperto rimossi**: 18 spawner in 17 pezzi (Level One Ruins 15 e 17-22; Level Two Ruins 3, 4, 6, `ruins_house_with_tree` e `ancient_ruin18_spawner`; Level Three Ruins 8, 9 e `level_three_ruins1`; Field Stone Ruins 4 e 6) sostituiti con il blocco circostante. Molti generavano zombie glowing potenziati in un raggio di 20 blocchi. Restano quelli al chiuso: `level_ruin_three11`, la torre `level_three_ruins4`, Rare Ruin, Ancient Crypt, i manieri di Structory e il suo tempio nella giungla (`temple/temple_ruin`: niente tetto, ma coperto dalle foglie).
 
 Non toccate: le 6 loot table mancanti (casse vuote in Bone/Sculk Dungeon, Nether Dungeon/Ruin, End Ruins, Badlands) e lo squilibrio Ocean Ruins/Ocean Fortress.
 

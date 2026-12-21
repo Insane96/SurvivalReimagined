@@ -6,6 +6,7 @@
 * Ropes no longer break when hit by arrows
 * Fixed TNT and other blocks being duplicated with pistons, Tripwire Hooks being duplicated and huge mushrooms replacing blocks when growing
 * Cranks can now be broken faster with a Pickaxe and Item Shelves with an Axe
+* Removed Spawners from Philip's Ruins' surface ruins exposed to sunlight, including the ones with stronger glowing Zombies
 * Updated Mods
   * Ambient Sounds 6.4.0 -> 6.4.1
     * Fixed a crash when entering the Nether
