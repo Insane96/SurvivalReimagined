@@ -17,7 +17,7 @@
 [Animals]
 	#Animals age, changing size. Elders are slower and, if enabled, die of old age. Configurable via livestock data. Adult sheep drop double wool and elder sheep 30% more. With the Livestock data pack enabled, the same applies to the loot of adults and elders.
 	"Enable Aging" = true
-	#Slower egg laying and wool regrowth, cooldown on milking (and stewing) and changed chance for chickens from eggs. Configurable via livestock data.
+	#Slower egg laying (even slower when many chickens are nearby) and wool regrowth, cooldown on milking (and stewing) and changed chance for chickens from eggs. Configurable via livestock data.
 	"Enable Animal products" = true
 	#Slower breeding, breeding can fail, twins, and animals that fall in love on their own. Configurable via livestock data.
 	"Enable Breeding" = true
@@ -40,7 +40,7 @@
 		#If fed a poisonous potato, animals will stop aging.
 		"Stop aging with poisonous potato" = false
 
-	#Slower egg laying and wool regrowth, cooldown on milking (and stewing) and changed chance for chickens from eggs. Configurable via livestock data.
+	#Slower egg laying (even slower when many chickens are nearby) and wool regrowth, cooldown on milking (and stewing) and changed chance for chickens from eggs. Configurable via livestock data.
 	[Animals."Animal products"]
 		#Changes the chance for a chicken to come out from an egg (1 in this value). Vanilla is 8
 		# Default: 8
@@ -50,6 +50,14 @@
 		# Default: 1200
 		# Range: > 0
 		"Fluid cooldown" = 1200
+		#Blocks around the chicken in which mobs of the same type are counted to slow down egg laying.
+		# Default: 16.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		"Egg laying crowd range" = 16.0
+		#Number of mobs of the same type in the area (itself included) above which egg laying slows down, so that the area never lays more eggs than this many mobs would (e.g. with 5, 10 chickens lay eggs half as fast).
+		# Default: 5
+		# Range: > 1
+		"Egg laying crowd start" = 5
 
 	#Slower breeding, breeding can fail, twins, and animals that fall in love on their own. Configurable via livestock data.
 	[Animals.Breeding]
@@ -630,6 +638,8 @@
 	"Enable World immune items" = true
 	#Items about to despawn blink during their last 10 seconds, faster and faster as despawn approaches.
 	"Enable Despawning items blink" = true
+	#Lodestone Compasses can be cloned by crafting them with blank Compasses, like maps.
+	"Enable Lodestone compass cloning" = true
 
 	#Wooden items have bonuses when used in sunlight.
 	[Items."Ecologic wood"]
@@ -1714,6 +1724,8 @@
 	"Enable Piston physics exploits fix" = true
 	#Various changes to Note Blocks
 	"Enable Note blocks" = true
+	#Slabs and stairs can be crafted in the inventory: 2 blocks side by side make 4 slabs, 3 blocks in a corner make 3 stairs. Replaces the recipes of every slab and stairs with the vanilla shape, from data packs and other mods too. A recipe is left as is if something else is already crafted that way (written in the log). Changes apply on the next /reload.
+	"Enable Compact slabs and stairs" = true
 
 	#Various changes to Cacti
 	[Blocks.Cacti]

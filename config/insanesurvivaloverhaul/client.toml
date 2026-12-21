@@ -37,8 +37,6 @@
 	"Enable Sounds & Music" = true
 	#Enchantment and effect levels without a translation (vanilla only has up to X) are shown as roman numerals instead of the raw translation key. Effects above level X also show their level in the inventory.
 	"Enable Boundless levels" = true
-	#Pressing Enter while a command suggestion is highlighted applies it instead of sending the command.
-	"Enable Enter selects suggestion" = true
 	#Moves the hotbar up (like bedrock edition). Other mods' GUI elements should work flawlessly if registered correctly and using the correct fields
 	"Enable Floaty hotbar" = true
 	#The player in the inventory keeps following the cursor even when it's outside the game window.

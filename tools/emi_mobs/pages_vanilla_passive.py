@@ -24,9 +24,9 @@ PAGES = {
     (M, "camel"): (["Lives in Deserts. Put a Saddle on it to ride it: it carries two players, is tall enough to keep you out of reach of many monsters and can dash forward. A Chest can be put on it."], ["food", "breeds_alone", "lifespan.very_long"]),
     (M, "cat"): (["Shows up in villages built by players, when they have enough beds, and a black Cat lives in Swamp Huts. Tamed Cats follow you, sit on beds and chests, scare away Creepers and Phantoms, and sometimes bring you a gift when you wake up. Cats slowly heal over time. Once tamed, you can catch it in a Cage."], ["food", "breeds_alone"]),
     (M, "chicken"): ([
-        "Lives in plains, forests, taigas, jungles, savannas and Swamps. It lays eggs, and a thrown Egg sometimes hatches a chick. It flaps its wings to fall slowly.",
-        "Only Melon, Pumpkin and Torchflower Seeds feed and breed it: other seeds just make it follow you. Right-click one with an empty hand to carry it on your head: it slows your falls, but also your walking. Catch it in a Cage.",
-    ], ["breeds", "lifespan.short"]),
+        "Lives in plains, forests, taigas, jungles, savannas and Swamps. It lays Eggs, and a thrown Egg sometimes hatches a chick: it's the only way to get more Chickens, as they can't be bred. It flaps its wings to fall slowly.",
+        "Feed it Melon, Pumpkin or Torchflower Seeds to make it lay Eggs faster for a while: other seeds just make it follow you. With many Chickens nearby it lays Eggs more slowly. Right-click one with an empty hand to carry it on your head: it slows your falls, but also your walking. Catch it in a Cage.",
+    ], ["lifespan.short"]),
     (M, "cod"): (["Lives in temperate and cold oceans. It swims in schools and comes in random sizes. Catch it with a Water Bucket."], []),
     (M, "cow"): (["Lives in plains, forests, taigas, jungles, savannas and Swamps. Milk it with a Bucket, but only once in a while. Catch a baby in a Cage."], ["food", "breeds_alone", "lifespan.long"]),
     (M, "dolphin"): (["Lives in temperate and warm oceans. Dolphins play around boats and swimming players, and swimming next to one makes you faster. Feed one a fish and it leads you to a nearby treasure. They need to come up for air."], []),

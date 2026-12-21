@@ -13,7 +13,7 @@
 # Field Guide never rescans mobs already discovered, so in existing worlds those pages unlock on a kill or a new mob.
 # Sources:
 # - Breeding and Aging: ISO's Breeding, Well fed and Aging features (config/insanesurvivaloverhaul/server.toml) and its
-#   prevent_breeding tag (Cows, Pigs, Sheep... fall in love on their own; Chickens are bred by hand). Aging: young
+#   prevent_breeding tag (Cows, Pigs, Sheep... fall in love on their own; Chickens are in it too, but never do: they only hatch from Eggs). Aging: young
 #   animals are small, adults bigger, elders back to normal size and slower; `Die of old age` is false, so elders stay
 #   elders (the lifespan tags only set how fast they get there). Adults drop double, elders 30% more (livestock_drops_*).
 #   Golden Dandelion: Tiny Takeover Backport. Fail chance and twins hook BabyEntitySpawnEvent, which egg layers and

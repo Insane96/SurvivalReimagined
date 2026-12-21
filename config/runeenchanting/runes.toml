@@ -216,24 +216,28 @@
 	"Arrow Spread" = 10.0
 
 [blast_protection]
-	# Default: 0.3
-	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Damage Reduction" = 0.3
+	#Damage taken is divided by this for each equipped item with the rune, with no cap (e.g. 1.7: 1 rune = 59% of the damage, 2 = 35%, 3 = 20%). If more protection runes reduce the same damage, only the strongest counts
+	# Default: 1.7
+	# Range: 1.0 ~ 1.7976931348623157E308
+	"Damage Divisor" = 1.7
 
 [projectile_protection]
-	# Default: 0.3
-	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Damage Reduction" = 0.3
+	#Damage taken is divided by this for each equipped item with the rune, with no cap (e.g. 1.7: 1 rune = 59% of the damage, 2 = 35%, 3 = 20%). If more protection runes reduce the same damage, only the strongest counts
+	# Default: 1.7
+	# Range: 1.0 ~ 1.7976931348623157E308
+	"Damage Divisor" = 1.7
 
 [melee_protection]
-	# Default: 0.3
-	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Damage Reduction" = 0.3
+	#Damage taken is divided by this for each equipped item with the rune, with no cap (e.g. 1.7: 1 rune = 59% of the damage, 2 = 35%, 3 = 20%). If more protection runes reduce the same damage, only the strongest counts
+	# Default: 1.7
+	# Range: 1.0 ~ 1.7976931348623157E308
+	"Damage Divisor" = 1.7
 
 [magic_protection]
-	# Default: 0.3
-	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Damage Reduction" = 0.3
+	#Damage taken is divided by this for each equipped item with the rune, with no cap (e.g. 1.7: 1 rune = 59% of the damage, 2 = 35%, 3 = 20%). If more protection runes reduce the same damage, only the strongest counts
+	# Default: 1.7
+	# Range: 1.0 ~ 1.7976931348623157E308
+	"Damage Divisor" = 1.7
 
 [healthy]
 	# Default: 2.0
@@ -327,9 +331,10 @@
 	"Max Bonus Movement Speed" = 0.5
 
 [feather_falling]
-	# Default: 0.75
-	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Damage Reduction" = 0.75
+	#Damage taken is divided by this for each equipped item with the rune, with no cap (e.g. 1.7: 1 rune = 59% of the damage, 2 = 35%, 3 = 20%). If more protection runes reduce the same damage, only the strongest counts
+	# Default: 4.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	"Damage Divisor" = 4.0
 
 [depth_strider]
 	# Default: 0.75
@@ -785,6 +790,7 @@
 	"Knockback Multiplier" = 1.5
 
 [environmental_protection]
-	# Default: 0.3
-	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Damage Reduction" = 0.3
+	#Damage taken is divided by this for each equipped item with the rune, with no cap (e.g. 1.7: 1 rune = 59% of the damage, 2 = 35%, 3 = 20%). If more protection runes reduce the same damage, only the strongest counts
+	# Default: 1.7
+	# Range: 1.0 ~ 1.7976931348623157E308
+	"Damage Divisor" = 1.7

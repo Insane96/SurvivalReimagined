@@ -12,6 +12,8 @@
 * The Crafting Table is now crafted with 4 wooden slabs, of any wood
 * Iron Bars are now crafted with Iron Nuggets instead of Iron Ingots, giving 2
 * Shingles are now crafted with 3 Terracotta in a row, giving 3
+* Pale Moss Carpets are now crafted with 3 Pale Moss Blocks in a row, giving 12 (was 2 for 3), like Moss Carpets
+* Removed the "Two by Two" advancement, as most animals can't be bred by hand
 * Updated Mods
   * Ambient Sounds 6.4.0 -> 6.4.1
     * Fixed a crash when entering the Nether
@@ -26,10 +28,19 @@
   * Enhanced AI 4.3.9.0 -> 4.3.9.1
     * Fixed a rare server crash with dying Creepers
   * Every Compat 2.11.64 -> 2.11.65
-  * InsaneSurvivalOverhaul 5.18.2.0 -> 5.18.4.1
+  * InsaneSurvivalOverhaul 5.18.2.0 -> 5.18.6.0
+    * Slabs and stairs can now be crafted in the inventory, mods' ones included: 2 blocks side by side make 4 slabs, 3 blocks in a corner make 3 stairs (was 6 blocks for 4)
+    * Carpets and Moss Carpets are now crafted with 3 blocks in a row, giving 12 (was 2 blocks for 8)
+    * 3 Snow Blocks now make 12 layers of Snow (was 6)
+    * Chickens can no longer be bred, new ones only hatch from Eggs
+      * Feeding them now makes them lay Eggs faster for a while
+      * They lay Eggs slower when there are more than 5 Chickens nearby
+    * Lodestone Compasses can now be cloned by crafting them with blank Compasses, like maps
     * Phantoms that come for tired players are reworked: the more tired you are past Tired I, the more likely they come (always from Tired V), the more of them and the more likely they are bigger
     * Golden tools and weapons have less durability (64, Axe 51), and so does Golden Armor (Helmet / Chestplate / Leggings / Boots 33 / 48 / 45 / 39)
     * Renamed the Tired X advancement to "Go TF to sleep"
+    * Repairing an item with Repair Kits now plays a sound
+    * Pressing Enter no longer applies the highlighted command suggestion
   * MezzConfig 0.7.5 -> 0.7.6
   * Moog's Nether Structures 3.2.1 -> 3.2.2
   * RuneEnchanting 1.6.10.0 -> 1.6.11.0
