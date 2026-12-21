@@ -5,6 +5,7 @@
 * Drowned no longer grab players to drag them underwater
 * Ropes no longer break when hit by arrows
 * Fixed TNT and other blocks being duplicated with pistons, Tripwire Hooks being duplicated and huge mushrooms replacing blocks when growing
+* Cranks can now be broken faster with a Pickaxe and Item Shelves with an Axe
 * Updated Mods
   * Ambient Sounds 6.4.0 -> 6.4.1
     * Fixed a crash when entering the Nether
