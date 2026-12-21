@@ -1,5 +1,7 @@
 # Upcoming
 * Obsidian Pressure Plates now need Redstone, like the others, and are crafted 2 at a time
+* Fixed Saddles, Leads and Lodestones having two identical recipes
+* Bundles can no longer be crafted with Leather, only with Cloth
 
 # 4.16.0
 * Increased Tropical Stew nutrition

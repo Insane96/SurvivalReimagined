@@ -9,7 +9,7 @@
 	inverted_bundle_controls = false
 	#apply the modern recipe for bundles
 	#Allowed Values: APPEND, REPLACE, IGNORE
-	bundle_recipe = "APPEND"
+	bundle_recipe = "IGNORE"
 
 ["The Garden Awakens"]
 	#allow Resin to be obtained from Creaking Hearts
@@ -30,10 +30,10 @@
 	do_creaking_hearts_work_on_day = false
 	#apply the modern recipe for leads
 	#Allowed Values: APPEND, REPLACE, IGNORE
-	lead_recipe = "APPEND"
+	lead_recipe = "IGNORE"
 	#apply the modern recipe for saddles
 	#Allowed Values: APPEND, REPLACE, IGNORE
-	saddle_recipe = "APPEND"
+	saddle_recipe = "IGNORE"
 
 ["Spring to Life"]
 	#allow Bushes to generate
@@ -70,7 +70,7 @@
 	cactus_flower_spawn_chance = 0.25
 	#apply the modern recipe for lodestones
 	#Allowed Values: APPEND, REPLACE, IGNORE
-	lodestone_recipe = "APPEND"
+	lodestone_recipe = "IGNORE"
 
 ["Chase the Skies"]
 	#allow Dried Ghasts to be obtainable through Nether Fossils and Piglin bartering
