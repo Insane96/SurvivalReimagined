@@ -3,6 +3,7 @@
 * Stools can now be colored from any color
 * Leaders no longer panic when on fire
 * Drowned no longer grab players to drag them underwater
+* Ropes no longer break when hit by arrows
 * Fixed TNT and other blocks being duplicated with pistons, Tripwire Hooks being duplicated and huge mushrooms replacing blocks when growing
 * Updated Mods
   * Ambient Sounds 6.4.0 -> 6.4.1

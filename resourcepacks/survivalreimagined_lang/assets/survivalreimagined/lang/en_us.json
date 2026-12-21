@@ -98,7 +98,7 @@
 	"emi.info.supplementaries.iron_gate": "A sturdier Fence Gate that connects visually to the gates above and below it.",
 	"emi.info.supplementaries.rope.1": "Place it under a ceiling, on fences or walls or next to other Ropes; like Scaffolding, it only reaches so far horizontally. Vertical Ropes are climbable and stop fall damage; horizontal ones can be walked on, slowly.",
 	"emi.info.supplementaries.rope.2": "Place a Rope against a vertical one to extend it down, pushing the block at its end; sneak right-click with an empty hand to pull it up, lifting that block (great for wells). Shears remove the bottom connection.",
-	"emi.info.supplementaries.rope.3": "Burns quickly and breaks when hit by projectiles, along with the Ropes it supports.",
+	"emi.info.supplementaries.rope.3": "Burns quickly.",
 	"emi.info.supplementaries.flint_block": "Pushed by a Piston against an iron-like block (or vice versa), it makes sparks that set nearby flammable blocks on fire. Walking on it with Iron Boots does the same.",
 	"emi.info.supplementaries.feather_block": "Extremely fluffy: you sink slowly into it and take no fall damage.",
 	"emi.info.supplementaries.doormat": "Holds a few lines of text, and cats like to sit on it. Sneak right-click one of its sides to hide an item under it.",
