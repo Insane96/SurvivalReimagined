@@ -193,7 +193,6 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - EAI Biting mobs: morde se colpito senza un'arma
 - EAI Climbing: sale le scale a pioli
 - EAI Drowned attack during day: attacca anche di giorno
-- EAI Drowning targets: afferra i bersagli e li porta sott'acqua
 - EAI Fisher mobs: a volte ha una canna da pesca e ti tira a sé
 - EAI Jump: salta sul posto se sei poco più in alto
 - EAI Leaders: alcuni sono leader e chiamano rinforzi; nel pack hanno stendardo nero e armatura (preset MPR `survivalreimagined:leaders`)
@@ -209,7 +208,7 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - Enhanced AI (MPR `drowned_trident_nerf`): il Tridente lanciato dai Drowned fa metà danno
 - Enhanced AI (MPR `fuck_baby_zombies`): niente Zombie bambini: tutti spawnano adulti (vale per tutto `#minecraft:zombies`)
 - Vanilla Backport `zombie_nautilus_spawn_chance` 0.5: metà dei Drowned negli oceani spawna in groppa a uno Zombie Nautilus
-- **OFF**: Shielding (`Chance to equip` 0); Miner mobs da config (`Miner chance` 0); per gli zombie lo attiva MPR (vedi sotto); Parkour (feature spenta)
+- **OFF**: Shielding (`Chance to equip` 0); Miner mobs da config (`Miner chance` 0); per gli zombie lo attiva MPR (vedi sotto); Parkour (feature spenta); Drowning targets (feature spenta)
 
 ### Elder Guardian (`minecraft:elder_guardian`)  · D S T X
 - **Dove (biomi)**: —

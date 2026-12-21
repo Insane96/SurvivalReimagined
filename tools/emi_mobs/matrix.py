@@ -42,7 +42,7 @@ T = {  # tag -> (source, italian text); "OFF" source = present but neutralized
  "enhancedai:drowned/change_swim_up": ("EAI Better drowned swim up", "salta fuori dall'acqua"),
  "enhancedai:drowned/attack_during_day": ("EAI Drowned attack during day", "attacca anche di giorno"),
  "enhancedai:drowned/sun_resistant": ("EAI Sun resistant drowned", "brucia al sole solo dopo un po'"),
- "enhancedai:mobs/drowning_targets": ("EAI Drowning targets", "afferra i bersagli e li porta sott'acqua"),
+ "enhancedai:mobs/drowning_targets": ("OFF", "Drowning targets (feature spenta)"),
  "enhancedai:mobs/air_stealer": ("EAI Air steal", "ruba aria colpendo"),
  "enhancedai:mobs/biting_mobs/can_bite": ("EAI Biting mobs", "morde se colpito senza un'arma"),
  "enhancedai:mobs/can_flee": ("EAI Flee target", "a volte si tiene a distanza"),
