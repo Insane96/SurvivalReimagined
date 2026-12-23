@@ -4,6 +4,34 @@
 * Bundles can no longer be crafted with Leather, only with Cloth
 * Gold Bars, Gold Doors and Gold Trapdoors can now be recycled in the Blast Furnace
 * Removed Supplementaries' Gold Bars, a copy of Quark's (the ones found in Nether Fortresses)
+* Updated Mods
+  * Carry On 2.2.7 -> 2.2.8
+  * Collective 9.5 -> 9.7
+  * FWA 1.3.17 -> 1.3.19
+  * Having a Blast 0.2.18 -> 1.0.0
+  * InsaneSurvivalOverhaul 5.18.6.0 -> 5.18.8.0
+    * Removed the Glow Block, Lodestones can glow instead
+      * Use Glow Berries on a Lodestone to make it glow: it's outlined through walls like glowing mobs, even from far away
+      * It keeps glowing when broken, a Water Bottle washes the glow off
+      * Looking at a glowing Lodestone still shows on which axes you're aligned with it
+      * Glow Blocks already in the world become glowing Lodestones
+    * Nether Pouches are now immune to fire and lava when dropped
+    * Blocks in the Nether are faster to break (hardness x1.25 instead of x1.5)
+    * Blocks can now be used while holding a broken item (e.g. opening chests), instead of using the item in the off hand
+    * The Firestarter now breaks when it runs out of durability, instead of staying broken at 1 durability
+    * The mod's EMI info pages can now all be hidden from its client config
+    * Fixed Bone Meal never growing the upper half of Flax
+    * Fixed the half absorption icon of mounts being shown on the wrong side
+  * ModernFix 5.28.0 -> 5.29.0
+  * Moonlight 3.9.6 -> 3.9.7
+  * RuneEnchanting 1.6.11.0 -> 1.6.12.0
+    * Lowered Vibration Detection range (16 -> 12 blocks)
+    * Fire Guardian cooldown increased (45s -> 90s)
+      * The cooldown is now shown as a Fire Guardian Cooldown effect, that can't be removed with milk. It's on the wearer instead of the item, so changing chestplate no longer resets it
+    * Explosive and Curse of Explosion now give the Primed effect, showing how long until the entity explodes. It can't be removed with milk
+    * Runes no longer work in spectator mode (e.g. Vibration Detection, Magnetic, Double Jump)
+  * Snappy Blocks 0.0.96 -> 1.0.1
+    * Fixed blocks slightly changing color or brightness while being placed or broken, e.g. plants at biome borders, stairs and walls in corners
 
 # 4.16.0
 * Increased Tropical Stew nutrition

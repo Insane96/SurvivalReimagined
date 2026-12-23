@@ -55,6 +55,8 @@
 	"Enable Uncap menu FPS" = false
 	#Formats the player chat messages. Applied on your client only.
 	"Enable Chat formatting" = true
+	#EMI shows info pages about the mod's items, blocks and mechanics. Disable to hide all of them. Changes apply when joining a world or reloading resources (F3+T).
+	"Enable EMI info pages" = true
 
 	#Changes to sounds and music. Disabling this feature requires a Minecraft restart.
 	[Misc."Sounds & Music"]

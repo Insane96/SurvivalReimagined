@@ -862,8 +862,6 @@
 	"Enable Conduit" = true
 	#Nausea makes eating give Hunger and attacking sometimes miss.
 	"Enable Nausea" = true
-	#Adds the Glow Block, visible through walls even from far away. Looking at it shows on which axes you are aligned with it.
-	"Enable Glow block" = true
 	#Fishing more and more in the same spot will slow down the fishing
 	"Enable Low fish" = true
 	#Beacon has been redesigned to have more effects and range based off blocks used for pyramid. Effects and blocks ranges are controlled via json config in this feature's folder.
@@ -924,13 +922,6 @@
 		# Default: 0.15
 		# Range: 0.0 ~ 1.0
 		"Chance to fail to hit" = 0.15
-
-	#Adds the Glow Block, visible through walls even from far away. Looking at it shows on which axes you are aligned with it.
-	[Misc."Glow block"]
-		#Max angle (in degrees) between the crosshair and a glow block's center for it to count as looked at. Looking directly at the block always counts.
-		# Default: 5.0
-		# Range: 0.0 ~ 90.0
-		"Look angle" = 5.0
 
 	#Fishing more and more in the same spot will slow down the fishing
 	[Misc."Low fish"]
@@ -1726,6 +1717,8 @@
 	"Enable Note blocks" = true
 	#Slabs and stairs can be crafted in the inventory: 2 blocks side by side make 4 slabs, 3 blocks in a corner make 3 stairs. Replaces the recipes of every slab and stairs with the vanilla shape, from data packs and other mods too. A recipe is left as is if something else is already crafted that way (written in the log). Changes apply on the next /reload.
 	"Enable Compact slabs and stairs" = true
+	#Using Glow Berries on a Lodestone makes it glow, visible through walls even from far away. It keeps glowing when broken, a Water Bottle washes the glow off. Looking at a glowing Lodestone shows on which axes you are aligned with it.
+	"Enable Glowing lodestones" = true
 
 	#Various changes to Cacti
 	[Blocks.Cacti]
@@ -1748,6 +1741,13 @@
 		"Exact tuning" = true
 		#Note Blocks play, and trigger the Observers facing them, when something lands on them. The higher the fall, the louder the note.
 		"Play on landing" = true
+
+	#Using Glow Berries on a Lodestone makes it glow, visible through walls even from far away. It keeps glowing when broken, a Water Bottle washes the glow off. Looking at a glowing Lodestone shows on which axes you are aligned with it.
+	[Blocks."Glowing lodestones"]
+		#Max angle (in degrees) between the crosshair and a glowing Lodestone's center for it to count as looked at. Looking directly at the block always counts.
+		# Default: 5.0
+		# Range: 0.0 ~ 90.0
+		"Look angle" = 5.0
 
 [Effects]
 	#Entities with Fire Resistance can no longer be set on fire (like bedrock edition)
