@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_gold_bars": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["quark:gold_bars", "supplementaries:gold_bars"] }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "survivalreimagined:recycling/gold_bars"
+      }
+    }
+  },
+  "requirements": [
+    ["has_gold_bars", "has_the_recipe"]
+  ],
+  "rewards": {
+    "recipes": [
+      "survivalreimagined:recycling/gold_bars"
+    ]
+  }
+}

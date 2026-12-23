@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_gold_door": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": "supplementaries:gold_door" }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "survivalreimagined:recycling/gold_door"
+      }
+    }
+  },
+  "requirements": [
+    ["has_gold_door", "has_the_recipe"]
+  ],
+  "rewards": {
+    "recipes": [
+      "survivalreimagined:recycling/gold_door"
+    ]
+  }
+}

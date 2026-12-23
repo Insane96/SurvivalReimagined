@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_gold_trapdoor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": "supplementaries:gold_trapdoor" }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "survivalreimagined:recycling/gold_trapdoor"
+      }
+    }
+  },
+  "requirements": [
+    ["has_gold_trapdoor", "has_the_recipe"]
+  ],
+  "rewards": {
+    "recipes": [
+      "survivalreimagined:recycling/gold_trapdoor"
+    ]
+  }
+}

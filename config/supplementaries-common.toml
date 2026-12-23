@@ -380,7 +380,7 @@
 		door-like_gates = true
 
 	[building.gold_bars]
-		enabled = true
+		enabled = false
 
 	[building.item_shelf]
 		enabled = true
