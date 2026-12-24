@@ -35,3 +35,4 @@ config/packetfixer.properties
 tools/emi_mobs/out/
 tools/emi_mobs/__pycache__/
 config/streamsreflowing/ground-verdicts.properties
+config/sodium-fingerprint.json

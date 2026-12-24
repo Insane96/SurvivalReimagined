@@ -73,7 +73,8 @@ JOURNAL = {
         "hint": "Discover an animal you can tame to unlock this page.",
         "texts": [
             "Wolves, Cats, Parrots, Ocelots, Rabbits, Frogs and Axolotls can be tamed and become your pets: each one's page says how. Right-click your pet with an empty hand to tell it to follow you, stay put or wander around freely, and a Command Drum gives the same order to all your pets around it. You can't hit your own pets by mistake, and badly hurt pets stop attacking dangerous enemies.",
-            "Place a Pet Bed and let your pet step on it to make it its own: if the pet dies, it comes back to its bed the next morning, while a pet without a bed is gone for good. A pet told to wander near its bed stays around it. A pet left far behind while following you finds its way to a Wayward Lantern, a Feather on a Stick leads it where you want, and a Deed of Ownership gives it to another player.",
+            "Place a Pet Bed and let your pet step on it to make it its own: if the pet dies, it comes back to its bed the next morning, while a pet without a bed is gone for good. A pet left far behind while following you finds its way to a Wayward Lantern, a Feather on a Stick leads it where you want, and a Deed of Ownership gives it to another player.",
+            "A wandering pet has no limits and can wander off for good: only a pet near its own bed stays around the bed, and Wayward Lanterns don't bring wandering pets back. To leave a pet somewhere else, tell it to stay.",
         ],
     },
     "tiredness": {
