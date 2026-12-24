@@ -12,10 +12,30 @@
 * Vertical slabs are now Bits and Balance's, replacing Quark's: every slab has one (Wool, Concrete and Terracotta included), crafted from 1 slab in the inventory
   * Added Bits and Balance's steps and vertical steps: 2 slabs side by side make 4 steps
   * Quark's old vertical slabs (and Every Compat's), including those already placed once broken, are a different block and don't stack with the new ones: craft them back into slabs, then into the new vertical slabs
-* Zombie Villagers no longer have a job: once cured they take one from any free job site. Those that had a job as Villagers keep it, with their trades
 * Updated Mods
   * Collective 9.7 -> 9.8
+  * InsaneSurvivalOverhaul 5.18.8.0 -> 5.18.9.0
+    * Zombie Villagers no longer have a job: once cured they take one from any free job site. Villagers killed by Zombies lose their job and trades
+    * Cured Villagers now recover after their first night's sleep in a bed, instead of after a day, and are no longer slowed
+      * Trying to trade with a Villager that's still recovering tells you it needs to sleep
+    * Villagers now restock only if they slept in a bed the night before
+    * Villagers need less experience to level up (-40%), and trades that can be used only once or twice per restock give more experience
+    * Lowered the material cost of villager trades
+      * Copper equipment and items now cost only the Emerald
+      * Iron and Gold costs are less than half (e.g. Iron Chestplate 54 -> 21 Iron Nuggets, Iron Shield 27 -> 10 Iron Nuggets)
+      * Diamond costs are lower (e.g. Diamond Chestplate 6 -> 4 Diamonds, Diamond Shield 3 -> 2 Diamonds)
+      * The Red Merchant's Bombs, Cannons and Cannonballs now cost Iron Nuggets, less than half of the Iron they cost before
+    * Villagers can now gift copper equipment to the Hero of the Village
+    * Teleporting with a Void Pearl now deals 1 damage (was 5)
+    * Fixed Solanum Neorossii and Cyan Flowers not being transparent in Flower Pots, and Solanum Neorossii's name
   * ModernFix 5.29.0 -> 5.29.1
+  * RuneEnchanting 1.6.12.0 -> 1.6.12.1
+    * Rune tooltips now also show the Brush, Flint and Steel, Carrot on a Stick and Warped Fungus on a Stick among the items they can be applied to
+    * Fixed Reach on the chestplate stopping working after switching away from a held item with Reach: Reach on the held item and on the chestplate now stack
+  * Shields+ 2.3.1.3 -> 2.5.0.0
+    * Shields no longer have a limit on how long they can stay lifted, and no longer go on a cooldown that depends on how long they were lifted
+      * Lowering a shield now puts it on a short cooldown, so it can't be spammed to parry every hit
+    * Lifting a shield and keeping it lifted now makes you tired and uses up the healing of food, a bit more than attacking
   * Streams Reflowing 2.17.5 -> 3.0.0-pre218
     * Streams in newly generated land look more natural: curved beds, deep pools and shallow riffles at bends, banks that slope back to the land, a width that changes along the stream, and wide slow streams can split in two
     * Streams are narrower by default

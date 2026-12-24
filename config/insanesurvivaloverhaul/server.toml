@@ -640,6 +640,8 @@
 	"Enable Despawning items blink" = true
 	#Lodestone Compasses can be cloned by crafting them with blank Compasses, like maps.
 	"Enable Lodestone compass cloning" = true
+	#Changes the damage taken when teleporting with an Ender Pearl
+	"Enable Ender pearl damage" = true
 
 	#Wooden items have bonuses when used in sunlight.
 	[Items."Ecologic wood"]
@@ -741,6 +743,13 @@
 		# Default: 9
 		# Range: 3 ~ 9
 		"Max items" = 9
+
+	#Changes the damage taken when teleporting with an Ender Pearl
+	[Items."Ender pearl damage"]
+		#Damage taken when teleporting with an Ender Pearl. Vanilla is 5.
+		# Default: 1.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		Amount = 1.0
 
 [Mining]
 	#Various changes for different materials and ores.
@@ -964,7 +973,7 @@
 	"Enable Spawning" = true
 	#Changes to leashes distances.
 	"Enable Leash" = true
-	#Villagers can only be obtained by curing zombie villagers: no breeding, no nitwits, conversion to zombie villager on every difficulty, cure with the items in the `insanesurvivaloverhaul:zombie_villager_cure_items` item tag, convalescence after the cure, prices that only rise (demand and mistreatment, no discounts), emeralds from advancements that give experience. Requires the villagers overhaul data pack (VillagersCommon).
+	#Villagers can only be obtained by curing zombie villagers: no breeding, no nitwits, conversion to zombie villager on every difficulty, zombie villagers without a profession, cure with the items in the `insanesurvivaloverhaul:zombie_villager_cure_items` item tag, convalescence after the cure, prices that only rise (demand and mistreatment, no discounts), restock only after sleeping in a bed, emeralds from advancements that give experience. Requires the villagers overhaul data pack (VillagersCommon).
 	"Enable Villagers" = true
 	#Makes the Warden easier to summon from Sculk Shriekers.
 	"Enable Warden" = true
@@ -1046,16 +1055,12 @@
 		# Range: > 0
 		"Elastic distance" = 10
 
-	#Villagers can only be obtained by curing zombie villagers: no breeding, no nitwits, conversion to zombie villager on every difficulty, cure with the items in the `insanesurvivaloverhaul:zombie_villager_cure_items` item tag, convalescence after the cure, prices that only rise (demand and mistreatment, no discounts), emeralds from advancements that give experience. Requires the villagers overhaul data pack (VillagersCommon).
+	#Villagers can only be obtained by curing zombie villagers: no breeding, no nitwits, conversion to zombie villager on every difficulty, zombie villagers without a profession, cure with the items in the `insanesurvivaloverhaul:zombie_villager_cure_items` item tag, convalescence after the cure, prices that only rise (demand and mistreatment, no discounts), restock only after sleeping in a bed, emeralds from advancements that give experience. Requires the villagers overhaul data pack (VillagersCommon).
 	[Mobs.Villagers]
 		#If true, villagers killed by zombies always turn into zombie villagers, whatever the difficulty.
 		"Always convert zombie" = true
 		#If true, cured nitwits become unemployed villagers that can take a job.
 		"No nitwits" = true
-		#Ticks of convalescence after a zombie villager is cured: the villager doesn't trade, work or restock, and is slowed. 0 disables it.
-		# Default: 24000
-		# Range: > 0
-		"Convalescence duration" = 24000
 		#If true, zombie villagers placed by structures (e.g. abandoned villages) get infinite Fire Resistance, so they don't burn before being found.
 		"Fire resistant structure zombie villagers" = true
 		#When a trade's demand is above 0 and goes down at a restock, the decrease is multiplied by this value, so expensive trades go back to the base price more slowly. 1 is vanilla.
@@ -1064,10 +1069,10 @@
 		"Positive demand decay multiplier" = 0.6
 		#If true, villagers get 1 trading experience as soon as they take a job, so they keep it (and their trades) even if they lose their job site.
 		"Lock trades" = true
-		#Multiplier to the experience villagers need to level up.
-		# Default: 1.0
+		#Multiplier to the experience villagers need to level up. 1 is vanilla.
+		# Default: 0.6
 		# Range: 0.0 ~ 1.7976931348623157E308
-		"Experience to level up multiplier" = 1.0
+		"Experience to level up multiplier" = 0.6
 		#Advancements that give experience as a reward also give 1 emerald every this much experience (rounded down). 0 disables it.
 		# Default: 25
 		# Range: > 0
@@ -1082,6 +1087,14 @@
 		"Restocks per day" = 1
 		#If true, when a new day starts (or half a day passed since the last restock) and the villager restocked less than 'Restocks per day' times, the first missed restock counts the trades used since the last restock. Vanilla resets the uses first, so the used trades count as unused and their demand goes down instead of up.
 		"Catch up demand counts uses" = true
+		#If true, villagers killed by zombies lose their profession, level, trades and trading experience, so once cured they can take a new job.
+		"Zombie kills remove profession" = true
+		#If true, zombie villagers spawn without a profession (vanilla picks a random one), so cured ones are unemployed and can take any job.
+		"Unemployed zombie villagers" = true
+		#If true, cured zombie villagers are convalescent until they wake up in a bed during the day (being woken up at night doesn't count): they don't trade, work or restock.
+		Convalescence = true
+		#If true, villagers restock only if they slept in a bed in the last day (24000 ticks), so villagers without a bed never restock and their prices don't change.
+		"Restock only after sleeping" = true
 
 		#Ticks it takes to cure a zombie villager. Vanilla is 3600-6000.
 		[Mobs.Villagers."Cure duration"]

@@ -13,12 +13,6 @@
 	"Combat test shield disabling" = true
 	#If true, crouching will block with the shield and you can attack while blocking.
 	"Block with crouch" = true
-	#If true, shields can be lifted only for a certain amount of time and will go on cooldown.
-	"Lifted and cooldown" = true
-	#When shields go on cooldown, the time is given by how much time the shield has been blocking. This defines the minimum cooldown in percentage for the shield to go on cooldown (e.g. if you just block for a few ticks, the cooldown will be 30% of the shield's cooldown).
-	# Default: 0.3
-	# Range: 0.0 ~ 1.0
-	"Min cooldown" = 0.3
 	#If true, enables a data pack that overrides the vanilla shield recipe with the mod's iron one.
 	"Override vanilla shield recipe" = true
 	#When crouch blocking, after attacking, how many seconds will the shield be in cooldown for?
@@ -29,6 +23,10 @@
 	# Default: 100.0
 	# Range: 0.0 ~ 360.0
 	"Blocking angle" = 100.0
+	#How many seconds will the shield be in cooldown for after it's lowered? Prevents spamming the shield to parry every hit. Set to 0 to disable.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.7976931348623157E308
+	"Lower shield cooldown" = 0.35
 
 	["S p".Parry]
 		#How many seconds after lifting a shield to make a parry count as such
@@ -99,3 +97,13 @@
 		# Default: 1
 		# Range: > 0
 		"Celestial guardian rune level equivalent" = 1
+
+	["S p".Exhaustion]
+		#Exhaustion added to the player when lifting a shield. For reference, attacking adds 0.1 exhaustion and 4 exhaustion consume one hunger point.
+		# Default: 0.25
+		# Range: 0.0 ~ 1.7976931348623157E308
+		"On lift" = 0.25
+		#Exhaustion added to the player per second while holding a shield lifted. For reference, sprinting adds roughly 0.56 exhaustion per second.
+		# Default: 0.1
+		# Range: 0.0 ~ 1.7976931348623157E308
+		"Per second lifted" = 0.1

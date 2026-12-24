@@ -62,7 +62,7 @@ PAGES = {
     (M, "turtle"): (["Lives on Beaches. It always goes back to the beach where it hatched to lay its eggs, which hatch at night and break if mobs step on them. Babies drop a Scute as they grow up, as a block you can place and stack."], ["food", "breeds_alone"]),
     (M, "villager"): ([
         "Villages are abandoned: Villagers only come from curing Zombie Villagers, apart from a few prisoners in Strongholds, Woodland Mansions and Igloos.",
-        "Each takes a job from a job site block nearby, like a Lectern or a Composter, which decides what it sells. They only sell, each trade for one Emerald. Prices go up with use and don't come back down, stock is restocked once a day and they keep their trades if they lose their job site. They follow you while you hold an Emerald.",
+        "Each takes a job from a job site block nearby, like a Lectern or a Composter, which decides what it sells. They only sell, each trade for one Emerald. Prices go up with use and don't come back down, stock is restocked once a day, only if they slept in a bed the night before, and they keep their trades if they lose their job site. They follow you while you hold an Emerald.",
         "They eat to heal, call Iron Golems now and then, more often when in danger, and smiths repair Iron Golems. They only fight back against players they really dislike.",
     ], []),
     (M, "wandering_trader"): (["Shows up near players now and then, with Trader Llamas, and leaves after a while. Sells plants, seeds and explorer maps, abandoned villages included, for one Emerald each, and buys a few items, like Music Discs, Hay Bales and Milk Buckets, for one Emerald."], []),

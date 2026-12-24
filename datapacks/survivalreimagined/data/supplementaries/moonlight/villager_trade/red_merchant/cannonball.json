@@ -21,8 +21,8 @@
       "count": 1
     },
     "price_secondary": {
-      "id": "minecraft:iron_ingot",
-      "count": 8
+      "id": "minecraft:iron_nugget",
+      "count": 30
     },
     "offer": {
       "id": "supplementaries:cannonball",

@@ -36,7 +36,7 @@ PAGES = {
     (M, "zombie"): (["Lives almost everywhere in the Overworld and comes from Dungeon spawners. It attacks players and Villagers, burns in sunlight and on Hard breaks down wooden doors. One that stays underwater turns into a Drowned. Some nights, a horde of Zombies comes for a player who has spent a long time in the same area."], Z),
     (M, "zombie_villager"): ([
         "Lives almost everywhere in the Overworld and fills the abandoned villages; a few are also in Igloos and Strongholds. It burns in sunlight, but those in structures don't. A Villager killed by a Zombie always turns into one.",
-        "Curing them is the only way to get Villagers: give a Golden Carrot to one under Weakness. Once cured, it needs a day to recover before it trades or works. Cured Villagers have no job and take one from a free job site nearby, except those that had already traded before turning, which keep their job and trades.",
+        "Curing them is the only way to get Villagers: give a Golden Carrot to one under Weakness. Once cured, it needs a night's sleep in a bed to recover before it trades or works. Cured Villagers have no job and take one from a free job site nearby: those killed by a Zombie lose their job and trades.",
     ], Z),
 }
 
