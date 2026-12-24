@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:myalite_vertical_slab"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "quark:myalite_slab"
+  }
+}

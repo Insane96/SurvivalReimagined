@@ -6,6 +6,9 @@
 * Added Redomesticate
 * Added Reliable EMI
 * Removed Passable Foliage, Modulation now makes leaves passable
+* Vertical slabs are now Bits and Balance's, replacing Quark's: every slab has one (Wool, Concrete and Terracotta included), crafted from 1 slab in the inventory
+  * Added Bits and Balance's steps and vertical steps: 2 slabs side by side make 4 steps
+  * Quark's old vertical slabs (and Every Compat's), including those already placed once broken, are a different block and don't stack with the new ones: craft them back into slabs, then into the new vertical slabs
 * Zombie Villagers no longer have a job: once cured they take one from any free job site. Those that had a job as Villagers keep it, with their trades
 * Updated Mods
   * Collective 9.7 -> 9.8

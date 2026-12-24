@@ -55,8 +55,8 @@
 
 		[entries.stone_type.quark]
 			pillar = true
-			polished_vertical_slab = true
-			vertical_slab = true
+			polished_vertical_slab = false
+			vertical_slab = false
 
 		[entries.mud_type.quark]
 			carved_bricks = true
@@ -76,7 +76,7 @@
 			stripped_post = true
 			ladder = true
 			hollow_log = true
-			vertical_slab = true
+			vertical_slab = false
 
 		[entries.wood_type.storagedrawers]
 			full_drawers_2 = true

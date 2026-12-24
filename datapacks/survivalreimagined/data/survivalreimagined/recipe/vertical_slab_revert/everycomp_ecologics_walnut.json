@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "everycomp:q/ecologics/walnut_vertical_slab"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ecologics:walnut_slab"
+  }
+}
