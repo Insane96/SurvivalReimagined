@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "vibrantparrots:parrot",
+      "required": false
+    }
+  ]
+}

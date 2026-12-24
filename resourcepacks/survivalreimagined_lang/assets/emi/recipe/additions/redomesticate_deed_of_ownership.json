@@ -1,0 +1,9 @@
+{
+    "type": "emi:info",
+    "stacks": [
+        "item:redomesticate:deed_of_ownership"
+    ],
+    "text": [
+        "emi.info.redomesticate.deed_of_ownership.1"
+    ]
+}

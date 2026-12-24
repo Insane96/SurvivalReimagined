@@ -1,0 +1,9 @@
+{
+    "type": "emi:info",
+    "stacks": [
+        "#item:redomesticate:pet_beds"
+    ],
+    "text": [
+        "emi.info.redomesticate.pet_bed.1"
+    ]
+}

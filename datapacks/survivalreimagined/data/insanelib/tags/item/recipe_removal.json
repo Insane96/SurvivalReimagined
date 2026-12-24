@@ -75,6 +75,7 @@
         "vibrantparrots:bird_cage",
         "modulation:cast_post",
         "modulation:chain_staff",
-        { "id": "modulation:zipline_staff", "required": false }
+        { "id": "modulation:zipline_staff", "required": false },
+        "redomesticate:collar_tag"
     ]
 }

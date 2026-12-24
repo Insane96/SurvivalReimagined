@@ -1,0 +1,19 @@
+{
+    "target": "minecraft:zombie_villager",
+    "properties": [
+        {
+            "property": "nbt",
+            "path": "VillagerData.profession",
+            "type": "string",
+            "string_value": "minecraft:none",
+            "conditions": [
+                {
+                    "condition": "nbt",
+                    "path": "Xp",
+                    "type": "integer",
+                    "value": 0
+                }
+            ]
+        }
+    ]
+}

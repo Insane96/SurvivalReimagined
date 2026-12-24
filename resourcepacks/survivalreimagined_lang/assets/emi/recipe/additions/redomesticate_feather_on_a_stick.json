@@ -1,0 +1,9 @@
+{
+    "type": "emi:info",
+    "stacks": [
+        "item:redomesticate:feather_on_a_stick"
+    ],
+    "text": [
+        "emi.info.redomesticate.feather_on_a_stick.1"
+    ]
+}

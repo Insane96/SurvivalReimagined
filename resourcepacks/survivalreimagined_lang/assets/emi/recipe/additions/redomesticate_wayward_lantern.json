@@ -1,0 +1,9 @@
+{
+    "type": "emi:info",
+    "stacks": [
+        "item:redomesticate:wayward_lantern"
+    ],
+    "text": [
+        "emi.info.redomesticate.wayward_lantern.1"
+    ]
+}

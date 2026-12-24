@@ -3,8 +3,10 @@
 * Added Modulation
 * Added Music Tweaks
 * Added Reconnectible Chains
+* Added Redomesticate
 * Added Reliable EMI
 * Removed Passable Foliage, Modulation now makes leaves passable
+* Zombie Villagers no longer have a job: once cured they take one from any free job site. Those that had a job as Villagers keep it, with their trades
 * Updated Mods
   * Collective 9.7 -> 9.8
   * ModernFix 5.29.0 -> 5.29.1

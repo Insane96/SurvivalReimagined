@@ -89,6 +89,28 @@
     },
     {
       "type": "virtual_entry",
+      "id": "survivalreimagined:pets",
+      "virtual_type": "tutorial",
+      "icon": "redomesticate:textures/item/feather_on_a_stick.png",
+      "unlock": {
+        "triggers": [
+          "scan",
+          "kill"
+        ],
+        "trigger_on": [
+          "entity:minecraft/axolotl",
+          "entity:minecraft/cat",
+          "entity:minecraft/frog",
+          "entity:minecraft/ocelot",
+          "entity:minecraft/parrot",
+          "entity:minecraft/rabbit",
+          "entity:minecraft/wolf",
+          "entity:vibrantparrots/parrot"
+        ]
+      }
+    },
+    {
+      "type": "virtual_entry",
       "id": "survivalreimagined:tiredness",
       "virtual_type": "tutorial",
       "icon": "minecraft:textures/item/phantom_membrane.png"

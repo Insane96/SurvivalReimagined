@@ -1,0 +1,9 @@
+{
+    "type": "emi:info",
+    "stacks": [
+        "item:redomesticate:drum"
+    ],
+    "text": [
+        "emi.info.redomesticate.drum.1"
+    ]
+}

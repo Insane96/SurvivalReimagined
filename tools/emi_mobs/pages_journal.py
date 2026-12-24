@@ -19,6 +19,12 @@
 #   Golden Dandelion: Tiny Takeover Backport. Fail chance and twins hook BabyEntitySpawnEvent, which egg layers and
 #   pregnancies never fire (Frog, Sniffer, Ecologics' Penguin): no fail, no twins.
 #   Turtles have their own ISO mixin for the fail chance, but still lay one clutch: no twins.
+# - Pets: Redomesticate (config/redomesticate.json): trinaryCommandSystem (right-click with an empty hand, not sneaking,
+#   cycles wander / stay / follow; mobs in #redomesticate:command_whitelist, the pack adds vibrantparrots:parrot),
+#   swingThroughPets, petWontAttackWhenInjured, petBedRespawns (a tamed pet claims a bed by stepping on it), enablePetRoamingRadius (16: a wandering pet with a bed
+#   only picks walk targets within that radius of it, and vanilla ignores the restriction when the pet is farther away), its taming
+#   definitions (Rabbit Hay Bale, Frog Spider Eye, Axolotl and Ocelot their food, a third of the time). Foxes aren't
+#   tameable (tameableFox false), horses don't use beds (tameableHorse false).
 # - Tiredness: ISO's Tiredness (sleeping needs the Tired effect and is then allowed by day too, Tired II+ slows you and
 #   brings Phantoms, fake mob sounds and steps, more time skipped when more tired, Energy Boost from
 #   #insanesurvivaloverhaul:energy_boost such as Cookies).
@@ -58,6 +64,16 @@ JOURNAL = {
             "Many animals keep aging after they grow up: young animals are small, adults are bigger, and elders shrink back a little, get slower and fail breeding more often. Once elders, they stay elders. Each animal's page says how fast it ages.",
             "Adults drop more when killed and give more Wool when sheared. Elders still drop more than young animals, but less than adults.",
             "A Golden Dandelion used on a baby stops it from growing up.",
+        ],
+    },
+    "pets": {
+        "name": "Pets",
+        "icon": "redomesticate:textures/item/feather_on_a_stick.png",
+        "unlock": [f"{M}:{m}" for m in ["wolf", "cat", "parrot", "ocelot", "rabbit", "frog", "axolotl"]] + ["vibrantparrots:parrot"],
+        "hint": "Discover an animal you can tame to unlock this page.",
+        "texts": [
+            "Wolves, Cats, Parrots, Ocelots, Rabbits, Frogs and Axolotls can be tamed and become your pets: each one's page says how. Right-click your pet with an empty hand to tell it to follow you, stay put or wander around freely, and a Command Drum gives the same order to all your pets around it. You can't hit your own pets by mistake, and badly hurt pets stop attacking dangerous enemies.",
+            "Place a Pet Bed and let your pet step on it to make it its own: if the pet dies, it comes back to its bed the next morning, while a pet without a bed is gone for good. A pet told to wander near its bed stays around it. A pet left far behind while following you finds its way to a Wayward Lantern, a Feather on a Stick leads it where you want, and a Deed of Ownership gives it to another player.",
         ],
     },
     "tiredness": {
