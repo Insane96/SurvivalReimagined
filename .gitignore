@@ -36,3 +36,4 @@ tools/emi_mobs/out/
 tools/emi_mobs/__pycache__/
 config/streamsreflowing/ground-verdicts.properties
 config/sodium-fingerprint.json
+config/reliable_advancements_layout.json
