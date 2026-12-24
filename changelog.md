@@ -1,4 +1,5 @@
 # Upcoming
+* Added Better Cloud Shadows
 * Added Reconnectible Chains
 * Added Reliable EMI
 * Updated Mods
