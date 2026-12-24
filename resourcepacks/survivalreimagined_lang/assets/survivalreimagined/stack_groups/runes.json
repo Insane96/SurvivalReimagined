@@ -1,0 +1,10 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.runes",
+  "contents": [
+    {
+      "type": "item",
+      "id": "runeenchanting:rune"
+    }
+  ]
+}

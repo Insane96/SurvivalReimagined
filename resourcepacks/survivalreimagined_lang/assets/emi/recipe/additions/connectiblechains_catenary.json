@@ -1,0 +1,11 @@
+{
+    "type": "emi:info",
+    "stacks": [
+        "#item:connectiblechains:catenary_items"
+    ],
+    "text": [
+        "emi.info.connectiblechains.catenary.1",
+        "emi.info.connectiblechains.catenary.2",
+        "emi.info.connectiblechains.catenary.3"
+    ]
+}

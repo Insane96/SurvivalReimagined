@@ -1,4 +1,6 @@
 # Upcoming
+* Added Reconnectible Chains
+* Added Reliable EMI
 * Updated Mods
   * Collective 9.7 -> 9.8
   * ModernFix 5.29.0 -> 5.29.1
