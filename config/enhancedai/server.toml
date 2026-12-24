@@ -25,7 +25,7 @@
 	#Makes animals not tempted by food. Use the entity type tag enhancedai:animal/can_ignore_food_temptation to change animals. Please note that re-adding the tempt goal to the mob can't be done at runtime by updating the data with the /enhancedai command.
 	"Enable Not tempted animals" = true
 	#Makes bees less prone to wander away from their hive and get lost.
-	"Enable Bee hive navigation" = true
+	"Enable Bee hive navigation" = false
 	#Tamed horses, donkeys, mules and similar don't wander too far away from where the player dismounted them. Only entity types in `enhancedai:animal/stay_near_dismount` tag are affected by this feature.
 	"Enable Stay near dismount" = true
 

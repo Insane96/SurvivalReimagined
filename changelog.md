@@ -1,7 +1,9 @@
 # Upcoming
 * Added Better Cloud Shadows
+* Added Modulation
 * Added Reconnectible Chains
 * Added Reliable EMI
+* Removed Passable Foliage, Modulation now makes leaves passable
 * Updated Mods
   * Collective 9.7 -> 9.8
   * ModernFix 5.29.0 -> 5.29.1
