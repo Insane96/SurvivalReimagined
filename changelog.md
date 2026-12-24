@@ -1,6 +1,7 @@
 # Upcoming
 * Added Better Cloud Shadows
 * Added Modulation
+* Added Music Tweaks
 * Added Reconnectible Chains
 * Added Reliable EMI
 * Removed Passable Foliage, Modulation now makes leaves passable

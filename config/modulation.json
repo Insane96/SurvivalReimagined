@@ -71,7 +71,7 @@
     "improved_fog": false,
     "fix_cave_sky": true,
     "patch_sunbathing_godrays": true,
-    "better_pause_freezing": true,
+    "better_pause_freezing": false,
     "colored_crack_particles": true,
     "ghast_charging": false,
     "fix_zombie_door_particles": true,

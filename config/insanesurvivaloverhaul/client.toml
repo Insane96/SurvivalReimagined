@@ -34,7 +34,7 @@
 
 [Misc]
 	#Changes to sounds and music. Disabling this feature requires a Minecraft restart.
-	"Enable Sounds & Music" = true
+	"Enable Sounds & Music" = false
 	#Enchantment and effect levels without a translation (vanilla only has up to X) are shown as roman numerals instead of the raw translation key. Effects above level X also show their level in the inventory.
 	"Enable Boundless levels" = true
 	#Moves the hotbar up (like bedrock edition). Other mods' GUI elements should work flawlessly if registered correctly and using the correct fields

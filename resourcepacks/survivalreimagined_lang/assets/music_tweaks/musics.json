@@ -1,0 +1,82 @@
+{
+  "bitsandbalance:music_disc.dog": {
+    "title": "Dog",
+    "author": "C418"
+  },
+  "bitsandbalance:music_disc/dog": {
+    "title": "Dog",
+    "author": "C418"
+  },
+  "ecologics:music_disc.coconut": {
+    "title": "Coconut",
+    "author": "BooWho"
+  },
+  "ecologics:music_disc_coconut": {
+    "title": "Coconut",
+    "author": "BooWho"
+  },
+  "quark:ambient.chatter": {
+    "title": "Packed Venue",
+    "author": "Quark"
+  },
+  "quark:ambient.clock": {
+    "title": "Tick-Tock",
+    "author": "Quark"
+  },
+  "quark:ambient.crickets": {
+    "title": "Cricket Song",
+    "author": "Quark"
+  },
+  "quark:ambient.drips": {
+    "title": "Water Droplets",
+    "author": "Quark"
+  },
+  "quark:ambient.fire": {
+    "title": "Soothing Cinders",
+    "author": "Quark"
+  },
+  "quark:ambient.ocean": {
+    "title": "Ocean Waves",
+    "author": "Quark"
+  },
+  "quark:ambient.rain": {
+    "title": "Rainy Mood",
+    "author": "Quark"
+  },
+  "quark:ambient.wind": {
+    "title": "Heavy Wind",
+    "author": "Quark"
+  },
+  "quark:ambient/chatter": {
+    "title": "Packed Venue",
+    "author": "Quark"
+  },
+  "quark:ambient/clock": {
+    "title": "Tick-Tock",
+    "author": "Quark"
+  },
+  "quark:ambient/crickets": {
+    "title": "Cricket Song",
+    "author": "Quark"
+  },
+  "quark:ambient/drips": {
+    "title": "Water Droplets",
+    "author": "Quark"
+  },
+  "quark:ambient/fire": {
+    "title": "Soothing Cinders",
+    "author": "Quark"
+  },
+  "quark:ambient/ocean": {
+    "title": "Ocean Waves",
+    "author": "Quark"
+  },
+  "quark:ambient/rain": {
+    "title": "Rainy Mood",
+    "author": "Quark"
+  },
+  "quark:ambient/wind": {
+    "title": "Heavy Wind",
+    "author": "Quark"
+  }
+}
