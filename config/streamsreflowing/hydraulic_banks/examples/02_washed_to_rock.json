@@ -1,0 +1,8 @@
+{
+  "_about": "Rocky mountain streams. Little cover (0.2) that the water carries off easily (0.8): bare stone wherever the water runs, gravel only in slack water -- the inside of bends, flat stretches and the mouth.",
+  "biomes": ["minecraft:stony_peaks", "minecraft:jagged_peaks"],
+  "sediment": "minecraft:gravel",
+  "subsurface": "minecraft:stone",
+  "sediment_cover": 0.12,
+  "mobility": 0.86
+}

@@ -1,0 +1,12 @@
+{
+  "_about": "A style for biomes by tag, with one biome left out. Every entry of tags is an alternative: this matches any snowy biome, OR a biome that is both a taiga AND cold (the bracketed group). A file in this folder beats every built-in and datapack style, whatever they name.",
+  "tags": ["#c:is_snowy", ["#minecraft:is_taiga", "#c:is_cold"]],
+  "exclude_biomes": ["minecraft:ice_spikes"],
+  "sediment": [
+    {"block": "minecraft:gravel", "weight": 3},
+    {"block": "minecraft:cobblestone", "weight": 1}
+  ],
+  "subsurface": "minecraft:stone",
+  "sediment_cover": 0.5,
+  "mobility": 0.55
+}

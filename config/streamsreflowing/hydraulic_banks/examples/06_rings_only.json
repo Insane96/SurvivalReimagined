@@ -1,0 +1,15 @@
+{
+  "_about": "Rings only, the water's work off (\"hydraulic\": false): no cover is laid and nothing is washed, so the banks are exactly the rings by height. A gravel bed, sand from one block under the water to one above it, then a cobbled band two blocks tall (mossy where the stream runs slow), and the ground's own top above. With the water off, ring rules on speed, bend, to_mouth, to_junction, flat_run, steepness and side all work.",
+  "biomes": ["minecraft:stony_shore"],
+  "hydraulic": false,
+  "subsurface": "streamsreflowing:chameleon",
+  "bed": "minecraft:gravel",
+  "waterline": {"block": "minecraft:sand", "below": 1, "above": 1},
+  "bank": {
+    "block": ["minecraft:cobblestone", "minecraft:cobblestone", "minecraft:stone"],
+    "height": 2,
+    "pattern": "blobs",
+    "overrides": [ {"when": {"speed": "< 0.3"}, "block": "minecraft:mossy_cobblestone"} ]
+  },
+  "top_bank": "streamsreflowing:chameleon"
+}

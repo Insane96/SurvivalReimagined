@@ -1,0 +1,12 @@
+{
+  "_about": "A weighted mix. The water sorts it: gravel stays where the current is strong, sand and clay settle where it is slack. The weights set the overall shares (here 1 clay : 2 sand : 3 gravel). Where the cover is washed away, the ground's own block under its top shows (chameleon: dirt, sandstone, terracotta...).",
+  "biomes": ["minecraft:river"],
+  "sediment": [
+    {"block": "minecraft:clay", "weight": 1},
+    {"block": "minecraft:sand", "weight": 2},
+    {"block": "minecraft:gravel", "weight": 3}
+  ],
+  "subsurface": "streamsreflowing:chameleon",
+  "sediment_cover": 0.37,
+  "mobility": 0.64
+}

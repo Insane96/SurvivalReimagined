@@ -1,0 +1,24 @@
+{
+  "_about": "Rings by height under the water's work. Bottom up: a speckled gravel and clay bed, a band of mud one block under the water's surface, packed mud for the two blocks above it (stone where the bank is steeper than 45 degrees), then the land's own ground for the rest of the bank (its own top on level ground, stone on a steep face). The water still lays its gravel and clay over all of it where it slows, and where it washes the cover off, the ring for that height shows.",
+  "biomes": ["minecraft:plains", "minecraft:sunflower_plains"],
+  "sediment": [
+    {"block": "minecraft:gravel", "weight": 3},
+    {"block": "minecraft:cobblestone", "weight": 1},
+    {"block": "minecraft:clay", "weight": 1}
+  ],
+  "subsurface": "streamsreflowing:chameleon",
+  "bed": {"block": ["minecraft:gravel", "minecraft:gravel", "minecraft:clay"], "pattern": "speckle"},
+  "waterline": {"block": "minecraft:mud", "below": 1, "above": 0},
+  "bank": {
+    "block": "minecraft:packed_mud",
+    "height": 2,
+    "pattern": "clumps",
+    "overrides": [ {"when": {"steepness": "> 45"}, "block": "minecraft:stone"} ]
+  },
+  "top_bank": {
+    "block": "streamsreflowing:chameleon",
+    "overrides": [ {"when": {"steepness": "> 45"}, "block": "minecraft:stone"} ]
+  },
+  "sediment_cover": 0.5,
+  "mobility": 0.55
+}

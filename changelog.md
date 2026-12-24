@@ -1,3 +1,16 @@
+# Upcoming
+* Updated Mods
+  * Collective 9.7 -> 9.8
+  * ModernFix 5.29.0 -> 5.29.1
+  * Streams Reflowing 2.17.5 -> 3.0.0-pre218
+    * Streams in newly generated land look more natural: curved beds, deep pools and shallow riffles at bends, banks that slope back to the land, a width that changes along the stream, and wide slow streams can split in two
+    * Streams are narrower by default
+    * Stream banks now have rocks, fallen logs, driftwood, flowers and more, and deserts have rare oases with palms
+    * Waterfalls land in a pool, and high ones over stone have an alcove behind the water
+    * Streams and lakes freeze in cold biomes, waterfalls included, and fish spawn in them at any height
+    * Fixed streams floating above the ground, holes at chunk borders and seams in their ice
+    * Worlds that already have streams keep their shape
+
 # 4.16.1
 * Obsidian Pressure Plates now need Redstone, like the others, and are crafted 2 at a time
 * Fixed Saddles, Leads and Lodestones having two identical recipes

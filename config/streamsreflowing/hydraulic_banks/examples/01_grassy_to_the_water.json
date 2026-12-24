@@ -1,0 +1,8 @@
+{
+  "_about": "Grassy banks right down to the water. Lots of cover (0.95) that the water hardly moves (0.15): the ground's own top stays on every bank, right to the water, also where the water strips the cover (subsurface = the ground's own top), and gravel lies only on the bars of inner bends. Copy this file up one folder and rename it to use it.",
+  "biomes": ["minecraft:plains", "minecraft:meadow"],
+  "sediment": "streamsreflowing:surface",
+  "subsurface": "streamsreflowing:surface",
+  "sediment_cover": 0.6,
+  "mobility": 0.25
+}
