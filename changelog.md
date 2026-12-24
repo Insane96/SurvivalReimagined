@@ -5,9 +5,10 @@
 * Added Reconnectible Chains
 * Added Redomesticate
 * Added Reliable EMI
+* Added Shadow Drop
 * Removed Passable Foliage, Modulation now makes leaves passable
 * Replaced Better Advancements with Reliable Advancements
-  * Advancement tabs are rearranged to fit the screen without zooming: compact, wider than tall and with short links, growing from the middle instead of from the left
+  * Advancement tabs are rearranged to fit the screen better: compact, wider than tall and with short links, growing from the middle instead of from the left
 * Vertical slabs are now Bits and Balance's, replacing Quark's: every slab has one (Wool, Concrete and Terracotta included), crafted from 1 slab in the inventory
   * Added Bits and Balance's steps and vertical steps: 2 slabs side by side make 4 steps
   * Quark's old vertical slabs (and Every Compat's), including those already placed once broken, are a different block and don't stack with the new ones: craft them back into slabs, then into the new vertical slabs
