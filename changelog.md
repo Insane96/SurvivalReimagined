@@ -12,9 +12,10 @@
       * The Red Merchant's Bombs, Cannons and Cannonballs cost fewer Iron Nuggets
     * Fixed some Copper equipment having 4 Rune sockets instead of 5
   * Modulation 4.5.6 -> 5.0.0
-  * RuneEnchanting 1.6.12.1 -> 1.6.13.0
+  * RuneEnchanting 1.6.12.1 -> 1.6.14.0
     * The Invulnerability Rune is now called I-Framed
     * Wooden equipment can now have 2 curses, like Leather
+    * Lowered Sprinty's sprint speed bonus (+20% -> +15%) and Zippy's movement speed bonus (+15% -> +10%)
   * Snappy Blocks 1.0.1 -> 1.1.1
     * Crafting Tables now animate when placed and broken
 

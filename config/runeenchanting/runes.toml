@@ -707,9 +707,9 @@
 
 [sprinty]
 	#Movement speed bonus while sprinting (not while swimming), applied multiplicatively on top of the sprint speed
-	# Default: 0.2
+	# Default: 0.15
 	# Range: 0.0 ~ 1.7976931348623157E308
-	"Bonus Sprint Speed" = 0.2
+	"Bonus Sprint Speed" = 0.15
 	#Extra hunger exhaustion while sprinting, as a percentage of the vanilla sprint exhaustion
 	# Default: 0.5
 	# Range: 0.0 ~ 1.7976931348623157E308
@@ -761,9 +761,9 @@
 	"Movement Duration" = 100
 
 [zippy]
-	# Default: 0.15
+	# Default: 0.1
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
-	"Bonus Speed" = 0.15
+	"Bonus Speed" = 0.1
 
 [density]
 	#Bonus smash attack damage for each block fallen
