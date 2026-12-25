@@ -286,12 +286,6 @@
 	# Range: -1.7976931348623157E308 ~ 1.7976931348623157E308
 	"Regen Speed" = 0.35
 
-[invulnerability]
-	#Ticks subtracted from the invulnerability threshold and added to hurt duration after being hit
-	# Default: 10
-	# Range: > -2147483648
-	"Bonus Invulnerability" = 10
-
 [fire_guardian]
 	#Cooldown between activations in seconds
 	# Default: 90.0
@@ -794,3 +788,9 @@
 	# Default: 1.7
 	# Range: 1.0 ~ 1.7976931348623157E308
 	"Damage Divisor" = 1.7
+
+[i_framed]
+	#Ticks subtracted from the invulnerability threshold and added to hurt duration after being hit
+	# Default: 10
+	# Range: > -2147483648
+	"Bonus Invulnerability" = 10

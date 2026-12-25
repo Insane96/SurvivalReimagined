@@ -2,6 +2,21 @@
 * Hopefully fixed a server crash when a player died or went through a portal near an Evoker or a Shulker
   * Shulker Bullets no longer disappear when their Shulker dies: they stop following you and fall
 * EMI groups more item families into one expandable entry: Drawers, Chests, Bookshelves, Ladders, Posts, Hollow Logs, Hedges, Shelves, Steps, Vertical Slabs, Flags, Presents, Sconces, Daggers, Arrows and more
+* Updated Mods
+  * InsaneLib 2.5.10.1 -> 2.5.11.0
+  * InsaneSurvivalOverhaul 5.18.9.0 -> 5.18.10.0
+    * EMI can now fill the Anvil with the ingredients of anvil recipes ("+" button), and shows the ones you can make in the Craftables sidebar while the Anvil is open
+    * Further lowered the material cost of villager trades
+      * Iron and Gold costs are lower (e.g. Iron Chestplate 21 -> 18 Iron Nuggets, Iron and Golden Shield 10 -> 9 Nuggets, Anvil 9 -> 7 Iron Ingots)
+      * Diamond costs are lower (e.g. Diamond Leggings 4 -> 3 Diamonds)
+      * The Red Merchant's Bombs, Cannons and Cannonballs cost fewer Iron Nuggets
+    * Fixed some Copper equipment having 4 Rune sockets instead of 5
+  * Modulation 4.5.6 -> 5.0.0
+  * RuneEnchanting 1.6.12.1 -> 1.6.13.0
+    * The Invulnerability Rune is now called I-Framed
+    * Wooden equipment can now have 2 curses, like Leather
+  * Snappy Blocks 1.0.1 -> 1.1.1
+    * Crafting Tables now animate when placed and broken
 
 # 4.17.1
 * Replaced Hang Glider with Reliable Gliders

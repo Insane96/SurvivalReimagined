@@ -12,12 +12,14 @@
   "breakSpeed": 100,
   "breakStrength": 100,
   "chips": true,
+  "sparks": false,
   "placeEffect": "bits",
   "placeStrength": 100,
   "cubes": true,
   "items": true,
   "pickup": true,
   "landingStyle": "hop",
+  "landDust": false,
   "intensity": 100,
   "calm": false,
   "tune": {
@@ -74,6 +76,7 @@
     "place.jelly": 0.18,
     "slime.squash": 0.45,
     "slime.stretch": 0.3,
-    "slime.hop": 0.07
+    "slime.hop": 0.07,
+    "land.wisps": 5.0
   }
 }
