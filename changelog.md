@@ -1,3 +1,11 @@
+# Upcoming
+* Replaced Hang Glider with Reliable Gliders
+  * The Glider opens by itself when you fall from a high place while holding it, and has the same glide ratio as the Hang Glider, but is slower
+  * You can't use the hand holding it while gliding
+  * It lasts as long as the Hang Glider in flight (about a minute and a half) and is cheaper: 3 Phantom Membranes, 3 Leather and 3 Sticks, no Iron
+  * The "Catch the Wind" advancement is now in the Adventure tab, after "Sweet Dreams"
+  * Hang Gliders no longer work: craft them to turn them into a Glider (take the Runes off first, or they are lost). Glider Wings and Frameworks give back their materials. Hang Glider will be removed in a future version, along with any Hang Gliders not converted
+
 # 4.17.0
 * Added Better Cloud Shadows
 * Added Modulation

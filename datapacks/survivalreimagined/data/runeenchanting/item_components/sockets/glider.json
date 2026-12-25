@@ -1,5 +1,5 @@
 {
-    "item": "#hangglider:hang_gliders",
+    "item": "reliable_gliders:glider",
     "components": {
         "runeenchanting:sockets": 2
     }

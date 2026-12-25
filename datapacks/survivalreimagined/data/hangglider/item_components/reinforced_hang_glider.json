@@ -1,0 +1,9 @@
+{
+    "item": "hangglider:reinforced_hang_glider",
+    "components": {
+        "minecraft:lore": [
+            "{\"translate\":\"tooltip.survivalreimagined.hang_glider_conversion\",\"color\":\"yellow\",\"italic\":false}",
+            "{\"translate\":\"tooltip.survivalreimagined.hang_glider_conversion.runes\",\"color\":\"red\",\"italic\":false}"
+        ]
+    }
+}

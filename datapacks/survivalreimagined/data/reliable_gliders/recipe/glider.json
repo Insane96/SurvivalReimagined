@@ -2,22 +2,23 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "key": {
-    "#": [
-      {
-        "item": "minecraft:phantom_membrane"
-      }
-    ],
+    "M": {
+      "item": "minecraft:phantom_membrane"
+    },
     "S": {
       "item": "minecraft:stick"
+    },
+    "L": {
+      "item": "minecraft:leather"
     }
   },
   "pattern": [
-    "  S",
-    " S#",
-    "S##"
+    "MLM",
+    "LSL",
+    "SMS"
   ],
   "result": {
     "count": 1,
-    "id": "hangglider:glider_wing"
+    "id": "reliable_gliders:glider"
   }
 }

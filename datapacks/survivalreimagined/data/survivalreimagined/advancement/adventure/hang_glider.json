@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "hangglider:hang_glider"
+			"id": "reliable_gliders:glider"
 		},
 		"title": {
 			"translate": "advancements.survivalreimagined.hang_glider.title"
@@ -14,14 +14,14 @@
 		"announce_to_chat": true,
 		"hidden": false
 	},
-	"parent": "minecraft:story/smelt_iron",
+	"parent": "minecraft:adventure/sleep_in_bed",
 	"criteria": {
-		"has_hang_glider": {
+		"has_glider": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"items": [
 					{
-						"items": "hangglider:hang_glider"
+						"items": "reliable_gliders:glider"
 					}
 				]
 			}
@@ -29,7 +29,7 @@
 	},
 	"requirements": [
 		[
-			"has_hang_glider"
+			"has_glider"
 		]
 	]
 }

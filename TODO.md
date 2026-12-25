@@ -1,1 +1,2 @@
 * Vanilla Backport: unwaxed `minecraft:lightning_rod` doesn't attract lightning (ServerLevelMixin replaces findLightningRod and only checks its `minecraft:lightning_rods` POI, which lacks the base rod). Check on updates, remove the changelog known issue and the second text of the `vanillabackport_lightning_rod` EMI page when fixed
+* Remove Hang Glider in a future version (kept since the release after 4.17.0 only to convert Hang Gliders into Reliable Gliders' Glider): see the Reliable Gliders entry in CLAUDE.md for what to delete

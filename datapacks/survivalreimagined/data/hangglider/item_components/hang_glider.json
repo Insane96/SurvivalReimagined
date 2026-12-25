@@ -1,6 +1,10 @@
 {
     "item": "hangglider:hang_glider",
     "components": {
-        "minecraft:max_damage": 409
+        "minecraft:max_damage": 409,
+        "minecraft:lore": [
+            "{\"translate\":\"tooltip.survivalreimagined.hang_glider_conversion\",\"color\":\"yellow\",\"italic\":false}",
+            "{\"translate\":\"tooltip.survivalreimagined.hang_glider_conversion.runes\",\"color\":\"red\",\"italic\":false}"
+        ]
     }
 }

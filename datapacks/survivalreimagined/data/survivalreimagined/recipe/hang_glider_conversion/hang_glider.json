@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "hangglider:hang_glider"
+    }
+  ],
+  "result": {
+    "id": "reliable_gliders:glider"
+  }
+}

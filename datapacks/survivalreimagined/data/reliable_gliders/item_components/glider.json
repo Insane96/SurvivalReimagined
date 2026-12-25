@@ -1,0 +1,6 @@
+{
+    "item": "reliable_gliders:glider",
+    "components": {
+        "minecraft:max_damage": 102
+    }
+}

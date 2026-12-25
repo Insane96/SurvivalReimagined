@@ -1,0 +1,9 @@
+{
+    "type": "emi:info",
+    "stacks": [
+        "item:reliable_gliders:glider"
+    ],
+    "text": [
+        "emi.info.reliable_gliders.glider"
+    ]
+}

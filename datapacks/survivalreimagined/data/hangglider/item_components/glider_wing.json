@@ -1,0 +1,8 @@
+{
+    "item": "hangglider:glider_wing",
+    "components": {
+        "minecraft:lore": [
+            "{\"translate\":\"tooltip.survivalreimagined.glider_part_conversion\",\"color\":\"yellow\",\"italic\":false}"
+        ]
+    }
+}
