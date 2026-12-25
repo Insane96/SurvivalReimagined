@@ -1,0 +1,11 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.bookshelves",
+  "contents": [
+    "minecraft:bookshelf"
+  ],
+  "regexes": [
+    "quark:.+_bookshelf",
+    "everycomp:q/[a-z0-9_]+/.+_bookshelf"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.trapped_chests",
+  "contents": [
+    "minecraft:trapped_chest"
+  ],
+  "regexes": [
+    "quark:trapped_(?!lootr_).+_chest",
+    "everycomp:q/[a-z0-9_]+/trapped_.+_chest"
+  ]
+}

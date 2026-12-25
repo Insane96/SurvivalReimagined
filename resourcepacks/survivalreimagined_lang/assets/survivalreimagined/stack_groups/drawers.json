@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.drawers",
+  "regexes": [
+    "(storagedrawers:|everycomp:sd/[a-z0-9_]+/)(?!.*compacting).+_(full|half)_drawers_[124]"
+  ]
+}

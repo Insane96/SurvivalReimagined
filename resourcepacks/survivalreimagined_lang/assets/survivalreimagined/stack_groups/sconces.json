@@ -1,0 +1,8 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.sconces",
+  "regexes": [
+    "supplementaries:sconce(_(soul|ender|glow|nether_brass))?",
+    "supplementaries:(waxed_)?((exposed|weathered|oxidized)_)?copper_sconce"
+  ]
+}

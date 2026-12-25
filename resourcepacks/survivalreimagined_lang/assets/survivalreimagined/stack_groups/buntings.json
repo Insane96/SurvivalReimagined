@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.buntings",
+  "regexes": [
+    "supplementaries:bunting(_.+)?"
+  ]
+}

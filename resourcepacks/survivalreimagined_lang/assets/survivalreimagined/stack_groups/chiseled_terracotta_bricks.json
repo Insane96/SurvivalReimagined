@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.chiseled_terracotta_bricks",
+  "regexes": [
+    "clayworks:chiseled_([a-z_]+_)?terracotta_bricks"
+  ]
+}

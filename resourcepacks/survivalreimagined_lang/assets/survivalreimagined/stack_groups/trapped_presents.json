@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.trapped_presents",
+  "regexes": [
+    "supplementaries:trapped_present(_.+)?"
+  ]
+}

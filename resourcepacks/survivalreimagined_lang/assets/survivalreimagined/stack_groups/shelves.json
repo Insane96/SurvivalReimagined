@@ -1,0 +1,9 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.shelves",
+  "regexes": [
+    "minecraft:.+_shelf",
+    "ecologics:.+_shelf",
+    "everycomp:vanillabackport/[a-z0-9_]+/.+_shelf"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.cushions",
+  "regexes": [
+    "minecraft:.+_cushion"
+  ]
+}

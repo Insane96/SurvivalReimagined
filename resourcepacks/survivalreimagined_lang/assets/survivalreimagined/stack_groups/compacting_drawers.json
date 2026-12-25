@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.compacting_drawers",
+  "regexes": [
+    "storagedrawers:(framed_)?compacting_(half_)?drawers_[23]"
+  ]
+}

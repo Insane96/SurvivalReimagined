@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.glass_shards",
+  "regexes": [
+    "quark:.+_shard"
+  ]
+}

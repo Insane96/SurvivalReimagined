@@ -1,0 +1,10 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.decorated_pots",
+  "contents": [
+    "minecraft:decorated_pot"
+  ],
+  "regexes": [
+    "clayworks:.+_decorated_pot"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.pet_beds",
+  "regexes": [
+    "redomesticate:pet_bed(_.+)?"
+  ]
+}

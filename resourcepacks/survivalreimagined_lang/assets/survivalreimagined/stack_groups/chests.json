@@ -1,0 +1,12 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.chests",
+  "contents": [
+    "minecraft:chest"
+  ],
+  "regexes": [
+    "quark:(?!trapped_|lootr_).+_chest",
+    "everycomp:q/[a-z0-9_]+/(?!trapped_).+_chest",
+    "minecraft:(waxed_)?((exposed|weathered|oxidized)_)?copper_chest"
+  ]
+}

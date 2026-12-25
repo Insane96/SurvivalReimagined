@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.presents",
+  "regexes": [
+    "supplementaries:present(_.+)?"
+  ]
+}

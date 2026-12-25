@@ -1,0 +1,8 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.posts",
+  "regexes": [
+    "quark:.+_post",
+    "everycomp:q/[a-z0-9_]+/.+_post"
+  ]
+}

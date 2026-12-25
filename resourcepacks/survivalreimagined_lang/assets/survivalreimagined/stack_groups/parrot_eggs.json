@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.parrot_eggs",
+  "regexes": [
+    "vibrantparrots:.+_parrot_egg"
+  ]
+}

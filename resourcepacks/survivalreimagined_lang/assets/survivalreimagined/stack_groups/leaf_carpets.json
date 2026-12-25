@@ -1,0 +1,8 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.leaf_carpets",
+  "regexes": [
+    "quark:.+_leaf_carpet",
+    "everycomp:q/[a-z0-9_]+/.+_leaf_carpet"
+  ]
+}

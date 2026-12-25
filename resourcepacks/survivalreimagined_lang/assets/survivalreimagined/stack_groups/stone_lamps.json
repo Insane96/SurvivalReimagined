@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.stone_lamps",
+  "regexes": [
+    "supplementaries:.+_lamp"
+  ]
+}

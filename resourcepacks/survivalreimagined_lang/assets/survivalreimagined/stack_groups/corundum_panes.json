@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.corundum_panes",
+  "regexes": [
+    "quark:.+_corundum_pane"
+  ]
+}

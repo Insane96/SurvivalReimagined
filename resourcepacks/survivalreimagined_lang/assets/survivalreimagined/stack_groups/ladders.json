@@ -1,0 +1,11 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.ladders",
+  "contents": [
+    "minecraft:ladder"
+  ],
+  "regexes": [
+    "quark:.+_ladder",
+    "everycomp:q/[a-z0-9_]+/.+_ladder"
+  ]
+}

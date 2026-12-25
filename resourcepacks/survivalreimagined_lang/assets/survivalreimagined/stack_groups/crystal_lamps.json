@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.crystal_lamps",
+  "regexes": [
+    "quark:.+_crystal_lamp"
+  ]
+}

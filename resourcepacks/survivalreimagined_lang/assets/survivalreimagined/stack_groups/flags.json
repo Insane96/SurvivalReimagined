@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.flags",
+  "regexes": [
+    "supplementaries:flag_.+"
+  ]
+}

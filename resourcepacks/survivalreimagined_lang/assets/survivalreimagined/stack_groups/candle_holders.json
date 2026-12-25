@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.candle_holders",
+  "regexes": [
+    "supplementaries:candle_holder(_.+)?"
+  ]
+}

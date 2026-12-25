@@ -1,0 +1,8 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.hollow_logs",
+  "regexes": [
+    "quark:hollow_.+",
+    "everycomp:q/[a-z0-9_]+/hollow_.+"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.corundum_clusters",
+  "regexes": [
+    "quark:.+_corundum_cluster"
+  ]
+}

@@ -1,3 +1,6 @@
+# Upcoming
+* EMI groups more item families into one expandable entry: Drawers, Chests, Bookshelves, Ladders, Posts, Hollow Logs, Hedges, Shelves, Steps, Vertical Slabs, Flags, Presents, Sconces, Daggers, Arrows and more
+
 # 4.17.1
 * Replaced Hang Glider with Reliable Gliders
   * The Glider opens by itself when you fall from a high place while holding it, and has the same glide ratio as the Hang Glider, but is slower

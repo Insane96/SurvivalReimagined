@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.corundum",
+  "regexes": [
+    "quark:(waxed_)?[a-z]+_corundum"
+  ]
+}

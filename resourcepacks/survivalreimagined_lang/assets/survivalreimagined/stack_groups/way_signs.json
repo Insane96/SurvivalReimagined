@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.way_signs",
+  "regexes": [
+    "supplementaries:.*way_sign.*"
+  ]
+}

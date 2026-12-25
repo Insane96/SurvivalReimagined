@@ -1,0 +1,8 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.vertical_slabs",
+  "priority": 1,
+  "regexes": [
+    "bitsandbalance:vertical_(?!.+_step$).+"
+  ]
+}

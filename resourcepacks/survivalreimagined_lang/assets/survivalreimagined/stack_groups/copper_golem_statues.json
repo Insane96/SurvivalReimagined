@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.copper_golem_statues",
+  "regexes": [
+    "minecraft:(waxed_)?((exposed|weathered|oxidized)_)?copper_golem_statue"
+  ]
+}

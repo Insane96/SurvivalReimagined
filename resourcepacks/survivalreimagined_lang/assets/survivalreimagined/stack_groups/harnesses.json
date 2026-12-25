@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.harnesses",
+  "regexes": [
+    "minecraft:.+_harness"
+  ]
+}

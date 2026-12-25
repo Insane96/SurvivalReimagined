@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.drawer_trims",
+  "regexes": [
+    "(storagedrawers:|everycomp:sd/[a-z0-9_]+/).+_trim"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.shingles",
+  "regexes": [
+    "quark:([a-z_]+_)?shingles"
+  ]
+}

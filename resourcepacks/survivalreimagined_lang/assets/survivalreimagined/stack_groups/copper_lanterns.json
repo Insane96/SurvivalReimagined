@@ -1,0 +1,7 @@
+{
+  "type": "remi:group",
+  "name": "stackgroup.survivalreimagined.copper_lanterns",
+  "regexes": [
+    "minecraft:(waxed_)?((exposed|weathered|oxidized)_)?copper_lantern"
+  ]
+}
