@@ -63,7 +63,7 @@ add("minecraft:warden", "Enhanced AI (MPR `warden`)", "sale i blocchi interi sen
 add("minecraft:warden", "Enhanced AI `Warden darkness/listen/sonic boom range`", "Darkness e Sonic Boom da molto più lontano, sente le vibrazioni più lontano")
 add("minecraft:vindicator", "Enhanced AI (MPR `fuck_vindicators`)", "molto meno danno")
 add("minecraft:vex", "Enhanced AI (MPR `fuck_vexes`, `scale/vexes`)", "molta meno vita, più grande")
-add(["minecraft:vex", "minecraft:evoker"], "Quark `Vexes Die With Their Masters` / Bits and Balance `despawnVexWithEvoker`", "i Vex muoiono con il loro Evoker")
+add(["minecraft:vex", "minecraft:evoker"], "Quark `Vexes Die With Their Masters` (Bits and Balance `despawnVexWithEvoker` spento: faceva crashare il server)", "i Vex muoiono con il loro Evoker")
 add("minecraft:pillager", "ISO villagers overhaul", "fonte di Smeraldi; pattuglie e raid attivi (`WSCommands.toml`)")
 add("supplementaries:plunderer", "Supplementaries `naval_raid_chance` 0.75", "nei raid parte dei Pillager arriva in barca dal mare, guidata da un Plunderer; Galleon spenti")
 add("minecraft:witch", "Enhanced AI `Dark art` = false", "spento: non evocano villager")

@@ -613,9 +613,9 @@
 	#Despawn With Master
 	[tweaks.despawnWithMaster]
 		#When an Evoker is removed from the world, despawn all Vex summoned by that Evoker.
-		despawnVexWithEvoker = true
+		despawnVexWithEvoker = false
 		#When a Shulker is removed from the world, despawn all Shulker Bullets fired by that Shulker.
-		despawnBulletsWithShulker = true
+		despawnBulletsWithShulker = false
 
 	#Creeper Sunlight Burn
 	[tweaks.creeperSunlightBurn]

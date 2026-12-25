@@ -994,7 +994,7 @@
 	#Changes when parrots (and other shoulder entities) get knocked off the player's shoulder
 	"Enable Shoulder entities" = true
 	#Shulker bullets stop following their target and fall when the shulker that shot them dies
-	"Enable Shulker bullets fall" = false
+	"Enable Shulker bullets fall" = true
 	#Silverfish play their step sound, unused in vanilla
 	"Enable Silverfish step sound" = true
 	#Spiders can't climb Glazed Terracotta. The insanesurvivaloverhaul:spiders_cant_climb block tag can be used to change the blocks.
