@@ -1,4 +1,4 @@
-# Upcoming
+# 4.17.1
 * Replaced Hang Glider with Reliable Gliders
   * The Glider opens by itself when you fall from a high place while holding it, and has the same glide ratio as the Hang Glider, but is slower
   * You can't use the hand holding it while gliding
