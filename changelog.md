@@ -1,4 +1,4 @@
-# Upcoming
+# 4.17.2
 * Hopefully fixed a server crash when a player died or went through a portal near an Evoker or a Shulker
   * Shulker Bullets no longer disappear when their Shulker dies: they stop following you and fall
 * EMI groups more item families into one expandable entry: Drawers, Chests, Bookshelves, Ladders, Posts, Hollow Logs, Hedges, Shelves, Steps, Vertical Slabs, Flags, Presents, Sconces, Daggers, Arrows and more
