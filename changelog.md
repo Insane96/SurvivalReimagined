@@ -1,3 +1,8 @@
+# Upcoming
+* Two slabs of different materials can now be placed in the same block (e.g. Oak bottom and Stone top), and each half is mined separately
+* Lanterns, Chains, Hanging Signs and Levers can now hang below top slabs
+* Fixed Vertical Slabs, Steps and Vertical Steps being invisible and letting you see through walls
+
 # 4.17.2
 * Hopefully fixed a server crash when a player died or went through a portal near an Evoker or a Shulker
   * Shulker Bullets no longer disappear when their Shulker dies: they stop following you and fall
