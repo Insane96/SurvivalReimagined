@@ -500,7 +500,6 @@ Questi valgono per quasi tutti i mob e nella matrice sono solo una sigla accanto
 - ISO Aging: vita lunga; adulti e anziani danno più lana
 - ISO Breeding: riproduzione più lenta, può fallire, gemelli
 - ISO Breeding + Well fed: non si fa riprodurre a mano: si innamora da solo, più spesso se nutrito ('well fed'), meno se affollato
-- Name Tag Upgrade: il nome si toglie con le cesoie (prima la lana)
 - Supplementaries Cage: catturabile in gabbia da cucciolo
 - Supplementaries Fodder: mangia il Fodder
 - **Cibo (tag)**: `minecraft:sheep_food` = wheat, supplementaries:flax (ultimo: supplementaries)

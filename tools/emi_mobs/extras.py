@@ -106,7 +106,6 @@ add("minecraft:chicken", "ISO Animal products", "uova più lente; da un uovo lan
 add(["minecraft:cow", "minecraft:mooshroom", "minecraft:goat"], "ISO `Fluid cooldown`", "si mungono una volta ogni tanto (anche lo stufato del Mooshroom)")
 add("minecraft:mooshroom", "Mooshroom Tweaks `becomeBrownChance` 0.5", "?metà dei Mooshroom è marrone")
 add("minecraft:sheep", "ISO Aging", "adulti e anziani danno più lana")
-add("minecraft:sheep", "Name Tag Upgrade", "il nome si toglie con le cesoie (prima la lana)")
 add(["minecraft:rabbit"], "Quark `Safer Creatures`", "meno danno da caduta")
 add(["minecraft:cow", "minecraft:pig", "minecraft:chicken"], "Vanilla Backport `farm_animal_variants` = false", "spento: nessuna variante")
 add(["minecraft:pig", "minecraft:strider"], "ISO `Unsaddle with shears`", "le cesoie tolgono la sella, se non c'è nessuno in groppa")
