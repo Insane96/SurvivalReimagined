@@ -5,6 +5,7 @@
 * Fixed Vertical Slabs, Steps and Vertical Steps being invisible and letting you see through walls
 * Removed Shadow Drop, as it also drew its shadow on the items shown on Labels
 * Removed Name Tag Upgrade, as removing a name with Shears duplicated the Name Tag. Use a blank Name Tag on the mob to remove its name
+* Fixed items shared in chat (Shift + Chat key while hovering an item) showing their icon twice
 
 # 4.17.2
 * Hopefully fixed a server crash when a player died or went through a portal near an Evoker or a Shulker
