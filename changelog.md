@@ -1,4 +1,4 @@
-# Upcoming
+# 4.17.3
 * Added Killer POV
 * Two slabs of different materials can now be placed in the same block (e.g. Oak bottom and Stone top), and each half is mined separately
 * Lanterns, Chains, Hanging Signs and Levers can now hang below top slabs
