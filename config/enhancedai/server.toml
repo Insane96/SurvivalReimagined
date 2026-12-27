@@ -1560,7 +1560,9 @@
 
 [Phantoms]
 	#Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
-	"Enable Grabbing phantoms" = true
+	"Enable Grabbing phantoms" = false
+	#Phantoms fly through blocks like Vexes. Only phantoms in the enhancedai:phantom/phasing entity type tag are affected by this feature.
+	"Enable Phasing phantoms" = true
 
 	#Phantoms grab the entities they hit and carry them in the air until the grabbed entity hits them back. Only phantoms in the enhancedai:phantom/grab_targets entity type tag are affected by this feature.
 	[Phantoms."Grabbing phantoms"]
@@ -1574,3 +1576,8 @@
 		"Slow falling duration" = 200
 		#If true, grabbed entities will hang from below the phantom instead of sitting on top
 		"Hang from below" = true
+
+	#Phantoms fly through blocks like Vexes. Only phantoms in the enhancedai:phantom/phasing entity type tag are affected by this feature.
+	[Phantoms."Phasing phantoms"]
+		#If true, phasing phantoms can target and keep attacking players they can't see, e.g. players under a roof
+		"Ignore line of sight" = true

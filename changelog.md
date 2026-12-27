@@ -7,6 +7,13 @@
 * Removed Name Tag Upgrade, as removing a name with Shears duplicated the Name Tag. Use a blank Name Tag on the mob to remove its name
 * Fixed items shared in chat (Shift + Chat key while hovering an item) showing their icon twice
 * Updated Mods
+  * Enhanced AI 4.3.9.1 -> 4.3.10.0
+    * Phantoms now fly through blocks and keep attacking you even under a roof
+    * Phantoms no longer grab you and carry you up in the air
+    * Fixed players killed while grabbed by a Drowned sometimes appearing on its back after respawning
+  * Experience Tweaks 1.1.7.0 -> 1.2.0.0
+    * Items renamed in an Anvil can use formatting codes: `&` followed by a code (e.g. `&c` for red, `&l` for bold). Hover the `?` in the Anvil to see all the codes
+      * Anvil names can be twice as long, to make room for the codes
   * ModernFix 5.29.1 -> 5.29.2
   * Modulation 5.0.0 -> 5.0.1
   * Moonlight 3.9.7 -> 3.9.9

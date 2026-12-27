@@ -12,6 +12,8 @@
 	"Enable Anvil xp cost" = true
 	#Makes repairing items cost less materials instead of an arbitrary 4. Allows custom anvil repair recipes defined via datapacks in data/<modid>/anvil_repairs/.
 	"Enable Anvil better repair" = true
+	#Lets players use formatting codes when renaming items in an anvil: `&` followed by a code (e.g. `&c` for red, `&l` for bold), listed in the tooltip of the `?` in the anvil screen. The max name length is doubled to make room for the codes.
+	"Enable Anvil name formatting" = true
 
 	#Changes the chance for anvils to degrade on use and allows repairing anvils with items in the experiencetweaks:repairs_anvil item tag.
 	[Anvil."Anvil degradation"]
@@ -66,6 +68,11 @@
 		# Default: 0.5
 		# Range: 0.0 ~ 1.7976931348623157E308
 		"Xp cost per enchantment level" = 0.5
+
+	#Lets players use formatting codes when renaming items in an anvil: `&` followed by a code (e.g. `&c` for red, `&l` for bold), listed in the tooltip of the `?` in the anvil screen. The max name length is doubled to make room for the codes.
+	[Anvil."Anvil name formatting"]
+		#Renamed items' names are always in italic, like vanilla, so it's clear they've been renamed. If disabled, names are in italic only when using the italic formatting code.
+		"Force italic" = true
 
 [Experience]
 	#Various changes to dropped experience.

@@ -44,7 +44,7 @@ add("minecraft:enderman", "Enhanced AI `Look anger cone`", "si arrabbia guardand
 add("minecraft:enderman", "Supplementaries `enderman_head`", "la testa droppa e fa da componente redstone quando la guardi (pagina item già esistente?)")
 add("minecraft:phantom", "ISO `Tired tied phantoms`", "spawnano in base alla stanchezza, non all'insonnia: da Tired II, +25% di probabilità per livello sopra I (sempre da Tired V), +10% di Phantom e più probabilità che siano più grandi")
 add("minecraft:phantom", "Enhanced AI (MPR `scale/phantoms`)", "dimensioni casuali, fino a molto più grandi")
-add("minecraft:phantom", "Bits and Balance `enableImprovedPhantoms`", "i colpi danno Slowness che si accumula; Pickup spento, e spente anche le opzioni di trasporto (doppio danno, caduta automatica, caduta se colpito, Slow Falling) per non toccare la presa di Enhanced AI")
+add("minecraft:phantom", "Bits and Balance `enableImprovedPhantoms`", "i colpi danno Slowness che si accumula; Pickup spento, e spente anche le opzioni di trasporto (doppio danno, caduta automatica, caduta se colpito, Slow Falling) come la presa di Enhanced AI (`Grabbing phantoms`, spenta)")
 add(["minecraft:slime", "minecraft:magma_cube"], "Enhanced AI `Slime attack fix`", "fanno danno al salto e all'atterraggio, non a ogni tick di contatto")
 add("minecraft:slime", "Quark `Slimes To Magma Cubes`", "uno Slime ucciso da un Magma Block (danno `hotFloor`) si divide in Magma Cube")
 add("minecraft:slime", "Quark `Slime In A Bucket`", "gli Slime piccoli si raccolgono con un secchio (fanno saltellare nei chunk slime)")
