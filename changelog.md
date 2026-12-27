@@ -6,6 +6,16 @@
 * Removed Shadow Drop, as it also drew its shadow on the items shown on Labels
 * Removed Name Tag Upgrade, as removing a name with Shears duplicated the Name Tag. Use a blank Name Tag on the mob to remove its name
 * Fixed items shared in chat (Shift + Chat key while hovering an item) showing their icon twice
+* Updated Mods
+  * ModernFix 5.29.1 -> 5.29.2
+  * Modulation 5.0.0 -> 5.0.1
+  * Moonlight 3.9.7 -> 3.9.9
+  * Music Tweaks 2.1.1 -> 2.2.0
+  * Quark 4.1-490 -> 4.1-491
+    * New textures for Shingles, Jasper, Iron Plates, Iron Rods, Grates, Dirty Glass, Ancient Saplings, Bottled Clouds, Dragon Scales, the Totem of Holding and more
+    * Piglins now get angry when you open or break Quark's Nether Brick, Purpur and Prismarine Chests, like the wooden ones
+  * Supplementaries 4.1.8 -> 4.1.9
+    * Barnacles on shores now generate on underwater cliffs, just below the surface
 
 # 4.17.2
 * Hopefully fixed a server crash when a player died or went through a portal near an Evoker or a Shulker
