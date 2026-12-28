@@ -6,6 +6,7 @@
   * Adventure Dungeons keeps Storyteller (find any of its dungeons or ruins) and Adventure Only Begins (find all of them)
   * Field Guide keeps Aha!, You Can't See Me and Living Encyclopedia. Staring Contest was removed, as it was also granted by killing an Enderman
   * Moog's Nether Structures loses Bone to be wild and Hoard to please
+* Incendium's biomes now show their names instead of the translation key
 * Updated Mods
   * Amendments 2.3.7 -> 2.3.8
     * Water dripping into a Cauldron with a potion now dilutes it
