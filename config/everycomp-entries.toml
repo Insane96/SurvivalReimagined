@@ -28,7 +28,7 @@
 
 		[types.wood_type.quark]
 			azalea = true
-			ancient = true
+			ancient = false
 			blossom = true
 
 		[types.leaves_type.ecologics]
@@ -46,7 +46,7 @@
 			yellow_poplar = true
 
 		[types.leaves_type.quark]
-			ancient = true
+			ancient = false
 			blue_blossom = true
 			lavender_blossom = true
 			orange_blossom = true

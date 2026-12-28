@@ -6,380 +6,341 @@
         "minecraft:adventure/root"
       ],
       "positions": {
-        "insanesurvivaloverhaul:adventure/bundle": [
-          169,
-          -223
+        "adventuredungeons:adventuredungeons/adventure_only_begins": [
+          -150,
+          163
         ],
-        "insanesurvivaloverhaul:adventure/chainmail": [
+        "adventuredungeons:adventuredungeons/ruins_past": [
+          -115,
+          134
+        ],
+        "fieldguide:first_discovery": [
+          -208,
+          136
+        ],
+        "fieldguide:invisible_scan": [
+          -227,
+          174
+        ],
+        "fieldguide:root": [
+          -179,
+          103
+        ],
+        "insanesurvivaloverhaul:adventure/bundle": [
           225,
           -203
         ],
+        "insanesurvivaloverhaul:adventure/chainmail": [
+          274,
+          -178
+        ],
         "insanesurvivaloverhaul:adventure/cloth": [
-          253,
-          -140
+          285,
+          -113
         ],
         "insanesurvivaloverhaul:adventure/crystal_heart": [
           143,
-          22
+          21
         ],
         "insanesurvivaloverhaul:adventure/tired_x": [
-          175,
-          54
+          176,
+          53
         ],
         "insanesurvivaloverhaul:adventure/unfair_oneshot": [
-          116,
-          57
+          117,
+          55
         ],
         "insanesurvivaloverhaul:mining/ore_rock": [
-          129,
-          92
+          132,
+          90
         ],
         "insanesurvivaloverhaul:story/diamond_arrow": [
           -311,
-          82
+          83
         ],
         "insanesurvivaloverhaul:story/empowered_spawner_deactivated": [
-          77,
-          78
+          80,
+          77
         ],
         "insanesurvivaloverhaul:story/explosive_arrow": [
           -328,
-          49
+          51
         ],
         "insanesurvivaloverhaul:story/fletching_table": [
-          -243,
-          0
+          -241,
+          18
         ],
         "insanesurvivaloverhaul:story/ice_arrow": [
           -337,
           17
         ],
         "insanesurvivaloverhaul:story/obtain_explosive_barrel": [
-          74,
-          113
+          78,
+          112
         ],
         "insanesurvivaloverhaul:story/obtain_glow_block": [
-          34,
-          90
+          16,
+          91
         ],
         "insanesurvivaloverhaul:story/obtain_mining_charge": [
-          -11,
-          92
+          -90,
+          73
         ],
         "insanesurvivaloverhaul:story/obtain_pouch": [
-          -127,
-          -130
+          -9,
+          152
         ],
         "insanesurvivaloverhaul:story/overweight_pouch": [
-          -150,
-          -163
+          -12,
+          188
         ],
         "insanesurvivaloverhaul:story/quartz_arrow": [
           -337,
           -17
         ],
         "insanesurvivaloverhaul:story/repair_kit": [
-          -77,
-          79
+          -125,
+          48
         ],
         "insanesurvivaloverhaul:story/torch_arrow": [
           -328,
           -49
         ],
         "minecraft:adventure/adventuring_time": [
-          314,
-          -204
+          362,
+          -170
         ],
         "minecraft:adventure/arbalistic": [
-          94,
-          203
+          145,
+          191
         ],
         "minecraft:adventure/avoid_vibration": [
-          -116,
-          57
+          -184,
+          41
         ],
         "minecraft:adventure/blowback": [
-          -120,
-          -197
+          -68,
+          -207
         ],
         "minecraft:adventure/brush_armadillo": [
-          -175,
-          55
+          -146,
+          -11
         ],
         "minecraft:adventure/bullseye": [
-          390,
-          40
+          375,
+          78
         ],
         "minecraft:adventure/craft_decorated_pot_using_only_sherds": [
-          -107,
-          176
-        ],
-        "minecraft:adventure/crafters_crafting_crafters": [
-          -143,
-          22
-        ],
-        "minecraft:adventure/fall_from_world_height": [
-          -143,
-          -22
-        ],
-        "minecraft:adventure/heart_transplanter": [
-          -56,
-          -85
-        ],
-        "minecraft:adventure/hero_of_the_village": [
           -225,
           -125
         ],
+        "minecraft:adventure/crafters_crafting_crafters": [
+          -184,
+          -41
+        ],
+        "minecraft:adventure/fall_from_world_height": [
+          -49,
+          -87
+        ],
+        "minecraft:adventure/heart_transplanter": [
+          -37,
+          -120
+        ],
+        "minecraft:adventure/hero_of_the_village": [
+          -107,
+          176
+        ],
         "minecraft:adventure/honey_block_slide": [
-          -45,
-          -119
+          -4,
+          -92
         ],
         "minecraft:adventure/kill_a_mob": [
           243,
           0
         ],
         "minecraft:adventure/kill_all_mobs": [
-          333,
-          -34
-        ],
-        "minecraft:adventure/kill_mob_near_sculk_catalyst": [
           338,
           0
         ],
+        "minecraft:adventure/kill_mob_near_sculk_catalyst": [
+          333,
+          34
+        ],
         "minecraft:adventure/lighten_up": [
-          -68,
-          -207
-        ],
-        "minecraft:adventure/lightning_rod_with_villager_no_fire": [
-          11,
-          -92
-        ],
-        "minecraft:adventure/minecraft_trials_edition": [
-          -19,
-          -152
-        ],
-        "minecraft:adventure/ol_betsy": [
-          19,
-          152
-        ],
-        "minecraft:adventure/overoverkill": [
           -14,
           -211
         ],
+        "minecraft:adventure/lightning_rod_with_villager_no_fire": [
+          38,
+          -89
+        ],
+        "minecraft:adventure/minecraft_trials_edition": [
+          27,
+          -151
+        ],
+        "minecraft:adventure/ol_betsy": [
+          63,
+          147
+        ],
+        "minecraft:adventure/overoverkill": [
+          41,
+          -210
+        ],
         "minecraft:adventure/play_jukebox_in_meadows": [
-          362,
-          -170
+          401,
+          -132
         ],
         "minecraft:adventure/read_power_of_chiseled_bookshelf": [
-          44,
-          -119
+          78,
+          -112
         ],
         "minecraft:adventure/revaulting": [
-          48,
-          -245
+          110,
+          -237
         ],
         "minecraft:adventure/root": [
           0,
           0
         ],
         "minecraft:adventure/salvage_sherd": [
-          -91,
-          141
+          -179,
+          -102
         ],
         "minecraft:adventure/shoot_arrow": [
-          328,
-          51
+          311,
+          83
         ],
         "minecraft:adventure/sleep_in_bed": [
-          334,
-          -132
+          364,
+          -97
         ],
         "minecraft:adventure/sniper_duel": [
-          375,
-          78
-        ],
-        "minecraft:adventure/summon_iron_golem": [
-          -169,
-          183
-        ],
-        "minecraft:adventure/throw_trident": [
-          301,
-          98
-        ],
-        "minecraft:adventure/totem_of_undying": [
-          268,
-          127
-        ],
-        "minecraft:adventure/trade": [
-          -160,
-          114
-        ],
-        "minecraft:adventure/trade_at_world_height": [
-          -214,
-          163
-        ],
-        "minecraft:adventure/trim_with_all_exclusive_armor_patterns": [
-          -60,
-          184
-        ],
-        "minecraft:adventure/trim_with_any_armor_pattern": [
-          -55,
-          148
-        ],
-        "minecraft:adventure/two_birds_one_arrow": [
-          41,
-          210
-        ],
-        "minecraft:adventure/under_lock_and_key": [
-          41,
-          -210
-        ],
-        "minecraft:adventure/very_very_frightening": [
           350,
           115
         ],
-        "minecraft:adventure/voluntary_exile": [
-          -192,
-          -97
+        "minecraft:adventure/spyglass_at_dragon": [
+          -352,
+          139
         ],
-        "minecraft:adventure/walk_on_powder_snow_with_leather_boots": [
-          401,
-          -132
+        "minecraft:adventure/spyglass_at_ghast": [
+          -303,
+          120
         ],
-        "minecraft:adventure/who_needs_rockets": [
-          94,
-          -203
+        "minecraft:adventure/spyglass_at_parrot": [
+          -254,
+          100
         ],
-        "minecraft:adventure/whos_the_pillager_now": [
-          -14,
-          211
-        ],
-        "quark:content/crawl_in_hollow_log": [
-          55,
-          -85
-        ],
-        "quark:content/get_bottled_cloud": [
-          102,
-          -104
-        ],
-        "quark:content/get_diamond_heart": [
-          234,
-          152
-        ],
-        "quark:content/get_forgotten_hat": [
-          192,
-          174
-        ],
-        "quark:content/get_own_head": [
-          145,
-          191
-        ],
-        "quark:content/make_stoneling": [
-          274,
-          178
-        ],
-        "quark:content/pathfinder_map_center": [
-          -253,
-          140
-        ],
-        "quark:content/tatami_gaeshi": [
-          97,
-          -69
-        ],
-        "runeenchanting:curse_learned": [
-          -364,
-          -97
-        ],
-        "runeenchanting:first_rune": [
-          -218,
-          -64
-        ],
-        "runeenchanting:rune_removed": [
+        "minecraft:adventure/summon_iron_golem": [
           -311,
           -82
         ],
-        "runeenchanting:runic_table": [
+        "minecraft:adventure/throw_trident": [
+          270,
+          127
+        ],
+        "minecraft:adventure/totem_of_undying": [
+          234,
+          152
+        ],
+        "minecraft:adventure/trade": [
+          -211,
+          -80
+        ],
+        "minecraft:adventure/trade_at_world_height": [
           -285,
           -115
         ],
-        "supplementaries:adventure/cannon": [
-          153,
-          -75
-        ],
-        "supplementaries:adventure/globe": [
-          -285,
-          115
-        ],
-        "supplementaries:adventure/road_sign": [
-          132,
-          -41
-        ],
-        "survivalreimagined:adventure/framing_table": [
+        "minecraft:adventure/trim_with_all_exclusive_armor_patterns": [
           -190,
           -146
         ],
-        "survivalreimagined:adventure/hang_glider": [
+        "minecraft:adventure/trim_with_any_armor_pattern": [
+          -146,
+          -120
+        ],
+        "minecraft:adventure/two_birds_one_arrow": [
+          94,
+          203
+        ],
+        "minecraft:adventure/under_lock_and_key": [
+          94,
+          -203
+        ],
+        "minecraft:adventure/very_very_frightening": [
+          316,
+          148
+        ],
+        "minecraft:adventure/voluntary_exile": [
+          -80,
+          144
+        ],
+        "minecraft:adventure/walk_on_powder_snow_with_leather_boots": [
           430,
           -90
         ],
+        "minecraft:adventure/who_needs_rockets": [
+          145,
+          -191
+        ],
+        "minecraft:adventure/whos_the_pillager_now": [
+          41,
+          210
+        ],
+        "quark:content/crawl_in_hollow_log": [
+          80,
+          -77
+        ],
+        "quark:content/get_bottled_cloud": [
+          132,
+          -90
+        ],
+        "quark:content/get_own_head": [
+          192,
+          174
+        ],
+        "quark:content/tatami_gaeshi": [
+          117,
+          -56
+        ],
+        "runeenchanting:curse_learned": [
+          -198,
+          -215
+        ],
+        "runeenchanting:first_rune": [
+          -114,
+          -134
+        ],
+        "runeenchanting:rune_removed": [
+          -169,
+          -182
+        ],
+        "runeenchanting:runic_table": [
+          -120,
+          -197
+        ],
+        "supplementaries:adventure/cannon": [
+          176,
+          -53
+        ],
+        "survivalreimagined:adventure/framing_table": [
+          -60,
+          184
+        ],
+        "survivalreimagined:adventure/hang_glider": [
+          447,
+          -45
+        ],
         "survivalreimagined:adventure/heartstone": [
-          190,
-          -29
+          143,
+          -21
         ],
         "survivalreimagined:adventure/storage_drawers": [
-          -159,
-          -113
-        ]
-      }
-    },
-    "fieldguide:root": {
-      "roots": [
-        "fieldguide:root"
-      ],
-      "positions": {
-        "fieldguide:enderman_scan": [
-          96,
-          -49
-        ],
-        "fieldguide:first_discovery": [
-          44,
-          16
-        ],
-        "fieldguide:gem_alert": [
-          96,
-          -17
-        ],
-        "fieldguide:invisible_scan": [
-          96,
-          16
-        ],
-        "fieldguide:let_him_cook": [
-          96,
-          49
-        ],
-        "fieldguide:quick_review": [
-          96,
-          81
-        ],
-        "fieldguide:root": [
-          0,
-          0
-        ],
-        "minecraft:adventure/spyglass_at_dragon": [
-          -132,
-          1
-        ],
-        "minecraft:adventure/spyglass_at_ghast": [
-          -88,
-          1
-        ],
-        "minecraft:adventure/spyglass_at_parrot": [
-          -44,
-          1
+          -45,
+          149
         ],
         "survivalreimagined:fieldguide/all_mobs": [
-          0,
-          32
+          -268,
+          149
         ]
       }
     },
@@ -444,232 +405,204 @@
       ],
       "positions": {
         "ecologics:husbandry/breed_penguin": [
-          -34,
-          -163
+          0,
+          -160
         ],
         "ecologics:husbandry/collect_maple_sap_bucket": [
-          160,
-          130
+          -88,
+          150
         ],
         "ecologics:husbandry/collect_maple_syrup_bottle": [
-          195,
-          159
+          -107,
+          184
         ],
         "ecologics:husbandry/place_spile": [
-          133,
-          97
+          -84,
+          112
         ],
         "ecologics:husbandry/sandcastle": [
-          34,
-          -163
+          88,
+          -150
         ],
         "insanesurvivaloverhaul:story/seeds": [
-          205,
+          198,
           0
         ],
         "minecraft:husbandry/allay_deliver_cake_to_note_block": [
-          -242,
-          -63
+          165,
+          123
         ],
         "minecraft:husbandry/allay_deliver_item_to_player": [
-          -183,
-          -58
+          124,
+          97
         ],
         "minecraft:husbandry/axolotl_in_a_bucket": [
-          -42,
-          198
+          -272,
+          -98
         ],
         "minecraft:husbandry/balanced_diet": [
-          254,
-          -122
+          272,
+          -98
         ],
         "minecraft:husbandry/breed_an_animal": [
-          53,
-          -124
+          84,
+          -112
         ],
         "minecraft:husbandry/complete_catalogue": [
-          -160,
-          130
+          -165,
+          123
         ],
         "minecraft:husbandry/feed_snifflet": [
-          -100,
-          -152
+          -88,
+          -150
         ],
         "minecraft:husbandry/fishy_business": [
-          -73,
-          119
+          -160,
+          -73
         ],
         "minecraft:husbandry/froglights": [
-          122,
-          185
+          107,
+          184
         ],
         "minecraft:husbandry/kill_axolotl_target": [
-          -49,
-          234
+          -321,
+          -116
         ],
         "minecraft:husbandry/leash_all_frog_variants": [
-          100,
-          152
+          88,
+          150
         ],
         "minecraft:husbandry/make_a_sign_glow": [
-          103,
+          97,
           21
         ],
         "minecraft:husbandry/obtain_netherite_hoe": [
-          296,
-          -77
+          309,
+          -34
         ],
         "minecraft:husbandry/obtain_sniffer_egg": [
-          -74,
-          -119
+          -84,
+          -112
         ],
         "minecraft:husbandry/place_dried_ghast_in_water": [
-          128,
+          121,
           56
         ],
         "minecraft:husbandry/plant_any_sniffer_seed": [
-          -122,
-          -185
+          -107,
+          -184
         ],
         "minecraft:husbandry/plant_seed": [
-          262,
+          256,
           0
         ],
         "minecraft:husbandry/remove_wolf_armor": [
-          -208,
-          100
+          -222,
+          80
         ],
         "minecraft:husbandry/repair_wolf_armor": [
-          -242,
-          63
+          -252,
+          28
         ],
         "minecraft:husbandry/ride_a_boat_with_a_goat": [
-          28,
-          66
+          22,
+          62
         ],
         "minecraft:husbandry/root": [
           0,
           0
         ],
         "minecraft:husbandry/safely_harvest_honey": [
-          11,
-          128
+          0,
+          124
         ],
         "minecraft:husbandry/silk_touch_nest": [
-          -17,
-          67
+          -22,
+          63
         ],
         "minecraft:husbandry/tactical_fishing": [
-          -68,
-          158
+          -222,
+          -80
         ],
         "minecraft:husbandry/tadpole_in_a_bucket": [
-          94,
-          114
+          84,
+          112
         ],
         "minecraft:husbandry/tame_an_animal": [
-          -182,
-          58
+          -187,
+          41
         ],
         "minecraft:husbandry/uh_oh": [
-          -60,
-          57
+          -64,
+          50
         ],
         "minecraft:husbandry/wax_off": [
-          42,
-          198
+          0,
+          196
         ],
         "minecraft:husbandry/wax_on": [
-          34,
-          163
+          0,
+          160
         ],
         "minecraft:husbandry/whole_pack": [
-          -260,
-          21
+          -252,
+          -28
         ],
         "pathtodirt:path_to_dirt": [
-          -116,
-          66
-        ],
-        "quark:content/ancient_apple_overlevel": [
-          317,
-          -26
-        ],
-        "quark:content/crab_in_a_bucket": [
-          -122,
-          185
+          -121,
+          56
         ],
         "quark:content/get_all_blossom_saplings": [
-          317,
-          26
-        ],
-        "quark:content/mine_fed_toretoise": [
-          -208,
-          -100
-        ],
-        "quark:content/mine_toretoise": [
-          -150,
-          -86
-        ],
-        "quark:content/pat_potato": [
-          296,
-          77
+          309,
+          34
         ],
         "quark:content/poison_baby": [
-          100,
-          -152
-        ],
-        "quark:content/shiba_help": [
-          -260,
-          -21
-        ],
-        "quark:content/throw_parrot_egg": [
-          160,
-          -130
+          165,
+          -123
         ],
         "supplementaries:husbandry/angry_birds": [
-          -107,
-          11
+          -102,
+          0
         ],
         "supplementaries:husbandry/soap": [
-          -155,
-          -16
-        ],
-        "supplementaries:husbandry/sus_stew": [
-          254,
-          122
-        ],
-        "supplementaries:husbandry/turn_table": [
-          -17,
-          -66
-        ],
-        "supplementaries:husbandry/wrench": [
-          8,
-          -99
-        ],
-        "survivalreimagined:husbandry/coconut_husk": [
-          50,
-          -60
-        ],
-        "survivalreimagined:husbandry/crab_claw": [
-          -114,
-          -106
-        ],
-        "survivalreimagined:husbandry/exotic_saplings": [
-          102,
-          -75
-        ],
-        "survivalreimagined:husbandry/prickly_pear": [
-          89,
-          -39
-        ],
-        "survivalreimagined:husbandry/seashell_tiles": [
-          149,
+          -142,
           -31
         ],
+        "supplementaries:husbandry/sus_stew": [
+          272,
+          98
+        ],
+        "supplementaries:husbandry/turn_table": [
+          -22,
+          -62
+        ],
+        "supplementaries:husbandry/wrench": [
+          0,
+          -95
+        ],
+        "survivalreimagined:husbandry/coconut_husk": [
+          22,
+          -63
+        ],
+        "survivalreimagined:husbandry/crab_claw": [
+          -124,
+          -97
+        ],
+        "survivalreimagined:husbandry/exotic_saplings": [
+          64,
+          -50
+        ],
+        "survivalreimagined:husbandry/prickly_pear": [
+          121,
+          -56
+        ],
+        "survivalreimagined:husbandry/seashell_tiles": [
+          97,
+          -21
+        ],
         "survivalreimagined:husbandry/tropical_stew": [
-          -160,
-          -130
+          -165,
+          -123
         ]
       }
     },
@@ -679,132 +612,140 @@
       ],
       "positions": {
         "insanesurvivaloverhaul:nether/nether_pouch": [
-          54,
-          125
+          138,
+          96
         ],
         "insanesurvivaloverhaul:nether/recall_potion": [
-          30,
-          177
+          137,
+          157
         ],
         "minecraft:nether/all_effects": [
-          12,
-          232
+          89,
+          227
         ],
         "minecraft:nether/all_potions": [
-          -9,
-          185
+          83,
+          180
         ],
         "minecraft:nether/brew_potion": [
-          -26,
-          139
+          71,
+          134
         ],
         "minecraft:nether/charge_respawn_anchor": [
-          -118,
-          -27
+          -95,
+          66
         ],
         "minecraft:nether/create_beacon": [
-          241,
-          20
+          243,
+          -51
         ],
         "minecraft:nether/create_full_beacon": [
-          296,
-          -13
+          279,
+          -96
         ],
         "minecraft:nether/distract_piglin": [
-          22,
-          -40
+          5,
+          -48
         ],
         "minecraft:nether/explore_nether": [
-          -39,
-          -87
+          -131,
+          1
         ],
         "minecraft:nether/fast_travel": [
-          55,
-          -33
-        ],
-        "minecraft:nether/find_bastion": [
-          59,
-          0
-        ],
-        "minecraft:nether/find_fortress": [
-          26,
-          41
-        ],
-        "minecraft:nether/get_wither_skull": [
-          103,
-          48
-        ],
-        "minecraft:nether/loot_bastion": [
-          93,
-          -59
-        ],
-        "minecraft:nether/netherite_armor": [
-          -121,
-          15
-        ],
-        "minecraft:nether/obtain_ancient_debris": [
-          -53,
-          29
-        ],
-        "minecraft:nether/obtain_blaze_rod": [
-          -2,
-          91
-        ],
-        "minecraft:nether/obtain_crying_obsidian": [
-          -60,
-          -4
-        ],
-        "minecraft:nether/return_to_sender": [
-          -45,
+          38,
           -37
         ],
+        "minecraft:nether/find_bastion": [
+          71,
+          -23
+        ],
+        "minecraft:nether/find_fortress": [
+          58,
+          27
+        ],
+        "minecraft:nether/get_wither_skull": [
+          129,
+          10
+        ],
+        "minecraft:nether/loot_bastion": [
+          80,
+          -75
+        ],
+        "minecraft:nether/netherite_armor": [
+          -50,
+          88
+        ],
+        "minecraft:nether/obtain_ancient_debris": [
+          -3,
+          49
+        ],
+        "minecraft:nether/obtain_blaze_rod": [
+          75,
+          79
+        ],
+        "minecraft:nether/obtain_crying_obsidian": [
+          -35,
+          39
+        ],
+        "minecraft:nether/return_to_sender": [
+          -68,
+          19
+        ],
         "minecraft:nether/ride_strider": [
-          -11,
-          -45
+          -65,
+          -14
         ],
         "minecraft:nether/ride_strider_in_overworld_lava": [
-          19,
-          -91
+          -121,
+          -34
         ],
         "minecraft:nether/root": [
           0,
           0
         ],
         "minecraft:nether/summon_wither": [
-          174,
-          47
+          195,
+          -8
         ],
         "minecraft:nether/uneasy_alliance": [
-          -88,
-          -64
+          -123,
+          34
+        ],
+        "mns:arena": [
+          -98,
+          -67
+        ],
+        "mns:fungus_landmarks": [
+          -65,
+          -83
+        ],
+        "mns:hanging_spire": [
+          -32,
+          -94
+        ],
+        "mns:nether_tour": [
+          6,
+          -96
+        ],
+        "mns:root": [
+          -28,
+          -46
         ],
         "progressivebosses:max_lvl_wither": [
-          225,
-          68
+          254,
+          1
         ],
         "progressivebosses:wither_death": [
-          202,
-          101
-        ],
-        "quark:content/foxhound_speed_up_furnace": [
-          -131,
-          206
+          247,
+          34
         ],
         "quark:content/redirect_beacon": [
-          302,
-          41
-        ],
-        "quark:content/tame_foxhound": [
-          -72,
-          175
-        ],
-        "quark:content/watcher_center": [
-          -73,
-          114
+          311,
+          -48
         ],
         "supplementaries:nether/goblet": [
-          -105,
-          156
+          27,
+          180
         ]
       }
     },
@@ -814,12 +755,12 @@
       ],
       "positions": {
         "insanesurvivaloverhaul:story/anvil_fix": [
-          170,
-          -120
+          326,
+          -105
         ],
         "insanesurvivaloverhaul:story/campfire": [
           170,
-          32
+          34
         ],
         "insanesurvivaloverhaul:story/charcoal": [
           0,
@@ -827,7 +768,7 @@
         ],
         "insanesurvivaloverhaul:story/copper_tools": [
           126,
-          36
+          34
         ],
         "insanesurvivaloverhaul:story/firestarter": [
           -64,
@@ -842,40 +783,40 @@
           -32
         ],
         "insanesurvivaloverhaul:story/ores/diamond": [
-          435,
-          -100
+          422,
+          15
         ],
         "insanesurvivaloverhaul:story/ores/emerald": [
-          389,
-          -170
+          378,
+          -76
         ],
         "insanesurvivaloverhaul:story/ores/gold": [
-          170,
-          -88
+          326,
+          -72
         ],
         "insanesurvivaloverhaul:story/ores/iron": [
           170,
-          -54
+          1
         ],
         "insanesurvivaloverhaul:story/ores/lapis": [
-          389,
-          -137
+          378,
+          -44
         ],
         "insanesurvivaloverhaul:story/ores/redstone": [
-          389,
-          -104
+          378,
+          -11
         ],
         "insanesurvivaloverhaul:story/sextant": [
-          389,
-          -72
+          378,
+          22
         ],
         "insanesurvivaloverhaul:story/torch": [
           126,
-          68
+          67
         ],
         "insanesurvivaloverhaul:story/two_flints": [
           126,
-          2
+          1
         ],
         "insanesurvivaloverhaul:story/weapon_axe": [
           -64,
@@ -902,361 +843,84 @@
           184
         ],
         "minecraft:nether/use_lodestone": [
-          337,
-          -136
+          326,
+          -40
         ],
         "minecraft:story/cure_zombie_villager": [
-          479,
-          43
+          466,
+          92
         ],
         "minecraft:story/deflect_arrow": [
-          126,
-          -30
+          378,
+          140
         ],
         "minecraft:story/enchant_item": [
-          435,
-          -67
+          422,
+          48
         ],
         "minecraft:story/enter_the_end": [
-          523,
-          68
+          510,
+          124
         ],
         "minecraft:story/enter_the_nether": [
-          435,
-          53
+          422,
+          113
         ],
         "minecraft:story/follow_ender_eye": [
-          479,
-          75
+          466,
+          126
         ],
         "minecraft:story/form_obsidian": [
-          389,
-          53
+          378,
+          108
         ],
         "minecraft:story/iron_tools": [
-          337,
-          -103
+          326,
+          -7
         ],
         "minecraft:story/lava_bucket": [
-          337,
-          51
+          326,
+          106
         ],
         "minecraft:story/mine_diamond": [
-          389,
-          -40
+          378,
+          54
         ],
         "minecraft:story/mine_stone": [
           82,
           4
         ],
         "minecraft:story/obtain_armor": [
-          170,
-          -22
+          326,
+          139
         ],
         "minecraft:story/root": [
           0,
           0
         ],
         "minecraft:story/shiny_gear": [
-          435,
-          -34
+          422,
+          80
         ],
         "minecraft:story/smelt_iron": [
-          246,
-          -26
+          214,
+          34
         ],
         "minecraft:story/upgrade_tools": [
           0,
           102
         ],
-        "quark:content/apply_color_rune": [
-          479,
-          -119
-        ],
         "quark:content/get_all_corundum": [
           170,
-          66
-        ],
-        "quark:content/influence": [
-          479,
-          -87
-        ],
-        "quark:content/instamine_deepslate": [
-          523,
-          -52
-        ],
-        "quark:content/overlevel_enchant": [
-          479,
-          -55
-        ],
-        "quark:content/retreive_flamerang": [
-          479,
-          10
-        ],
-        "quark:content/throw_pickarang": [
-          435,
-          8
-        ],
-        "quark:content/wear_full_rainbow": [
-          523,
-          -112
-        ],
-        "supplementaries:story/unenchanter": [
-          479,
-          -23
+          67
         ],
         "survivalreimagined:adventure/straw_statue": [
-          337,
-          84
+          326,
+          172
         ],
         "survivalreimagined:story/emi_info": [
           -64,
           -11
-        ]
-      }
-    },
-    "incendium:root": {
-      "roots": [
-        "incendium:root"
-      ],
-      "positions": {
-        "incendium:ash_barrens/conquer_castle": [
-          -33,
-          -138
-        ],
-        "incendium:ash_barrens/duel_of_the_fates": [
-          34,
-          -138
-        ],
-        "incendium:ash_barrens/enter_castle": [
-          17,
-          -92
-        ],
-        "incendium:ash_barrens/root": [
-          23,
-          -41
-        ],
-        "incendium:infernal_dunes/border_of_life": [
-          128,
-          -98
-        ],
-        "incendium:infernal_dunes/dune_blaze": [
-          100,
-          -51
-        ],
-        "incendium:infernal_dunes/inferno/armored_wings": [
-          328,
-          -134
-        ],
-        "incendium:infernal_dunes/inferno/kill": [
-          282,
-          -101
-        ],
-        "incendium:infernal_dunes/inferno/lunatic_mode": [
-          308,
-          -37
-        ],
-        "incendium:infernal_dunes/inferno/root": [
-          122,
-          -17
-        ],
-        "incendium:infernal_dunes/inferno/run": [
-          244,
-          -58
-        ],
-        "incendium:infernal_dunes/inferno/summon": [
-          184,
-          -37
-        ],
-        "incendium:infernal_dunes/pipeline/kill_sentry": [
-          205,
-          106
-        ],
-        "incendium:infernal_dunes/pipeline/pipeline_treasure": [
-          246,
-          143
-        ],
-        "incendium:infernal_dunes/pipeline/root": [
-          116,
-          31
-        ],
-        "incendium:infernal_dunes/pipeline/unlimited_power": [
-          163,
-          68
-        ],
-        "incendium:infernal_dunes/root": [
-          61,
-          -5
-        ],
-        "incendium:misc/loot_piglin_village": [
-          85,
-          64
-        ],
-        "incendium:misc/root": [
-          27,
-          40
-        ],
-        "incendium:misc/ruined_lab": [
-          52,
-          82
-        ],
-        "incendium:misc/soul_searcher": [
-          14,
-          89
-        ],
-        "incendium:quartz_flats/feed_ghastling": [
-          -116,
-          168
-        ],
-        "incendium:quartz_flats/floor_is_tears": [
-          -42,
-          87
-        ],
-        "incendium:quartz_flats/ghast_buster": [
-          -21,
-          137
-        ],
-        "incendium:quartz_flats/rescue_mission": [
-          -85,
-          126
-        ],
-        "incendium:quartz_flats/root": [
-          -39,
-          35
-        ],
-        "incendium:quartz_flats/sanctum/root": [
-          -89,
-          65
-        ],
-        "incendium:quartz_flats/sanctum/vault_hunter": [
-          -151,
-          85
-        ],
-        "incendium:quartz_flats/torte/kitchen_treasure": [
-          -182,
-          37
-        ],
-        "incendium:quartz_flats/torte/root": [
-          -113,
-          32
-        ],
-        "incendium:root": [
-          0,
-          0
-        ],
-        "incendium:toxic_heap/mystic_wisdom": [
-          -184,
-          -36
-        ],
-        "incendium:toxic_heap/nuclear_fusion": [
-          -124,
-          -6
-        ],
-        "incendium:toxic_heap/root": [
-          -60,
-          0
-        ],
-        "incendium:toxic_heap/slime_poison": [
-          -109,
-          -39
-        ],
-        "incendium:volcanic_deltas/hidden_debris": [
-          -92,
-          -71
-        ],
-        "incendium:volcanic_deltas/root": [
-          -45,
-          -33
-        ],
-        "incendium:withered_forest/chain_armor": [
-          -59,
-          -79
-        ],
-        "incendium:withered_forest/kill_spirit": [
-          -16,
-          -90
-        ],
-        "incendium:withered_forest/root": [
-          -12,
-          -43
-        ]
-      }
-    },
-    "mns:root": {
-      "roots": [
-        "mns:root"
-      ],
-      "positions": {
-        "mns:arena": [
-          35,
-          -36
-        ],
-        "mns:dragon_hoard": [
-          70,
-          -72
-        ],
-        "mns:fungus_landmarks": [
-          52,
-          21
-        ],
-        "mns:giant_bones": [
-          -3,
-          44
-        ],
-        "mns:hanging_spire": [
-          -56,
-          16
-        ],
-        "mns:nether_tour": [
-          -44,
-          -30
-        ],
-        "mns:root": [
-          0,
-          0
-        ]
-      }
-    },
-    "adventuredungeons:adventuredungeons/root": {
-      "roots": [
-        "adventuredungeons:adventuredungeons/root"
-      ],
-      "positions": {
-        "adventuredungeons:adventuredungeons/adventure_only_begins": [
-          26,
-          -40
-        ],
-        "adventuredungeons:adventuredungeons/checkpoint": [
-          89,
-          60
-        ],
-        "adventuredungeons:adventuredungeons/place_from_the_past": [
-          58,
-          -11
-        ],
-        "adventuredungeons:adventuredungeons/root": [
-          0,
-          0
-        ],
-        "adventuredungeons:adventuredungeons/ruinification": [
-          8,
-          89
-        ],
-        "adventuredungeons:adventuredungeons/ruins_past": [
-          26,
-          40
-        ],
-        "adventuredungeons:adventuredungeons/swamp_fever": [
-          -48,
-          26
-        ],
-        "adventuredungeons:adventuredungeons/test_your_skills": [
-          -58,
-          -10
-        ],
-        "adventuredungeons:adventuredungeons/unexpected_visitor": [
-          -26,
-          -40
         ]
       }
     }

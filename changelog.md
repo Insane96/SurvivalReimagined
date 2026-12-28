@@ -1,4 +1,10 @@
 # Upcoming
+* Removed Ancient Trees and Ancient Fruit, as their only use was giving experience, which is disabled
+* Removed the Unenchanter, Globe and Road Sign advancements, which couldn't be obtained
+* Adventure Dungeons and Field Guide advancements are now in the Adventure tab and Moog's Nether Structures advancements in the Nether tab, and some of them were removed:
+  * Adventure Dungeons keeps Storyteller (find any of its dungeons or ruins) and Adventure Only Begins (find all of them)
+  * Field Guide keeps Aha!, You Can't See Me and Living Encyclopedia. Staring Contest was removed, as it was also granted by killing an Enderman
+  * Moog's Nether Structures loses Bone to be wild and Hoard to please
 * Updated Mods
   * Amendments 2.3.7 -> 2.3.8
     * Water dripping into a Cauldron with a potion now dilutes it

@@ -1,0 +1,48 @@
+{
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "adventure_dungeons_structure": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "adventuredungeons:bygonedungeon",
+                  "adventuredungeons:coldlair",
+                  "adventuredungeons:murkydungeon",
+                  "adventuredungeons:trialrooms",
+                  "adventuredungeons:ruins_desert",
+                  "adventuredungeons:ruins_snow",
+                  "adventuredungeons:ruins_standard",
+                  "adventuredungeons:underground_camp"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.survivalreimagined.adventuredungeons.storyteller.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:cobblestone"
+    },
+    "title": {
+      "translate": "Storyteller"
+    }
+  },
+  "requirements": [
+    [
+      "adventure_dungeons_structure"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
