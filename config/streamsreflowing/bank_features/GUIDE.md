@@ -515,7 +515,7 @@ These options are in the main config file:
 | Option | Values | Default | Function |
 |---|---|---|---|
 | `customBanks` | true or false | true | The main switch for bank styles. Set `false` to show raw carved land. |
-| `allWaterBanks` | 0, 1, 2 | 1 | Bank styles on other water too: `0` this mod's streams and lakes only, `1` also vanilla rivers, lakes and ponds, `2` also ocean shores. |
+| `allWaterBanks` | 0, 1, 2, 3 | 3 | Bank styles on other water too: `0` this mod's streams and lakes only, `1` also vanilla rivers, lakes and ponds, `3` also rivers and ocean shores but not lakes and ponds, `2` also ocean shores. |
 | `bankFeatures` | 0 to 3 | 3 | Where bank features may appear: `0` nowhere, `1` this mod's streams, `2` streams and its lakes, `3` every water edge. |
 
 ---

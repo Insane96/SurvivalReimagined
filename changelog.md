@@ -1,3 +1,24 @@
+# Upcoming
+* Updated Mods
+  * Amendments 2.3.7 -> 2.3.8
+    * Water dripping into a Cauldron with a potion now dilutes it
+    * Dispensers can take Lava out of Cauldrons with an empty Bucket
+    * Dye Bottles give back the Glass Bottle when used on Sheep
+    * Text formatting in the Lectern book screen now applies to the selected text
+    * Fixed Copper Wall Lanterns not oxidizing or being waxed
+    * Fixed a duplication bug and other small issues with Cauldrons
+  * Chat Heads 0.15.7 -> 0.15.9
+  * Every Compat 2.11.65 -> 2.11.66
+  * ImmediatelyFast 1.6.15 -> 1.6.16
+    * Fixed text sometimes being drawn behind translucent backgrounds
+  * Kotlin for Forge 5.13.0 -> 5.14.0
+  * Modulation 5.0.1 -> 5.0.3
+  * Redomesticate 2.2.1 -> 3.0.0
+    * Your arrows and other projectiles now pass through your pets
+    * Tamed Rabbits can be healed with Hay Bales
+    * Fixed pets respawning at their Pet Bed still on fire, poisoned or freezing
+  * Streams Reflowing 3.0.0-pre218 -> 3.0.0-pre339
+
 # 4.17.3
 * Added Killer POV
 * Two slabs of different materials can now be placed in the same block (e.g. Oak bottom and Stone top), and each half is mined separately

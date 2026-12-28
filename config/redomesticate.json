@@ -6,6 +6,7 @@
   "rottenApple": false,
   "petBedRespawns": true,
   "rabbitsScareRavagers": true,
+  "animalTamerVillager": false,
   "petStoreVillageWeight": 0,
   "disablePetTeleportation": false,
   "petWontAttackWhenInjured": true,
