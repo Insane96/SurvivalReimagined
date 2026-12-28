@@ -1,4 +1,5 @@
 # Upcoming
+* Chains, Ropes and other cables stretched between posts are now solid: they can be walked on (slowly) and what hangs from them has a hitbox
 * Removed Ancient Trees and Ancient Fruit, as their only use was giving experience, which is disabled
 * Removed the Unenchanter, Globe and Road Sign advancements, which couldn't be obtained
 * Adventure Dungeons and Field Guide advancements are now in the Adventure tab and Moog's Nether Structures advancements in the Nether tab, and some of them were removed:

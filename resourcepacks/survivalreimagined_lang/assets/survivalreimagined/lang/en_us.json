@@ -220,7 +220,7 @@
 	"emi.info.amendments.fire_charge.2": "Dragon Charges are a Dragon's Breath version that leaves a lingering cloud. Dispensers shoot both.",
 	"emi.info.amendments.torch": "Hitting a mob with a Torch in your main hand sets it on fire for a moment.",
 	"emi.info.amendments.jukebox": "Jukeboxes show the disc they are playing, which spins while the music plays.",
-	"emi.info.connectiblechains.catenary.1": "Stretches as a hanging cable between two posts: right-click a fence, wall, bar or post with it, then another one not too far away. It's only decorative, everything passes through it. Sneak to place it as a block instead; a Lead with animals on it ties them up.",
+	"emi.info.connectiblechains.catenary.1": "Stretches as a hanging cable between two posts: right-click a fence, wall, bar or post with it, then another one not too far away. It's solid: you can walk along it, slowly, and what hangs from it gets in the way too. Sneak to place it as a block instead; a Lead with animals on it ties them up.",
 	"emi.info.connectiblechains.catenary.2": "Right-click the cable with a Lantern or a Banner to hang it. Cables of Rope, Lead or Vine can also hold Buntings.",
 	"emi.info.connectiblechains.catenary.3": "Right-click it with Shears to make it sag more, or sneak to pull it tighter. Hit it to take it down; explosions break it too.",
 	"emi.info.redomesticate.pet_bed.1": "A tamed pet makes it its own by stepping on it; right-click it to see whose it is. If the pet dies, it comes back to its bed the next morning, while a pet without a bed is gone for good. A pet told to wander near its bed stays around it, while away from it a wandering pet can wander off for good. Breaking the bed frees it.",

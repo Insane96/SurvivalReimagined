@@ -4,7 +4,7 @@
   "quality": 4,
   "showToolTip": true,
   "showRangeWarningHud": true,
-  "collisionsEnabled": false,
+  "collisionsEnabled": true,
   "hangingBlockCollisions": true,
   "chainWobble": true,
   "chainSlowdown": true,
