@@ -261,7 +261,7 @@
 	#Item Sharing
 	[mechanics.itemSharing]
 		#Enable: Press Shift+Chat while hovering an item stack in an inventory to post a hoverable link in chat.
-		enableItemSharing = true
+		enableItemSharing = false
 		#Minimum time between item-share messages per player (seconds). Set to 0 to disable cooldown.
 		# Default: 1.0
 		# Range: 0.0 ~ 60.0

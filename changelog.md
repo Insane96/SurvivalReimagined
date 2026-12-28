@@ -7,6 +7,7 @@
   * Field Guide keeps Aha!, You Can't See Me and Living Encyclopedia. Staring Contest was removed, as it was also granted by killing an Enderman
   * Moog's Nether Structures loses Bone to be wild and Hoard to please
 * Incendium's biomes now show their names instead of the translation key
+* Items shared in chat (Shift + Chat key while hovering an item) now use Quark's sharing instead of Bits and Balance's, which didn't work correctly
 * Updated Mods
   * Amendments 2.3.7 -> 2.3.8
     * Water dripping into a Cauldron with a potion now dilutes it

@@ -276,7 +276,7 @@
 	"Expanded Item Interactions" = true
 	"Hotbar Changer" = true
 	"Inventory Sorting" = true
-	"Item Sharing" = false
+	"Item Sharing" = true
 	"Quick Armor Swapping" = true
 
 	[management.automatic_tool_restock]
@@ -323,7 +323,7 @@
 		#In ticks.
 		#Allowed values: [0,)
 		Cooldown = 100
-		"Render Items In Chat" = true
+		"Render Items In Chat" = false
 
 	[management.quick_armor_swapping]
 		"Swap Off Hand" = true
