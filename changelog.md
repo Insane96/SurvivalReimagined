@@ -17,16 +17,27 @@
     * Fixed Copper Wall Lanterns not oxidizing or being waxed
     * Fixed a duplication bug and other small issues with Cauldrons
   * Chat Heads 0.15.7 -> 0.15.9
+  * Enhanced AI 4.3.10.0 -> 4.3.10.1
+    * Fixed Guardians sometimes never releasing their laser and hitting you continuously
   * Every Compat 2.11.65 -> 2.11.66
   * ImmediatelyFast 1.6.15 -> 1.6.16
     * Fixed text sometimes being drawn behind translucent backgrounds
   * Kotlin for Forge 5.13.0 -> 5.14.0
   * Modulation 5.0.1 -> 5.0.3
+  * Moonlight 3.9.9 -> 3.9.12
+  * No Hunger 2.1.1.0 -> 2.1.1.1
+    * How Did We Get Here? can now be obtained: Weakness, which replaces Hunger, counts as Hunger for it
+  * Progressive Bosses 5.0.1.1-alpha -> 5.0.1.2
+    * The Wither now counts for vanilla advancements, so Monsters Hunted can now be obtained
+    * Piglins and Piglin Brutes now attack the Wither
+    * Parrots now imitate the Wither
+    * Bees now get out of beehives destroyed by the Wither instead of being lost
   * Redomesticate 2.2.1 -> 3.0.0
     * Your arrows and other projectiles now pass through your pets
     * Tamed Rabbits can be healed with Hay Bales
     * Fixed pets respawning at their Pet Bed still on fire, poisoned or freezing
-  * Streams Reflowing 3.0.0-pre218 -> 3.0.0-pre339
+  * Streams Reflowing 3.0.0-pre218 -> 3.0.0-pre343
+  * Supplementaries 4.1.9 -> 4.1.10
 
 # 4.17.3
 * Added Killer POV
