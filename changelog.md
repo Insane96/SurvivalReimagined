@@ -8,6 +8,9 @@
   * Moog's Nether Structures loses Bone to be wild and Hoard to please
 * Incendium's biomes now show their names instead of the translation key
 * Items shared in chat (Shift + Chat key while hovering an item) now use Quark's sharing instead of Bits and Balance's, which didn't work correctly
+* Reworked the music
+  * Biomes with their own music now play tracks heard only in similar biomes about half of the time, and tracks shared by the whole dimension the other half
+  * Warped and Inverted Forests now have music
 * Updated Mods
   * Amendments 2.3.7 -> 2.3.8
     * Water dripping into a Cauldron with a potion now dilutes it
