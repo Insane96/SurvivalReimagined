@@ -32,6 +32,21 @@
   * Every Compat 2.11.65 -> 2.11.66
   * ImmediatelyFast 1.6.15 -> 1.6.16
     * Fixed text sometimes being drawn behind translucent backgrounds
+  * InsaneSurvivalOverhaul 5.18.10.0 -> 5.19.1.0
+    * Added Flint tools, Dagger, Shield and Repair Kit. Flint equipment is as strong as the Wooden one and replaces it in chests and on mobs
+      * Wooden tools, Daggers and Shields can no longer be crafted
+      * Golden tools, Daggers and Shields are now forged from the Flint ones
+    * The Firestarter is now made with 2 Flint and breaks after a single use
+      * Holding a Flint in each hand no longer lights fires
+    * Campfires and Soul Campfires now drop themselves when broken
+    * Reworked the early game advancements
+    * Holding a Lodestone Compass now shows on which axes you're aligned with its Lodestone, from any distance
+      * Lodestones can no longer glow
+    * A Balanced Diet no longer requires Golden Apples, Enchanted Golden Apples and Golden Carrots
+    * Fixed Horse Armor not losing durability and not fitting in the Grindstone
+    * Fixed broken Gliders still gliding
+    * Fixed items breaking in the "wrong" hand (e.g. a Shield in the main hand) deleting the item in the other hand
+    * Fixed Copper equipment recipes not unlocking in the recipe book
   * Kotlin for Forge 5.13.0 -> 5.14.0
   * Modulation 5.0.1 -> 5.0.3
   * Moonlight 3.9.9 -> 3.9.12

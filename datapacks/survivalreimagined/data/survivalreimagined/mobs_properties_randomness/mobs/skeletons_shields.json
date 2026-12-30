@@ -6,7 +6,7 @@
             "slot": "offhand",
             "items": [
                 {
-                    "item": "shieldsplus:wooden_shield",
+                    "item": "insanesurvivaloverhaul:flint_shield",
                     "weight": 180
                 },
                 {

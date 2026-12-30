@@ -6,7 +6,7 @@
             "slot": "offhand",
             "items": [
                 {
-                    "item": "minecraft:wooden_pickaxe"
+                    "item": "insanesurvivaloverhaul:flint_pickaxe"
                 }
             ],
             "conditions": [

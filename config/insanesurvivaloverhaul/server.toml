@@ -642,6 +642,10 @@
 	"Enable Lodestone compass cloning" = true
 	#Changes the damage taken when teleporting with an Ender Pearl
 	"Enable Ender pearl damage" = true
+	#Holding a Lodestone Compass shows on which axes you are aligned with its Lodestone, from any distance.
+	"Enable Lodestone compass alignment" = true
+	#Wooden tools held by mobs are replaced with flint ones.
+	"Enable Wooden tools gone" = true
 
 	#Wooden items have bonuses when used in sunlight.
 	[Items."Ecologic wood"]
@@ -750,6 +754,10 @@
 		# Default: 1.0
 		# Range: 0.0 ~ 1.7976931348623157E308
 		Amount = 1.0
+
+	#Wooden tools held by mobs are replaced with flint ones.
+	[Items."Wooden tools gone"]
+		"Items to replace" = ["minecraft:wooden_axe, insanesurvivaloverhaul:flint_axe", "minecraft:wooden_pickaxe, insanesurvivaloverhaul:flint_pickaxe", "minecraft:wooden_shovel, insanesurvivaloverhaul:flint_shovel", "minecraft:wooden_hoe, insanesurvivaloverhaul:flint_hoe", "minecraft:wooden_sword, insanesurvivaloverhaul:flint_sword", "insanesurvivaloverhaul:wooden_dagger, insanesurvivaloverhaul:flint_dagger"]
 
 [Mining]
 	#Various changes for different materials and ores.
@@ -1578,18 +1586,6 @@
 		#If true, campfires will be extinguished when it starts to rain
 		"Campfire turn off under rain" = true
 
-		[World."Coal & Fire"."Two flint fire starter"]
-			#If true, two flints (on per hand) can start a fire
-			Enabled = true
-			#Chance to ignite a block when using two flints
-			# Default: 0.4
-			# Range: 0.0 ~ 1.0
-			"Ignite chance" = 0.4
-			#Chance for the flint to break when using two flints
-			# Default: 0.3
-			# Range: 0.0 ~ 1.0
-			"Break chance" = 0.3
-
 	#Spawners are now a challenge. Monsters spawning from spawners ignore light.
 	[World.Spawners]
 		#If true, the spawner delay is set to 'Delay' instead of using MinSpawnDelay and MaxSpawnDelay
@@ -1731,7 +1727,7 @@
 	#Slabs and stairs can be crafted in the inventory: 2 blocks side by side make 4 slabs, 3 blocks in a corner make 3 stairs. Replaces the recipes of every slab and stairs with the vanilla shape, from data packs and other mods too. A recipe is left as is if something else is already crafted that way (written in the log). Changes apply on the next /reload.
 	"Enable Compact slabs and stairs" = true
 	#Using Glow Berries on a Lodestone makes it glow, visible through walls even from far away. It keeps glowing when broken, a Water Bottle washes the glow off. Looking at a glowing Lodestone shows on which axes you are aligned with it.
-	"Enable Glowing lodestones" = true
+	"Enable Glowing lodestones" = false
 
 	#Various changes to Cacti
 	[Blocks.Cacti]

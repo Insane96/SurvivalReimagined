@@ -11,7 +11,7 @@
             "slot": "mainhand",
             "items": [
                 {
-                    "item": "minecraft:wooden_sword",
+                    "item": "insanesurvivaloverhaul:flint_sword",
                     "weight": 90
                 },
                 {
@@ -31,7 +31,7 @@
                     "weight": 1
                 },
                 {
-                    "item": "insanesurvivaloverhaul:wooden_dagger",
+                    "item": "insanesurvivaloverhaul:flint_dagger",
                     "weight": 90
                 },
                 {
@@ -51,7 +51,7 @@
                     "weight": 1
                 },
                 {
-                    "item": "minecraft:wooden_axe",
+                    "item": "insanesurvivaloverhaul:flint_axe",
                     "weight": 90
                 },
                 {
@@ -71,7 +71,7 @@
                     "weight": 1
                 },
                 {
-                    "item": "minecraft:wooden_pickaxe",
+                    "item": "insanesurvivaloverhaul:flint_pickaxe",
                     "weight": 90
                 },
                 {
@@ -91,7 +91,7 @@
                     "weight": 1
                 },
                 {
-                    "item": "minecraft:wooden_shovel",
+                    "item": "insanesurvivaloverhaul:flint_shovel",
                     "weight": 90
                 },
                 {
@@ -111,7 +111,7 @@
                     "weight": 1
                 },
                 {
-                    "item": "minecraft:wooden_hoe",
+                    "item": "insanesurvivaloverhaul:flint_hoe",
                     "weight": 90
                 },
                 {

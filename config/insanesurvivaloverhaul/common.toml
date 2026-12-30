@@ -135,7 +135,8 @@
 		#* Makes Coal Ore require an Iron Pickaxe or better to mine
 		#* Replaces Flint and Steel in the overworld with firestarter
 		#* Changes flint and steel recipe to require blaze powder
-		"No charcoal smelting and iron coal" = true
+		#* Campfires drop themselves
+		"Data pack" = true
 
 ["Hunger & Health"]
 	#Data packs of Foods & Drinks.
@@ -162,6 +163,10 @@
 	"Enable Shulker boxes" = true
 	#Adds the Potion of Recall: when its effect ends, players and their pets are sent back to the player's respawn point. Brewed by adding a Wither Rose to a Potion of Regeneration II, then an Echo Shard.
 	"Enable Recall Potion" = true
+	#Adds flint equipment, with the same stats as wooden equipment.
+	"Enable Flint equipment" = true
+	#Data pack that disables wooden tools crafting, replaces them with flint ones in chests and guides the player to flint tools with advancements.
+	"Enable Wooden tools gone" = true
 
 	#Data packs of Stack Sizes.
 	[Items."Stack sizes"]
@@ -178,6 +183,10 @@
 		"Early game shulker boxes" = true
 		#Enables a resource pack that renames Shulker Boxes to Nether Pouch. Only active if 'Early game shulker boxes' is enabled.
 		"Rename shulker box to nether pouch" = true
+
+	#Data pack that disables wooden tools crafting, replaces them with flint ones in chests and guides the player to flint tools with advancements.
+	[Items."Wooden tools gone"]
+		"Data pack" = true
 
 [Combat]
 	#Data packs of Piercing Damage.

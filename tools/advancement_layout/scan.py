@@ -8,18 +8,25 @@ zeta:flag is either a module's flag (its name in lowercase, e.g. hollow_logs for
 in config/quark-common.toml. An option flag is on only if its module (and the module's category) is on too.
 supplementaries:flag is looked up in config/supplementaries-common.toml as a table with that name (its "enabled") or
 a boolean key with that name.
+insanelib:feature_enabled is looked up in ISO's configs.
 Filters in the mod jars' pack.mcmeta files ("filter": {"block": [...]}, e.g. Incendium Biomes Only hiding Incendium's
 advancements) remove the matching advancements of the other jars.
 Usage: python -I scan.py <instance_dir> <out.json>"""
 import json, os, re, sys, zipfile, glob, struct, tomllib
 
 inst, out = sys.argv[1], sys.argv[2]
-cf = os.path.abspath(os.path.join(inst, "..", ".."))
-VANILLA = os.path.join(cf, "Install", "versions", "1.21.1", "1.21.1.jar")
+# CurseForge's Install folder is two levels above the instance, more from a git worktree inside it
+cf = os.path.abspath(inst)
+while not os.path.isfile(VANILLA := os.path.join(cf, "Install", "versions", "1.21.1", "1.21.1.jar")):
+    if os.path.dirname(cf) == cf:
+        sys.exit("Minecraft 1.21.1's jar not found")
+    cf = os.path.dirname(cf)
 # Integrated packs that are off in this pack (same list as tools/emi_mobs/data.py).
 SKIP_PACKS = {"insanesurvivaloverhaul": {"echo_pillar", "farmable_iron", "nether_tweaks"},
               "progressivebosses": {"endergetic_integration"},
               "insanelib": None}
+# Integrated packs added above the others of their mod (addServerPack with a priority): their files win.
+PACK_PRIORITY = {"copper_furnace": 1, "disable_wooden_tools": 1}
 PATH_RE = re.compile(r"^(?:integrated_packs/([^/]+)/)?data/([^/]+)/advancements?/(.+)\.json$")
 MODID_RE = re.compile(r'^\s*modId\s*=\s*"([^"]+)"', re.M)
 
@@ -49,7 +56,11 @@ def scan_zip(p, label):
             blocks.extend((label, b.get("namespace"), b.get("path")) for b in flt)
     if "META-INF/neoforge.mods.toml" in names:
         mods.update(MODID_RE.findall(z.read("META-INF/neoforge.mods.toml").decode("utf-8", "replace")))
-    for n in names:
+    def priority(n):
+        m = PATH_RE.match(n)
+        return PACK_PRIORITY.get(m.group(1), 0) if m else 0
+
+    for n in sorted(names, key=priority):
         if n.startswith("META-INF/jarjar/") and n.endswith(".jar"):
             pass
         m = PATH_RE.match(n)
@@ -238,12 +249,19 @@ def flag_ok(kind, flag):
         return True
     return v
 
+# insanelib:feature_enabled -> features turned off in ISO's configs ("Enable <feature>" = false)
+features_off = set()
+for p in glob.glob(os.path.join(inst, "config", "insanesurvivaloverhaul", "*.toml")):
+    features_off.update(re.findall(r'^\s*"Enable ([^"]+)" = false', open(p, encoding="utf-8").read(), re.M))
+
 def cond_ok(c):
     t = c.get("type", "")
     if t == "zeta:flag":
         return flag_ok("zeta", c.get("flag"))
     if t == "supplementaries:flag":
         return flag_ok("supplementaries", c.get("flag"))
+    if t == "insanelib:feature_enabled":
+        return c.get("feature") not in features_off
     if t == "neoforge:false":
         return False
     if t == "neoforge:true":

@@ -9,7 +9,7 @@
         },
         {
           "id": "miner",
-          "nbt": "{HandItems:[{id:\"minecraft:wooden_pickaxe\"}]}"
+          "nbt": "{HandItems:[{id:\"insanesurvivaloverhaul:flint_pickaxe\"}]}"
         },
         {
           "id": "fisher",
@@ -34,7 +34,7 @@
         },
         {
           "id": "miner",
-          "nbt": "{HandItems:[{id:\"minecraft:wooden_pickaxe\"}]}"
+          "nbt": "{HandItems:[{id:\"insanesurvivaloverhaul:flint_pickaxe\"}]}"
         },
         {
           "id": "fisher",
@@ -80,7 +80,7 @@
         },
         {
           "id": "miner",
-          "nbt": "{HandItems:[{id:\"minecraft:wooden_pickaxe\"}]}"
+          "nbt": "{HandItems:[{id:\"insanesurvivaloverhaul:flint_pickaxe\"}]}"
         },
         {
           "id": "fisher",

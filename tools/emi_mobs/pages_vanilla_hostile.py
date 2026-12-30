@@ -50,7 +50,7 @@ HINTS = {
 }
 
 # Datapack variants (data/survivalreimagined/fieldguide/variants/), recognized by what the mob holds, which the client
-# sees: Field Guide checks the scanned mob's data on the client. Miners hold a Wooden Pickaxe in the off-hand (the
+# sees: Field Guide checks the scanned mob's data on the client. Miners hold a Flint Pickaxe in the off-hand (the
 # pack's MPR miner_mobs preset), Fishers a Fishing Rod and Pearlers Ender Pearls, also in the off-hand. Husks only
 # spawn under the open sky, so their Miners come only from Enhanced AI's full moon chance (MINER_OUTSIDE). Drowned
 # get no Miner: both of Enhanced AI's miner rules skip mobs in water, where Drowned spawn. Leaders wear the black Mojang banner on their head (the pack's MPR
