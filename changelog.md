@@ -1,4 +1,4 @@
-# Upcoming
+# 4.18.0
 * Chains, Ropes and other cables stretched between posts are now solid: they can be walked on (slowly) and what hangs from them has a hitbox
 * Removed Ancient Trees and Ancient Fruit, as their only use was giving experience, which is disabled
 * Removed the Unenchanter, Globe and Road Sign advancements, which couldn't be obtained
