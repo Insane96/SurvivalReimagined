@@ -24,7 +24,7 @@
     * Fixed Steps being rotated wrong when placed against the edge of another Step
   * Chat Heads 0.15.7 -> 0.15.9
   * Collective 9.8 -> 9.11
-  * Enhanced AI 4.3.10.0 -> 4.3.11.0
+  * Enhanced AI 4.3.10.0 -> 4.3.11.1
     * Ghasts now find you up to 32 blocks above or below them (was 4)
     * Ghasts now target who attacks them
     * Fixed Ghasts' fireballs missing targets above or below them
@@ -32,7 +32,7 @@
   * Every Compat 2.11.65 -> 2.11.66
   * ImmediatelyFast 1.6.15 -> 1.6.16
     * Fixed text sometimes being drawn behind translucent backgrounds
-  * InsaneSurvivalOverhaul 5.18.10.0 -> 5.19.1.0
+  * InsaneSurvivalOverhaul 5.18.10.0 -> 5.19.1.1
     * Added Flint tools, Dagger, Shield and Repair Kit. Flint equipment is as strong as the Wooden one and replaces it in chests and on mobs
       * Wooden tools, Daggers and Shields can no longer be crafted
       * Golden tools, Daggers and Shields are now forged from the Flint ones
