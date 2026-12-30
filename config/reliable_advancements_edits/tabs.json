@@ -755,8 +755,8 @@
       ],
       "positions": {
         "insanesurvivaloverhaul:story/anvil_fix": [
-          326,
-          -105
+          320,
+          -97
         ],
         "insanesurvivaloverhaul:story/campfire": [
           170,
@@ -783,32 +783,32 @@
           -32
         ],
         "insanesurvivaloverhaul:story/ores/diamond": [
-          422,
-          15
+          416,
+          39
         ],
         "insanesurvivaloverhaul:story/ores/emerald": [
-          378,
-          -76
+          372,
+          -68
         ],
         "insanesurvivaloverhaul:story/ores/gold": [
-          326,
-          -72
+          320,
+          -65
         ],
         "insanesurvivaloverhaul:story/ores/iron": [
-          170,
-          1
+          320,
+          -32
         ],
         "insanesurvivaloverhaul:story/ores/lapis": [
-          378,
-          -44
+          372,
+          -36
         ],
         "insanesurvivaloverhaul:story/ores/redstone": [
-          378,
-          -11
+          372,
+          -3
         ],
         "insanesurvivaloverhaul:story/sextant": [
-          378,
-          22
+          372,
+          29
         ],
         "insanesurvivaloverhaul:story/torch": [
           126,
@@ -843,64 +843,60 @@
           184
         ],
         "minecraft:nether/use_lodestone": [
-          326,
-          -40
+          170,
+          1
         ],
         "minecraft:story/cure_zombie_villager": [
-          466,
-          92
+          460,
+          85
         ],
         "minecraft:story/deflect_arrow": [
-          378,
-          140
-        ],
-        "minecraft:story/enchant_item": [
-          422,
-          48
+          372,
+          133
         ],
         "minecraft:story/enter_the_end": [
-          510,
-          124
+          504,
+          116
         ],
         "minecraft:story/enter_the_nether": [
-          422,
-          113
+          416,
+          104
         ],
         "minecraft:story/follow_ender_eye": [
-          466,
-          126
+          460,
+          118
         ],
         "minecraft:story/form_obsidian": [
-          378,
-          108
+          372,
+          100
         ],
         "minecraft:story/iron_tools": [
-          326,
-          -7
+          320,
+          0
         ],
         "minecraft:story/lava_bucket": [
-          326,
-          106
+          320,
+          99
         ],
         "minecraft:story/mine_diamond": [
-          378,
-          54
+          372,
+          61
         ],
         "minecraft:story/mine_stone": [
           82,
           4
         ],
         "minecraft:story/obtain_armor": [
-          326,
-          139
+          320,
+          131
         ],
         "minecraft:story/root": [
           0,
           0
         ],
         "minecraft:story/shiny_gear": [
-          422,
-          80
+          416,
+          71
         ],
         "minecraft:story/smelt_iron": [
           214,
@@ -911,12 +907,12 @@
           102
         ],
         "quark:content/get_all_corundum": [
-          170,
-          67
+          320,
+          164
         ],
         "survivalreimagined:adventure/straw_statue": [
-          326,
-          172
+          170,
+          67
         ],
         "survivalreimagined:story/emi_info": [
           -64,

@@ -323,7 +323,7 @@
 		#In ticks.
 		#Allowed values: [0,)
 		Cooldown = 100
-		"Render Items In Chat" = false
+		"Render Items In Chat" = true
 
 	[management.quick_armor_swapping]
 		"Swap Off Hand" = true

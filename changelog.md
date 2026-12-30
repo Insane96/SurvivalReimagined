@@ -19,8 +19,15 @@
     * Text formatting in the Lectern book screen now applies to the selected text
     * Fixed Copper Wall Lanterns not oxidizing or being waxed
     * Fixed a duplication bug and other small issues with Cauldrons
+  * Bits and Balance 2.6.0 -> 2.6.1
+    * Vertical Slabs, Steps and Vertical Steps can no longer be placed inside mobs and players
+    * Fixed Steps being rotated wrong when placed against the edge of another Step
   * Chat Heads 0.15.7 -> 0.15.9
-  * Enhanced AI 4.3.10.0 -> 4.3.10.1
+  * Collective 9.8 -> 9.11
+  * Enhanced AI 4.3.10.0 -> 4.3.11.0
+    * Ghasts now find you up to 32 blocks above or below them (was 4)
+    * Ghasts now target who attacks them
+    * Fixed Ghasts' fireballs missing targets above or below them
     * Fixed Guardians sometimes never releasing their laser and hitting you continuously
   * Every Compat 2.11.65 -> 2.11.66
   * ImmediatelyFast 1.6.15 -> 1.6.16
@@ -39,8 +46,22 @@
     * Your arrows and other projectiles now pass through your pets
     * Tamed Rabbits can be healed with Hay Bales
     * Fixed pets respawning at their Pet Bed still on fire, poisoned or freezing
-  * Streams Reflowing 3.0.0-pre218 -> 3.0.0-pre343
+  * RuneEnchanting 1.6.14.0 -> 1.6.15.0
+    * Enchanting Tables found in structures are now Runic Tables holding 4 to 8 random Runes, curses included
+    * Items with Runes now have the name color of enchanted items (e.g. aqua instead of white)
+    * Picking a block no longer replaces items with Runes in the hotbar
+    * Removed the Enchanter advancement
+    * Total Beelocation can now be obtained with the Silk Touch Rune
+  * Streams Reflowing 3.0.0-pre218 -> 3.0.0-pre380
+    * In new worlds, far fewer pillars, sheer walls and sudden drops beside streams on mountains
+    * In new worlds, stream banks are smoother and no longer open deep holes into caves
+    * In new worlds, desert streams split into channels between sand bars, and stream canyons in dry rock have ledges and cliffs
   * Supplementaries 4.1.9 -> 4.1.10
+  * Tiny Takeover Backport 1.8.4 -> 1.9.0
+    * Golden Dandelions now work on Tadpoles, and no longer on Skeleton and Zombie Horses
+    * Using a Golden Dandelion now resets the baby's age
+    * Fixed baby Bees kept young growing up inside hives, and baby Axolotls when picked up with a Bucket
+    * Fixed some baby animals kept young eating food for nothing
 
 # 4.17.3
 * Added Killer POV

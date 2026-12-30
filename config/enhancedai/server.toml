@@ -1059,6 +1059,8 @@
 [Ghast]
 	#Various changes to ghast shooting. Only ghast in enhancedai:ghast/change_shoot entity type tag are affected by this feature.
 	"Enable Ghast shooting" = true
+	#Lets ghasts target players at a different height. Only ghasts in enhancedai:ghast/change_targeting entity type tag are affected by this feature.
+	"Enable Ghast targeting" = true
 
 	#Various changes to ghast shooting. Only ghast in enhancedai:ghast/change_shoot entity type tag are affected by this feature.
 	[Ghast."Ghast shooting"]
@@ -1084,6 +1086,13 @@
 			# Default: 3.0
 			# Range: 1.0 ~ 16.0
 			Maximum = 3.0
+
+	#Lets ghasts target players at a different height. Only ghasts in enhancedai:ghast/change_targeting entity type tag are affected by this feature.
+	[Ghast."Ghast targeting"]
+		#How many blocks above or below them can ghasts find players. The follow range still applies. Vanilla is 4
+		# Default: 32.0
+		# Range: 0.0 ~ 512.0
+		"Vertical range" = 32.0
 
 [Illagers]
 	#Use the enhancedai:illager/better_shooting entity type tag to add more skeletons that are affected by this feature

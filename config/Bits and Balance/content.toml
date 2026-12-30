@@ -104,7 +104,7 @@
 	#Allow hanging items like lanterns, chains, hanging signs below top/double slabs.
 	hangBelow = true
 	#Enable KneeSlab-like mining: break each half of a double slab independently in survival mode. Mining speed depends on the targeted half and your tool.
-	kneeSlabMining = false
+	kneeSlabMining = true
 	#Allow placing different slab types together to create mixed double slabs (e.g. oak bottom + stone top in one block position).
 	mixedDoubleSlabs = true
 	#Source slab block IDs (e.g. example:machine_slab) to skip when generating vertical slabs, steps and vertical steps. Restart required. Match this list on the server and clients.

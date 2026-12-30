@@ -767,7 +767,7 @@
 	#Changes the delay between breaking blocks
 	"Enable Block break delay" = true
 	#Breaking a double slab while sneaking only breaks the half you're looking at, in half the time
-	"Enable Break slab halves" = true
+	"Enable Break slab halves" = false
 	#Makes slabs, stairs and walls take less time to break
 	"Enable Faster slabs, stairs and walls" = true
 	#Changes the mining speed when off ground

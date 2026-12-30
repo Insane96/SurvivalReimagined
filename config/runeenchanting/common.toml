@@ -1,5 +1,7 @@
 [Rune]
 	#A data pack will be enabled that changes the following:
 	#* Removes the enchanting table recipe
+	#* Removes the Enchanter advancement (advancements having it as parent aren't loaded)
+	#* Makes Total Beelocation obtainable with the Silk Touch rune too
 	#* Changes Channeling enchantment (and subsequently the Channeling rune) to work in rain too
 	"Integrated data pack" = true
