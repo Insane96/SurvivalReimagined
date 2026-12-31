@@ -4,7 +4,7 @@
   "exportDir": "../../Export",
   "clientOverrides": ["config", "datapacks", "resourcepacks"],
   "serverFolders": ["config", "datapacks", "defaultconfigs", "mods", "optional_datapacks", "scripts"],
-  "exclude": ["*.toml.bak", "config/spark/tmp*", "config/spark/activity.json"],
+  "exclude": ["*.toml.bak", "config/spark/tmp*", "config/spark/activity.json", "config/killerpov-score.json"],
   "clientMods": [
     "sodium",
     "ImmediatelyFast",

@@ -1,5 +1,6 @@
 # Upcoming
 * Added Hold My Items
+* Killer POV's replay now lasts 7 seconds (was 5) and no longer shows the score
 
 # 4.18.0
 * Chains, Ropes and other cables stretched between posts are now solid: they can be walked on (slowly) and what hangs from them has a hitbox
