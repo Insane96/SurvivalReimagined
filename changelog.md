@@ -1,6 +1,11 @@
 # Upcoming
 * Added Hold My Items
 * Killer POV's replay now lasts 7 seconds (was 5) and no longer shows the score
+* Updated Mods
+  * Blur+ 6.3.1 -> 6.4.0
+  * Collective 9.11 -> 9.13
+  * Moonlight 3.9.12 -> 3.9.14
+  * Quark 4.1-491 -> 4.1-492
 
 # 4.18.0
 * Chains, Ropes and other cables stretched between posts are now solid: they can be walked on (slowly) and what hangs from them has a hitbox
