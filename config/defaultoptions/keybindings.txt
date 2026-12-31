@@ -124,3 +124,4 @@ key_key.personality.crawl:key.keyboard.unknown:
 key_key.personality.sit:key.keyboard.z:
 key_legendarytooltips.key.scrollTooltips:key.keyboard.left.shift:
 key_key.screenshot_viewer.open_screenshots_screen:key.keyboard.unknown:
+key_key.holdmyitems.inspect:key.keyboard.unknown:

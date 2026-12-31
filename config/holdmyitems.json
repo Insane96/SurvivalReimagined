@@ -1,0 +1,54 @@
+{
+  "enabled": true,
+  "blocksAs3D": true,
+  "particles": true,
+  "particleLimit": 256,
+  "twoHandedMaps": false,
+  "debugInfo": false,
+  "modelPartsItems": true,
+  "animationSpeed": 1.0,
+  "categoryTuning": {},
+  "itemTuning": {},
+  "offHandCategoryTuning": {},
+  "offHandItemTuning": {},
+  "mainHand": {
+    "arm": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    },
+    "item": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    }
+  },
+  "offHand": {
+    "arm": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    },
+    "item": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0,
+      "roll": 0.0,
+      "scale": 1.0
+    }
+  }
+}
