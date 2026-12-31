@@ -1,0 +1,10 @@
+{
+  "autoPlay": true,
+  "onlyWhenKilled": false,
+  "seconds": 7,
+  "mobVision": true,
+  "brighter": true,
+  "slowMotion": true,
+  "showScore": false,
+  "sounds": true
+}
