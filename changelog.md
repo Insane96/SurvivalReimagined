@@ -1,4 +1,4 @@
-# Upcoming
+# 4.18.1
 * Added Hold My Items
 * Killer POV's replay now lasts 7 seconds (was 5) and no longer shows the score
 * Updated Mods
