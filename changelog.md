@@ -4,6 +4,8 @@
 * Updated Mods
   * Blur+ 6.3.1 -> 6.4.1
   * Collective 9.11 -> 9.13
+  * InsaneSurvivalOverhaul 5.19.1.1 -> 5.19.1.2
+    * Fixed Blindness and Darkness not reducing visibility in the Nether
   * Moonlight 3.9.12 -> 3.9.14
   * Quark 4.1-491 -> 4.1-492
   * Streams Reflowing 3.0.0-pre380 -> 3.0.0-pre383
