@@ -2,10 +2,17 @@
 * Added Hold My Items
 * Killer POV's replay now lasts 7 seconds (was 5) and no longer shows the score
 * Updated Mods
-  * Blur+ 6.3.1 -> 6.4.0
+  * Blur+ 6.3.1 -> 6.4.1
   * Collective 9.11 -> 9.13
   * Moonlight 3.9.12 -> 3.9.14
   * Quark 4.1-491 -> 4.1-492
+  * Streams Reflowing 3.0.0-pre380 -> 3.0.0-pre383
+    * In new worlds, waterfalls drop over mossy rocks, with boulders in the pool below and the cliff curving around them
+    * In new worlds, rapids, plunge pools and stream junctions have rockier beds
+    * In new worlds, stream banks are smoother on steep land, with fewer pillars and less water spilling out, and streams have fewer long straight stretches
+    * In new worlds, river valleys no longer cut into cave biomes
+    * River banks keep their grass on steps instead of showing dirt
+    * The world loading screen now shows what is being planned
 
 # 4.18.0
 * Chains, Ropes and other cables stretched between posts are now solid: they can be walked on (slowly) and what hangs from them has a hitbox
